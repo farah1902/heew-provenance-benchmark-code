@@ -1,0 +1,168 @@
+{
+ "decision": "D69",
+ "seed": 38,
+ "share": 0.1,
+ "order": "folds A, B; variables E, C, H, PV; levels building, aggregate; series sorted; years ascending; one default_rng(38)",
+ "files": {
+  "sample_A_E_building.npz": {
+   "fold": "A",
+   "variable": "E",
+   "level": "building",
+   "series": 143,
+   "hours": 17520,
+   "cells": 250536,
+   "share": 0.1,
+   "sha256": "0d86e372ced8a315f2dc797800eca5a6a2529c2c1a90611b4c10bb71b1015dc8"
+  },
+  "sample_A_E_aggregate.npz": {
+   "fold": "A",
+   "variable": "E",
+   "level": "aggregate",
+   "series": 5,
+   "hours": 17520,
+   "cells": 8760,
+   "share": 0.1,
+   "sha256": "006dc59276b9beef21194e29e9fb7bbb2b3fff881ff6a00b22095acbb1d1ab4e"
+  },
+  "sample_A_C_building.npz": {
+   "fold": "A",
+   "variable": "C",
+   "level": "building",
+   "series": 100,
+   "hours": 17520,
+   "cells": 175200,
+   "share": 0.1,
+   "sha256": "943d81c9f2d0185f299bc03b5af251f1d9a4a45e949d417e32ba802557bc9f6b"
+  },
+  "sample_A_C_aggregate.npz": {
+   "fold": "A",
+   "variable": "C",
+   "level": "aggregate",
+   "series": 5,
+   "hours": 17520,
+   "cells": 8760,
+   "share": 0.1,
+   "sha256": "7a17d74e2111e9a2359bd3a60f5c7b9c200f0bcc10d37520e1cebc5bee30054c"
+  },
+  "sample_A_H_building.npz": {
+   "fold": "A",
+   "variable": "H",
+   "level": "building",
+   "series": 64,
+   "hours": 17520,
+   "cells": 112128,
+   "share": 0.1,
+   "sha256": "339250a67d3f7cd9e7429ad98de4f15c8ae6ca637bb0b8666eecc29fd731efc8"
+  },
+  "sample_A_H_aggregate.npz": {
+   "fold": "A",
+   "variable": "H",
+   "level": "aggregate",
+   "series": 2,
+   "hours": 17520,
+   "cells": 3504,
+   "share": 0.1,
+   "sha256": "002653bc0b2f2773bc0965d7ddfb8b33d4864c7a29caf50f4d955b41d35f5b25"
+  },
+  "sample_A_PV_building.npz": {
+   "fold": "A",
+   "variable": "PV",
+   "level": "building",
+   "series": 46,
+   "hours": 17520,
+   "cells": 80592,
+   "share": 0.1,
+   "sha256": "bf192d153cd5019c93fe73a0b3b1fff1d7b587aaebc17dce27a9114205401e40"
+  },
+  "sample_A_PV_aggregate.npz": {
+   "fold": "A",
+   "variable": "PV",
+   "level": "aggregate",
+   "series": 1,
+   "hours": 17520,
+   "cells": 1752,
+   "share": 0.1,
+   "sha256": "65b018aae161a4bb748d2f6f4fedc1fefd553403be18db47c49460e56374aac6"
+  },
+  "sample_B_E_building.npz": {
+   "fold": "B",
+   "variable": "E",
+   "level": "building",
+   "series": 146,
+   "hours": 26304,
+   "cells": 383980,
+   "share": 0.09998479318734793,
+   "sha256": "41a548fbcadb14660802f485c48a99f513b0a258682fdbc916cf72a73133acc9"
+  },
+  "sample_B_E_aggregate.npz": {
+   "fold": "B",
+   "variable": "E",
+   "level": "aggregate",
+   "series": 5,
+   "hours": 26304,
+   "cells": 13150,
+   "share": 0.09998479318734793,
+   "sha256": "b272b5461f5424b325313d862a205e5f19ecfc94412bd7c5dfed047a36e81543"
+  },
+  "sample_B_C_building.npz": {
+   "fold": "B",
+   "variable": "C",
+   "level": "building",
+   "series": 102,
+   "hours": 26304,
+   "cells": 268260,
+   "share": 0.09998479318734793,
+   "sha256": "317fbfa775392062fd077a8d59b3e55fb3abfda0b4c9aac9f32346b591ee684e"
+  },
+  "sample_B_C_aggregate.npz": {
+   "fold": "B",
+   "variable": "C",
+   "level": "aggregate",
+   "series": 5,
+   "hours": 26304,
+   "cells": 13150,
+   "share": 0.09998479318734793,
+   "sha256": "a985350c56b3dc22230d6b90c4d622320744a0599aa86a5ce57355194d3fa87f"
+  },
+  "sample_B_H_building.npz": {
+   "fold": "B",
+   "variable": "H",
+   "level": "building",
+   "series": 65,
+   "hours": 26304,
+   "cells": 170950,
+   "share": 0.09998479318734793,
+   "sha256": "f612e403599f133a49d6dd071b948d9c51db05610c77b5f44ff345f11e95695b"
+  },
+  "sample_B_H_aggregate.npz": {
+   "fold": "B",
+   "variable": "H",
+   "level": "aggregate",
+   "series": 2,
+   "hours": 26304,
+   "cells": 5260,
+   "share": 0.09998479318734793,
+   "sha256": "7fb321ad287e6f0e4f3173818ab1d8cd22407700056f61caee40414b79a20d4f"
+  },
+  "sample_B_PV_building.npz": {
+   "fold": "B",
+   "variable": "PV",
+   "level": "building",
+   "series": 46,
+   "hours": 26304,
+   "cells": 120980,
+   "share": 0.09998479318734793,
+   "sha256": "46a8f5a27f27a2c7edac9bec54729ed7bc7f125ec0e5bc7cd174fa0b2674308d"
+  },
+  "sample_B_PV_aggregate.npz": {
+   "fold": "B",
+   "variable": "PV",
+   "level": "aggregate",
+   "series": 1,
+   "hours": 26304,
+   "cells": 2630,
+   "share": 0.09998479318734793,
+   "sha256": "11c6922be7b1e80434d1a770aeb802f323e0e77733f4585111c0cfb97425f8c2"
+  }
+ }
+}

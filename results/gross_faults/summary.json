@@ -1,0 +1,31 @@
+{
+ "task": "gross-fault candidates before an R5 revision (analysis only; no version changed)",
+ "archive_sha256": "6e206eec75566888b80e29cb254fd3214ac16b8675099c2f493a2dcab9032726",
+ "ks": [
+  20,
+  50
+ ],
+ "roles": {
+  "E": "decision",
+  "PV": "decision",
+  "C": "information",
+  "H": "information"
+ },
+ "runtime_s": 12.6,
+ "checks": {
+  "E_r5_recomputed_equals_stored": true,
+  "E_code3_is_raw_above_code_threshold": true,
+  "E_B50_subset_of_B20": true,
+  "PV_r5_recomputed_equals_stored": true,
+  "PV_code3_is_raw_above_code_threshold": true,
+  "PV_B50_subset_of_B20": true,
+  "C_r5_recomputed_equals_stored": true,
+  "C_code3_is_raw_above_code_threshold": true,
+  "C_B50_subset_of_B20": true,
+  "H_r5_recomputed_equals_stored": true,
+  "H_code3_is_raw_above_code_threshold": true,
+  "H_B50_subset_of_B20": true,
+  "rule_cells_rows_match_A_or_B20": true,
+  "bn139_code3_equals_tcca_outliers": true
+ }
+}

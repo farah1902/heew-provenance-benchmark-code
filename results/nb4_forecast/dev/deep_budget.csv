@@ -1,0 +1,10 @@
+family,horizon,part,fits,gpu_h,improving_at_last_check,best_at_last_check,gpu
+nhits,da,aggregate_refit,30,0.1516581062363889,10,0,Tesla T4
+nhits,da,refit,30,1.0453630560730558,24,24,Tesla T4
+nhits,da,search,120,2.687778365836387,99,92,Tesla T4
+nhits,h1,aggregate_refit,30,0.18745460350277768,23,20,Tesla T4
+nhits,h1,refit,30,2.4589570984063873,23,22,Tesla T4
+nhits,h1,search,120,4.266617936008609,98,96,Tesla T4
+patchtst,da,aggregate_refit,30,1.0576635931669442,12,3,Tesla T4
+patchtst,da,refit,30,1.2514651208605565,19,14,Tesla T4
+patchtst,da,search,120,2.716542126510276,66,38,Tesla T4

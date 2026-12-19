@@ -1,0 +1,234 @@
+{
+ "decision_ref": "D63 item 2 (pre-stated 2026-12-13)",
+ "lags": [
+  -12,
+  -11,
+  -10,
+  -9,
+  -8,
+  -7,
+  -6,
+  -5,
+  -4,
+  -3,
+  -2,
+  -1,
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "min_pairs": 168,
+ "heew_lag_2016": -3.0,
+ "kphx_temp_peak_hour_2016": 16.0,
+ "sites": {
+  "Bull": {
+   "D": 1.0,
+   "monthly_offsets": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    3.0
+   ],
+   "months_consistent": 11,
+   "other_sites": [
+    "Eagle",
+    "Fox",
+    "Hog",
+    "Moose"
+   ],
+   "median_lag_other_sites": -3.0,
+   "offset_vs_other_sites": 1.0,
+   "temp_peak_hour": 16.0,
+   "temp_peak_vs_KPHX": 0.0,
+   "conditions": {
+    "1_D_in_2_3_4": false,
+    "2_months_within_1h_ge_10": true,
+    "3_offset_vs_other_sites_within_1h": true,
+    "4_temp_peak_within_1h_of_KPHX": true
+   },
+   "meets_all": false
+  },
+  "Eagle": {
+   "D": 5.0,
+   "monthly_offsets": [
+    6.0,
+    7.0,
+    5.0,
+    4.0,
+    4.0,
+    5.0,
+    5.0,
+    5.0,
+    4.0,
+    4.0,
+    5.0,
+    9.0
+   ],
+   "months_consistent": 10,
+   "other_sites": [
+    "Bull",
+    "Fox",
+    "Hog",
+    "Moose"
+   ],
+   "median_lag_other_sites": -3.0,
+   "offset_vs_other_sites": 5.0,
+   "temp_peak_hour": 15.0,
+   "temp_peak_vs_KPHX": -1.0,
+   "conditions": {
+    "1_D_in_2_3_4": false,
+    "2_months_within_1h_ge_10": true,
+    "3_offset_vs_other_sites_within_1h": true,
+    "4_temp_peak_within_1h_of_KPHX": true
+   },
+   "meets_all": false
+  },
+  "Fox": {
+   "D": -1.0,
+   "monthly_offsets": [
+    0.0,
+    0.0,
+    -1.0,
+    -1.0,
+    -2.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    0.0
+   ],
+   "months_consistent": 12,
+   "other_sites": [
+    "Bull",
+    "Eagle",
+    "Hog",
+    "Moose"
+   ],
+   "median_lag_other_sites": -2.0,
+   "offset_vs_other_sites": -2.0,
+   "temp_peak_hour": 17.0,
+   "temp_peak_vs_KPHX": 1.0,
+   "conditions": {
+    "1_D_in_2_3_4": false,
+    "2_months_within_1h_ge_10": true,
+    "3_offset_vs_other_sites_within_1h": true,
+    "4_temp_peak_within_1h_of_KPHX": true
+   },
+   "meets_all": false
+  },
+  "Hog": {
+   "D": 1.0,
+   "monthly_offsets": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    3.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    2.0
+   ],
+   "months_consistent": 11,
+   "other_sites": [
+    "Bull",
+    "Eagle",
+    "Fox",
+    "Moose"
+   ],
+   "median_lag_other_sites": -3.0,
+   "offset_vs_other_sites": 1.0,
+   "temp_peak_hour": 16.0,
+   "temp_peak_vs_KPHX": 0.0,
+   "conditions": {
+    "1_D_in_2_3_4": false,
+    "2_months_within_1h_ge_10": true,
+    "3_offset_vs_other_sites_within_1h": true,
+    "4_temp_peak_within_1h_of_KPHX": true
+   },
+   "meets_all": false
+  },
+  "Moose": {
+   "D": -2.0,
+   "monthly_offsets": [
+    0.0,
+    -1.0,
+    -2.0,
+    -3.0,
+    -3.0,
+    -2.0,
+    -2.0,
+    -2.0,
+    -3.0,
+    -3.0,
+    -2.0,
+    0.0
+   ],
+   "months_consistent": 10,
+   "other_sites": [
+    "Bull",
+    "Eagle",
+    "Fox",
+    "Hog"
+   ],
+   "median_lag_other_sites": -2.0,
+   "offset_vs_other_sites": -3.0,
+   "temp_peak_hour": 15.0,
+   "temp_peak_vs_KPHX": -1.0,
+   "conditions": {
+    "1_D_in_2_3_4": false,
+    "2_months_within_1h_ge_10": true,
+    "3_offset_vs_other_sites_within_1h": true,
+    "4_temp_peak_within_1h_of_KPHX": true
+   },
+   "meets_all": false
+  }
+ },
+ "site_timezones": {
+  "Bull": "US/Central",
+  "Eagle": "US/Eastern",
+  "Fox": "US/Mountain",
+  "Hog": "US/Central",
+  "Moose": "US/Eastern"
+ },
+ "decision_eagle": "exclude Eagle from part (ii) (four sites)",
+ "other_sites_meeting_the_rule": [],
+ "chilled_water_lags_2016": {
+  "HEEW": -2.0,
+  "Bull": 0.0,
+  "Eagle": 3.0,
+  "Fox": -3.0,
+  "Hog": -2.0,
+  "Moose": -4.0
+ },
+ "checks": {
+  "only_2016_hours": true,
+  "heew_reference_lag_defined": true,
+  "every_site_year_lag_defined": true,
+  "kphx_peak_defined": true
+ },
+ "all_checks_true": true
+}

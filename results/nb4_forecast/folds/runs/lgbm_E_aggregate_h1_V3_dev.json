@@ -1,0 +1,130 @@
+{
+ "key": "lgbm_E_aggregate_h1_V3_dev",
+ "settings": {
+  "design": "D51",
+  "family": "lgbm",
+  "variable": "E",
+  "level": "aggregate",
+  "horizon": "h1",
+  "version": "V3",
+  "fold": "dev",
+  "eval_year": 2017,
+  "train_years": [
+   2014,
+   2016
+  ],
+  "seeds": [
+   0
+  ],
+  "archive": "6e206eec75566888",
+  "dev_settings_hash": "c0629667c754e660",
+  "dev_input_hash": "feaf4f4bcad47435",
+  "selected": 7,
+  "rounds": {
+   "0": 1669
+  }
+ },
+ "settings_hash": "d1153ebda282e919",
+ "input_hash": "797613c0c0fe2ec1",
+ "n_series": 2,
+ "names": [
+  "CN01",
+  "CN04"
+ ],
+ "own_scale": [
+  64.97553286074734,
+  158.6216433874418
+ ],
+ "dropped": [],
+ "runtime_s": 11.050117200007662,
+ "dev_reproduced": true,
+ "code": {
+  "tool": "2e1c9bab90a998c6",
+  "forecast": "cbc89ef930377eee",
+  "nb4_models": "99924c4839e61a88",
+  "deep": "828cca6236632133"
+ },
+ "backend": "local CPU (Intel64 Family 6 Model 140 Stepping 1, GenuineIntel), 8 threads",
+ "versions": {
+  "python": "3.12.1",
+  "numpy": "1.26.4",
+  "pandas": "2.2.0",
+  "lightgbm": "4.6.0"
+ },
+ "test_years_used": [],
+ "selected": 7,
+ "config": {
+  "learning_rate": 0.039738911021492476,
+  "num_leaves": 63,
+  "min_data_in_leaf": 20,
+  "feature_fraction": 0.7725715344704005,
+  "bagging_fraction": 0.9585477860020954,
+  "lambda_l2": 1.8295328334780057,
+  "objective": "l1"
+ },
+ "refits": [
+  {
+   "seed": 0,
+   "rounds": 1669,
+   "fit_s": 9.20590309999534,
+   "build_s": 0.1484106999996584,
+   "n_train_rows": 50006,
+   "model_file": "lgbm_E_aggregate_h1_V3_s0_dev.txt.gz",
+   "model_sha": "5579011d6facc022",
+   "dev_reproduced": true
+  }
+ ],
+ "pipeline": {
+  "feature_names": [
+   "y_tau_m0",
+   "y_tau_m1",
+   "y_tau_m2",
+   "y_tau_m3",
+   "y_t_m24",
+   "y_t_m48",
+   "y_t_m168",
+   "y_t_m336",
+   "mean24_tau",
+   "mean168_tau",
+   "w_Temperature",
+   "w_Dew_Point",
+   "w_Humidity",
+   "w_Wind_Speed",
+   "w_Wind_Gust",
+   "w_Pressure",
+   "w_Precip",
+   "hour",
+   "weekday",
+   "month",
+   "holiday",
+   "series"
+  ],
+  "categorical": [
+   21
+  ],
+  "series_codes": "index in names",
+  "params": {
+   "feature_pre_filter": false,
+   "verbose": -1,
+   "max_bin": 255,
+   "force_row_wise": true,
+   "deterministic": true,
+   "num_threads": 8,
+   "learning_rate": 0.039738911021492476,
+   "num_leaves": 63,
+   "min_data_in_leaf": 20,
+   "feature_fraction": 0.7725715344704005,
+   "bagging_fraction": 0.9585477860020954,
+   "lambda_l2": 1.8295328334780057,
+   "objective": "l1",
+   "metric": "l1",
+   "bagging_freq": 1
+  },
+  "seed_params": [
+   "bagging_seed",
+   "feature_fraction_seed"
+  ],
+  "own_scale_rule": "mean |y_t - y_{t-168}| over the version's target pairs in the fold's training years",
+  "design": "forecast.design (D38 item 3)"
+ }
+}

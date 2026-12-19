@@ -1,0 +1,351 @@
+{
+ "notebook": "NB1_provenance",
+ "python": "3.12.1",
+ "numpy": "1.26.4",
+ "pandas": "2.2.0",
+ "matplotlib": "3.8.3",
+ "runtime_s": 317.3,
+ "archive_sha256": "6e206eec75566888b80e29cb254fd3214ac16b8675099c2f493a2dcab9032726",
+ "checks": {
+  "codes_equal_audit_mask": true,
+  "code_counts_equal_audit_5_1": true,
+  "tcca_reproduces_published_E": true,
+  "tcca_reproduces_published_PV": true,
+  "tcca_reproduces_published_C": true,
+  "tcca_reproduces_published_H": true,
+  "filled_cells_have_fill_labels": true,
+  "deleted_equal_audit_5_2": true,
+  "zero_runs_equal_audit": true,
+  "phi_equal_audit": true,
+  "weather_filled_equal_audit": true
+ },
+ "code_counts": {
+  "Electricity": {
+   "0 unchanged": 11081749,
+   "1 filled_from_empty": 6100,
+   "2 filled_from_code": 28734,
+   "3 replaced_value": 15098,
+   "4 deleted_to_minus1": 31,
+   "5 placeholder_empty": 346303,
+   "6 placeholder_code": 118521
+  },
+  "PV": {
+   "0 unchanged": 3601178,
+   "1 filled_from_empty": 1072,
+   "2 filled_from_code": 13,
+   "3 replaced_value": 15143,
+   "4 deleted_to_minus1": 0,
+   "5 placeholder_empty": 351331,
+   "6 placeholder_code": 7627799
+  },
+  "Cooling": {
+   "0 unchanged": 6819910,
+   "1 filled_from_empty": 4795,
+   "2 filled_from_code": 32186,
+   "3 replaced_value": 44087,
+   "4 deleted_to_minus1": 873172,
+   "5 placeholder_empty": 347608,
+   "6 placeholder_code": 3474778
+  },
+  "Heat": {
+   "0 unchanged": 3430743,
+   "1 filled_from_empty": 3205,
+   "2 filled_from_code": 2,
+   "3 replaced_value": 54690,
+   "4 deleted_to_minus1": 1971691,
+   "5 placeholder_empty": 349198,
+   "6 placeholder_code": 5787007
+  }
+ },
+ "zero_runs": [
+  {
+   "variable": "Cooling",
+   "n_runs": 1956,
+   "n_files": 81,
+   "hours": 521662
+  },
+  {
+   "variable": "Electricity",
+   "n_runs": 583,
+   "n_files": 102,
+   "hours": 284760
+  },
+  {
+   "variable": "Heat",
+   "n_runs": 2741,
+   "n_files": 44,
+   "hours": 903583
+  },
+  {
+   "variable": "PV",
+   "n_runs": 688,
+   "n_files": 42,
+   "hours": 146543
+  }
+ ],
+ "weather": {
+  "filled_cells": 1309,
+  "filled_hours": 187,
+  "impossible_TTdRH0_hours": 15,
+  "impossible_P0_hours": 3,
+  "impossible_hours": 17,
+  "impossible_hours_also_in_raw": 17,
+  "first_impossible": "2015-08-31 22:00"
+ },
+ "phi": [
+  {
+   "series": "Total",
+   "variable": "Electricity",
+   "energy_share_pct": 0.6801347392918881,
+   "hours_phi_gt0": 30961,
+   "hours_phi_gt_10pct": 1542,
+   "hours_phi_gt_50pct": 19,
+   "max_phi_pct": 100.0
+  },
+  {
+   "series": "CN01",
+   "variable": "Electricity",
+   "energy_share_pct": 0.02117657664606104,
+   "hours_phi_gt0": 23,
+   "hours_phi_gt_10pct": 21,
+   "hours_phi_gt_50pct": 19,
+   "max_phi_pct": 100.0
+  },
+  {
+   "series": "CN02",
+   "variable": "Electricity",
+   "energy_share_pct": 0.09456281257173617,
+   "hours_phi_gt0": 1096,
+   "hours_phi_gt_10pct": 61,
+   "hours_phi_gt_50pct": 18,
+   "max_phi_pct": 100.0
+  },
+  {
+   "series": "CN03",
+   "variable": "Electricity",
+   "energy_share_pct": 0.7941515577854642,
+   "hours_phi_gt0": 27758,
+   "hours_phi_gt_10pct": 2354,
+   "hours_phi_gt_50pct": 19,
+   "max_phi_pct": 100.0
+  },
+  {
+   "series": "CN04",
+   "variable": "Electricity",
+   "energy_share_pct": 0.0727878016245328,
+   "hours_phi_gt0": 6167,
+   "hours_phi_gt_10pct": 29,
+   "hours_phi_gt_50pct": 19,
+   "max_phi_pct": 100.0
+  },
+  {
+   "series": "Total",
+   "variable": "PV",
+   "energy_share_pct": 0.2714396048955795,
+   "hours_phi_gt0": 7440,
+   "hours_phi_gt_10pct": 834,
+   "hours_phi_gt_50pct": 191,
+   "max_phi_pct": 100.0
+  },
+  {
+   "series": "CN01",
+   "variable": "PV",
+   "energy_share_pct": 0.011643218185506475,
+   "hours_phi_gt0": 9,
+   "hours_phi_gt_10pct": 9,
+   "hours_phi_gt_50pct": 9,
+   "max_phi_pct": 100.0
+  },
+  {
+   "series": "CN02",
+   "variable": "PV",
+   "energy_share_pct": 4.906973281788813,
+   "hours_phi_gt0": 814,
+   "hours_phi_gt_10pct": 814,
+   "hours_phi_gt_50pct": 814,
+   "max_phi_pct": 100.0
+  },
+  {
+   "series": "CN03",
+   "variable": "PV",
+   "energy_share_pct": 0.23983757809294642,
+   "hours_phi_gt0": 248,
+   "hours_phi_gt_10pct": 215,
+   "hours_phi_gt_50pct": 20,
+   "max_phi_pct": 100.0
+  },
+  {
+   "series": "CN04",
+   "variable": "PV",
+   "energy_share_pct": 36.679016091509666,
+   "hours_phi_gt0": 6506,
+   "hours_phi_gt_10pct": 6506,
+   "hours_phi_gt_50pct": 6506,
+   "max_phi_pct": 100.0
+  },
+  {
+   "series": "Total",
+   "variable": "Cooling",
+   "energy_share_pct": 0.37267312342826686,
+   "hours_phi_gt0": 43599,
+   "hours_phi_gt_10pct": 95,
+   "hours_phi_gt_50pct": 19,
+   "max_phi_pct": 100.0
+  },
+  {
+   "series": "CN01",
+   "variable": "Cooling",
+   "energy_share_pct": 0.16861352774644395,
+   "hours_phi_gt0": 150,
+   "hours_phi_gt_10pct": 150,
+   "hours_phi_gt_50pct": 26,
+   "max_phi_pct": 100.0
+  },
+  {
+   "series": "CN02",
+   "variable": "Cooling",
+   "energy_share_pct": 1.9626059143683352,
+   "hours_phi_gt0": 25953,
+   "hours_phi_gt_10pct": 6035,
+   "hours_phi_gt_50pct": 617,
+   "max_phi_pct": 100.0
+  },
+  {
+   "series": "CN03",
+   "variable": "Cooling",
+   "energy_share_pct": 0.2442356945897875,
+   "hours_phi_gt0": 25033,
+   "hours_phi_gt_10pct": 46,
+   "hours_phi_gt_50pct": 19,
+   "max_phi_pct": 100.0
+  },
+  {
+   "series": "CN04",
+   "variable": "Cooling",
+   "energy_share_pct": 0.9209631644906195,
+   "hours_phi_gt0": 8402,
+   "hours_phi_gt_10pct": 2148,
+   "hours_phi_gt_50pct": 70,
+   "max_phi_pct": 100.0
+  },
+  {
+   "series": "Total",
+   "variable": "Heat",
+   "energy_share_pct": 0.6131275038532588,
+   "hours_phi_gt0": 23822,
+   "hours_phi_gt_10pct": 611,
+   "hours_phi_gt_50pct": 20,
+   "max_phi_pct": 100.0
+  },
+  {
+   "series": "CN01",
+   "variable": "Heat",
+   "energy_share_pct": 0.0393093168357319,
+   "hours_phi_gt0": 28,
+   "hours_phi_gt_10pct": 28,
+   "hours_phi_gt_50pct": 28,
+   "max_phi_pct": 100.0
+  },
+  {
+   "series": "CN02",
+   "variable": "Heat",
+   "energy_share_pct": 0.7278834701917782,
+   "hours_phi_gt0": 122,
+   "hours_phi_gt_10pct": 122,
+   "hours_phi_gt_50pct": 122,
+   "max_phi_pct": 100.0
+  },
+  {
+   "series": "CN03",
+   "variable": "Heat",
+   "energy_share_pct": 0.61884401832218,
+   "hours_phi_gt0": 23764,
+   "hours_phi_gt_10pct": 621,
+   "hours_phi_gt_50pct": 20,
+   "max_phi_pct": 100.0
+  },
+  {
+   "series": "CN04",
+   "variable": "Heat",
+   "energy_share_pct": NaN,
+   "hours_phi_gt0": 0,
+   "hours_phi_gt_10pct": 0,
+   "hours_phi_gt_50pct": 0,
+   "max_phi_pct": 0.0
+  }
+ ],
+ "mechanisms": [
+  {
+   "variable": "Electricity",
+   "filled_cells": 49932,
+   "filled_by_neighbour_pair": 26017,
+   "filled_by_random_draw": 23915,
+   "random_draw_pct_of_filled": 47.89513738684611,
+   "theta0_columns_with_positive_raw": 0,
+   "deleted_cells": 31,
+   "deleted_positive_cells": 31,
+   "deleted_positive_by_zero_column_rule": 0,
+   "deleted_positive_by_random_draw_of_minus1": 31,
+   "random_draws_that_wrote_minus1": 777,
+   "columns_with_random_minus1": 4,
+   "deleted_files": 2
+  },
+  {
+   "variable": "PV",
+   "filled_cells": 16228,
+   "filled_by_neighbour_pair": 10245,
+   "filled_by_random_draw": 5983,
+   "random_draw_pct_of_filled": 36.86837564702982,
+   "theta0_columns_with_positive_raw": 0,
+   "deleted_cells": 0,
+   "deleted_positive_cells": 0,
+   "deleted_positive_by_zero_column_rule": 0,
+   "deleted_positive_by_random_draw_of_minus1": 0,
+   "random_draws_that_wrote_minus1": 0,
+   "columns_with_random_minus1": 0,
+   "deleted_files": 0
+  },
+  {
+   "variable": "Cooling",
+   "filled_cells": 81068,
+   "filled_by_neighbour_pair": 51067,
+   "filled_by_random_draw": 30001,
+   "random_draw_pct_of_filled": 37.00720382888439,
+   "theta0_columns_with_positive_raw": 13,
+   "deleted_cells": 873172,
+   "deleted_positive_cells": 142974,
+   "deleted_positive_by_zero_column_rule": 137341,
+   "deleted_positive_by_random_draw_of_minus1": 5633,
+   "random_draws_that_wrote_minus1": 5874,
+   "columns_with_random_minus1": 8,
+   "deleted_files": 17
+  },
+  {
+   "variable": "Heat",
+   "filled_cells": 57897,
+   "filled_by_neighbour_pair": 36828,
+   "filled_by_random_draw": 21069,
+   "random_draw_pct_of_filled": 36.39048655370745,
+   "theta0_columns_with_positive_raw": 20,
+   "deleted_cells": 1971691,
+   "deleted_positive_cells": 151738,
+   "deleted_positive_by_zero_column_rule": 151738,
+   "deleted_positive_by_random_draw_of_minus1": 0,
+   "random_draws_that_wrote_minus1": 0,
+   "columns_with_random_minus1": 0,
+   "deleted_files": 25
+  }
+ ],
+ "k1_window": {
+  "start": "2021-05-18 19:00",
+  "hours": 15
+ },
+ "k4_check": {
+  "hours": 22028,
+  "first": "2014-01-01",
+  "last": "2020-10-18",
+  "published_members_pct": 78.14458063016633,
+  "with_deleted_pct": 80.36571914528574,
+  "r_residual_deleted": 0.20719712571881693
+ }
+}

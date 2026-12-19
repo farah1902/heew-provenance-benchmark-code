@@ -1,0 +1,20 @@
+{
+ "units": 540,
+ "expected": 540,
+ "predictions": 180,
+ "gpu_h": 15.823500006601384,
+ "projected_h_done": 16.127679158343827,
+ "projected_h_total": 16.12767915834383,
+ "pace_vs_projection": 0.9811393103275448,
+ "remaining_h_at_pace": 3.485707048609558e-15,
+ "improving_at_last_check": 374,
+ "best_at_last_check": 309,
+ "gpus": [
+  "Tesla T4"
+ ],
+ "software": {
+  "{\"cuda\": \"13.0\", \"neuralforecast\": \"3.0.2\", \"numpy\": \"2.4.6\", \"pandas\": \"2.2.3\", \"python\": \"3.13.18\", \"pytorch_lightning\": \"2.6.6\", \"ray\": \"2.45.0\", \"torch\": \"2.14.1+cu130\"}": 414,
+  "{\"cuda\": \"13.0\", \"neuralforecast\": \"3.0.2\", \"numpy\": \"2.4.6\", \"pandas\": \"2.2.3\", \"python\": \"3.13.16\", \"pytorch_lightning\": \"2.6.6\", \"ray\": \"2.45.0\", \"torch\": \"2.14.1+cu130\"}": 126
+ },
+ "smoke": false
+}

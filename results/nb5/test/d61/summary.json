@@ -1,0 +1,13 @@
+{
+ "tool": "tools/nb3_forecast_score.py",
+ "scored": true,
+ "rows": 28152,
+ "changed_rows": 4680,
+ "ref_vs_v2_rows": 94,
+ "r_comparison": "D66 within the D69 sample: sampled, eligible, not injected, not changed by any cleaner (per unit, seed)",
+ "d69": "outside the injected cells: the fixed 10 % sample (src/cell_sample.py; R, changed cells, ref vs V2)",
+ "sample_manifest_sha256": "e3c830eb004a94902789ab371c407092ca58e54039bb25bf83090a93fa7cc33a",
+ "cpu_cells_without_prediction": 0,
+ "cpu_cells_without_prediction_files": [],
+ "runtime_s": 1231.8
+}

@@ -1,0 +1,158 @@
+{
+ "key": "lgbm_C_aggregate_da_V2_B",
+ "settings": {
+  "design": "D58",
+  "family": "lgbm",
+  "variable": "C",
+  "level": "aggregate",
+  "horizon": "da",
+  "version": "V2",
+  "fold": "B",
+  "eval_year": 2020,
+  "train_years": [
+   2014,
+   2019
+  ],
+  "seeds": [
+   0,
+   1
+  ],
+  "archive": "6e206eec75566888",
+  "dev_settings_hash": "89803976c75bc37f",
+  "dev_input_hash": "febd0135dc5a3e78",
+  "selected": 8,
+  "rounds": {
+   "0": 162,
+   "1": 109
+  },
+  "eval_years": [
+   2020,
+   2021,
+   2022
+  ]
+ },
+ "settings_hash": "a1ee7219310fbd1d",
+ "input_hash": "5ec47e86efea9d62",
+ "n_series": 5,
+ "names": [
+  "CN01",
+  "CN02",
+  "CN03",
+  "CN04",
+  "Total"
+ ],
+ "own_scale": [
+  41.22595952653685,
+  90.33435156548303,
+  1010.957283441517,
+  193.91895990836198,
+  1247.3790859424716
+ ],
+ "dropped": [],
+ "runtime_s": 4.157389800006058,
+ "dev_reproduced": false,
+ "code": {
+  "tool": "2e1c9bab90a998c6",
+  "forecast": "cbc89ef930377eee",
+  "nb4_models": "99924c4839e61a88",
+  "deep": "828cca6236632133"
+ },
+ "backend": "local CPU (Intel64 Family 6 Model 140 Stepping 1, GenuineIntel), 8 threads",
+ "versions": {
+  "python": "3.12.1",
+  "numpy": "1.26.4",
+  "pandas": "2.2.0",
+  "lightgbm": "4.6.0"
+ },
+ "test_years_used": [
+  2020,
+  2021,
+  2022
+ ],
+ "selected": 8,
+ "config": {
+  "learning_rate": 0.1860022351469325,
+  "num_leaves": 63,
+  "min_data_in_leaf": 200,
+  "feature_fraction": 0.6779604932439347,
+  "bagging_fraction": 0.752743078621692,
+  "lambda_l2": 3.5481039427298535,
+  "objective": "l1"
+ },
+ "refits": [
+  {
+   "seed": 0,
+   "rounds": 162,
+   "fit_s": 1.7587683999881847,
+   "build_s": 0.4932889000046998,
+   "n_train_rows": 262710,
+   "model_file": "lgbm_C_aggregate_da_V2_s0_B.txt.gz",
+   "model_sha": "d7f759565d4158b0",
+   "dev_reproduced": null
+  },
+  {
+   "seed": 1,
+   "rounds": 109,
+   "fit_s": 1.2814564000000246,
+   "build_s": 0.4932889000046998,
+   "n_train_rows": 262710,
+   "model_file": "lgbm_C_aggregate_da_V2_s1_B.txt.gz",
+   "model_sha": "958e48d639d8a64e",
+   "dev_reproduced": null
+  }
+ ],
+ "pipeline": {
+  "feature_names": [
+   "y_tau_m0",
+   "y_tau_m1",
+   "y_tau_m2",
+   "y_tau_m3",
+   "y_t_m24",
+   "y_t_m48",
+   "y_t_m168",
+   "y_t_m336",
+   "mean24_tau",
+   "mean168_tau",
+   "w_Temperature",
+   "w_Dew_Point",
+   "w_Humidity",
+   "w_Wind_Speed",
+   "w_Wind_Gust",
+   "w_Pressure",
+   "w_Precip",
+   "hour",
+   "weekday",
+   "month",
+   "holiday",
+   "lead",
+   "series"
+  ],
+  "categorical": [
+   22
+  ],
+  "series_codes": "index in names",
+  "params": {
+   "feature_pre_filter": false,
+   "verbose": -1,
+   "max_bin": 255,
+   "force_row_wise": true,
+   "deterministic": true,
+   "num_threads": 8,
+   "learning_rate": 0.1860022351469325,
+   "num_leaves": 63,
+   "min_data_in_leaf": 200,
+   "feature_fraction": 0.6779604932439347,
+   "bagging_fraction": 0.752743078621692,
+   "lambda_l2": 3.5481039427298535,
+   "objective": "l1",
+   "metric": "l1",
+   "bagging_freq": 1
+  },
+  "seed_params": [
+   "bagging_seed",
+   "feature_fraction_seed"
+  ],
+  "own_scale_rule": "mean |y_t - y_{t-168}| over the version's target pairs in the fold's training years",
+  "design": "forecast.design (D38 item 3)"
+ }
+}

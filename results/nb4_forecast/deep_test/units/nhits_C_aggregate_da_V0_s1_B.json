@@ -1,0 +1,253 @@
+{
+ "key": "nhits_C_aggregate_da_V0_s1_B",
+ "settings": {
+  "design": "D59 amended",
+  "family": "nhits",
+  "variable": "C",
+  "level": "aggregate",
+  "horizon": "da",
+  "version": "V0",
+  "fold": "B",
+  "part": "test_fold",
+  "config": 9,
+  "cfg": {
+   "input_size": 168,
+   "learning_rate": 0.0003674158714247844,
+   "batch_size": 64,
+   "windows_batch_size": 512,
+   "scaler_type": "identity",
+   "n_pool_kernel_size": [
+    8,
+    4,
+    1
+   ],
+   "n_freq_downsample": [
+    60,
+    8,
+    1
+   ]
+  },
+  "seed": 1,
+  "max_steps": 3000,
+  "validation": null,
+  "weights": "final",
+  "train_years": [
+   2014,
+   2019
+  ],
+  "test_years": [
+   2020,
+   2021,
+   2022
+  ],
+  "smoke": false,
+  "n_series_smoke": null
+ },
+ "group_file": "test_B_C_aggregate_V0.npz",
+ "group_sha": "989651c34380e083f5c1eb6cac5ca9255b61763e4850ac41cf29ea8dcd45ec35",
+ "deep_sha": "828cca6236632133e5b2a17d5fb79ff2ae69a3a4c0f54f50b757b50c3480642c",
+ "backend": "gpu",
+ "gpu": "Tesla T4",
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "neuralforecast": "3.0.2",
+  "pytorch_lightning": "2.6.6",
+  "ray": "2.45.0"
+ },
+ "n_series": 5,
+ "frame_s": 1.4614000974688679e-05,
+ "fit_s": 62.18230460799896,
+ "predict_s": 0.2025913750003383,
+ "save_s": 0.0993864060001215,
+ "steps": 3000,
+ "train_loss_blocks": [
+  [
+   100,
+   0.6920970267057419
+  ],
+  [
+   200,
+   0.465281979739666
+  ],
+  [
+   300,
+   0.40049267500638963
+  ],
+  [
+   400,
+   0.3623563024401665
+  ],
+  [
+   500,
+   0.3358305528759956
+  ],
+  [
+   600,
+   0.3120372375845909
+  ],
+  [
+   700,
+   0.2945023074746132
+  ],
+  [
+   800,
+   0.2787853991985321
+  ],
+  [
+   900,
+   0.2689583107829094
+  ],
+  [
+   1000,
+   0.24778542265295983
+  ],
+  [
+   1100,
+   0.2215074561536312
+  ],
+  [
+   1200,
+   0.21076828643679618
+  ],
+  [
+   1300,
+   0.20375080451369285
+  ],
+  [
+   1400,
+   0.19817576944828033
+  ],
+  [
+   1500,
+   0.19404847025871277
+  ],
+  [
+   1600,
+   0.19118103697896005
+  ],
+  [
+   1700,
+   0.1837645675241947
+  ],
+  [
+   1800,
+   0.17833681866526604
+  ],
+  [
+   1900,
+   0.1788966663181782
+  ],
+  [
+   2000,
+   0.17316292077302933
+  ],
+  [
+   2100,
+   0.15772613048553466
+  ],
+  [
+   2200,
+   0.15199381858110428
+  ],
+  [
+   2300,
+   0.14936262294650077
+  ],
+  [
+   2400,
+   0.14851594120264053
+  ],
+  [
+   2500,
+   0.14629534602165223
+  ],
+  [
+   2600,
+   0.14501082822680472
+  ],
+  [
+   2700,
+   0.1431142021715641
+  ],
+  [
+   2800,
+   0.14150045067071915
+  ],
+  [
+   2900,
+   0.14007207557559012
+  ],
+  [
+   3000,
+   0.13911753863096238
+  ]
+ ],
+ "train_traj_last": [
+  [
+   2995,
+   0.1337164342403412
+  ],
+  [
+   2996,
+   0.14013318717479706
+  ],
+  [
+   2997,
+   0.13660021126270294
+  ],
+  [
+   2998,
+   0.14465804398059845
+  ],
+  [
+   2999,
+   0.1499347686767578
+  ]
+ ],
+ "pred_finite_share": 1.0,
+ "fit_last_hour": "2019-12-31 23:00:00",
+ "test_years_predicted": [
+  2020,
+  2021,
+  2022
+ ],
+ "test_values_used_for_fit": false,
+ "pipeline": {
+  "model_class": "NHITS",
+  "h": 24,
+  "step_size": 24,
+  "input_size": 168,
+  "futr_exog": [
+   "hour_sin",
+   "hour_cos",
+   "wd_sin",
+   "wd_cos",
+   "month_sin",
+   "month_cos",
+   "holiday",
+   "w_Temperature",
+   "w_Dew_Point",
+   "w_Humidity",
+   "w_Wind_Speed",
+   "w_Wind_Gust",
+   "w_Pressure",
+   "w_Precip"
+  ],
+  "hist_exog": [
+   "filled"
+  ],
+  "inputs": "deep.snaive_fill(x / own) with the version's values x of the bundle file; mask channel 'filled' (N-HiTS)",
+  "calendar": "deep.calendar_features",
+  "weather": "deep.weather_apply(weather_<V>, w_mu, w_sd) (w_mu, w_sd in the .npz)",
+  "own_scale": "own in the .npz (= the bundle file's)",
+  "weights": "nhits_C_aggregate_da_V0_s1_B.pt",
+  "weights_sha256": "92d4e2c721a74ad793e1307f45c294af3ba45e1ca1f8b9fc5219db66ced1e4dc",
+  "n_params": 4767252,
+  "series_order": "names in the .npz (sorted; neuralforecast's order)"
+ },
+ "finished": "2026-12-14 10:52:26"
+}

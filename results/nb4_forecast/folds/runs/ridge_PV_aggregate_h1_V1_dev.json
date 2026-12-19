@@ -1,0 +1,89 @@
+{
+ "key": "ridge_PV_aggregate_h1_V1_dev",
+ "settings": {
+  "design": "D51",
+  "family": "ridge",
+  "variable": "PV",
+  "level": "aggregate",
+  "horizon": "h1",
+  "version": "V1",
+  "fold": "dev",
+  "eval_year": 2017,
+  "train_years": [
+   2014,
+   2016
+  ],
+  "seeds": null,
+  "archive": "6e206eec75566888",
+  "dev_settings_hash": "47f28a6b4155ef7d",
+  "dev_input_hash": "0f5a3d73271b150b",
+  "selected": 9,
+  "rounds": null,
+  "ridge_alphas": "D52: logspace(-5, 5, 20)"
+ },
+ "settings_hash": "7422ca740fdc8979",
+ "input_hash": "83239cff7fd060ba",
+ "n_series": 1,
+ "names": [
+  "CN03"
+ ],
+ "own_scale": [
+  355.6032344128154
+ ],
+ "dropped": [],
+ "runtime_s": 1.345133299999361,
+ "dev_reproduced": true,
+ "code": {
+  "tool": "6c1ac53c29ad0771",
+  "forecast": "cbc89ef930377eee",
+  "nb4_models": "0a1ae73d9ea1cc73",
+  "deep": "7d2514d8c9975a46"
+ },
+ "backend": "local CPU (Intel64 Family 6 Model 140 Stepping 1, GenuineIntel), 8 threads",
+ "versions": {
+  "python": "3.12.1",
+  "numpy": "1.26.4",
+  "pandas": "2.2.0"
+ },
+ "test_years_used": [],
+ "alphas": [
+  1e-05,
+  3.359818286283781e-05,
+  0.00011288378916846884,
+  0.000379269019073225,
+  0.0012742749857031334,
+  0.004281332398719391,
+  0.01438449888287663,
+  0.04832930238571752,
+  0.1623776739188721,
+  0.5455594781168515,
+  1.8329807108324339,
+  6.1584821106602545,
+  20.6913808111479,
+  69.51927961775606,
+  233.57214690901213,
+  784.7599703514607,
+  2636.6508987303555,
+  8858.667904100832,
+  29763.51441631313,
+  100000.0
+ ],
+ "selected": 9,
+ "selected_alpha": 0.5455594781168515,
+ "fit_s": 1.079254000000219,
+ "n_columns": 312,
+ "n_train_rows": [
+  20716
+ ],
+ "model_file": "ridge_PV_aggregate_h1_V1_dev.npz",
+ "model_sha": "323f67d23a572a79",
+ "pipeline": {
+  "temp_mu": 76.90203010948905,
+  "temp_sd": 16.526050608902352,
+  "temperature": "weather column 0, gaps interpolated (ends: nearest), z-scored on the fold's training years",
+  "columns": "Tao terms (forecast.tao_terms; + lead one-hot for da), lags and rolling means (forecast.design, first 10 columns) on the seasonal-naive-filled inputs, their missing-value flags",
+  "standardise": "per series on its training rows (nb4_models)",
+  "own_scale_rule": "mean |y_t - y_{t-168}| over the version's target pairs in the fold's training years",
+  "prediction": "nb4_models.ridge_predict, all alphas, column 'selected'"
+ }
+}

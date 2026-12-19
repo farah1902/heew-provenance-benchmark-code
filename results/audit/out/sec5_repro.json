@@ -1,0 +1,42 @@
+{
+ "work_dir": "data/interim/repro",
+ "python": "3.12.1",
+ "pandas": "2.2.0",
+ "numpy": "1.26.4",
+ "steps": [
+  {
+   "script": "energy_data_cleaning.py",
+   "cwd": "data/interim/repro/energy",
+   "returncode": 0,
+   "seconds": 1460.3,
+   "stderr_tail": "",
+   "stdout_lines": 152
+  },
+  {
+   "script": "energy_data_aggregation.py",
+   "cwd": "data/interim/repro/energy",
+   "returncode": 0,
+   "seconds": 118.5,
+   "stderr_tail": "",
+   "stdout_lines": 0
+  },
+  {
+   "script": "weather_data_cleaning.py",
+   "cwd": "data/interim/repro/weather",
+   "returncode": 0,
+   "seconds": 2.7,
+   "stderr_tail": "",
+   "stdout_lines": 0
+  },
+  {
+   "script": "weather_data_aggregation.py",
+   "cwd": "data/interim/repro/weather",
+   "returncode": 0,
+   "seconds": 1.8,
+   "stderr_tail": "",
+   "stdout_lines": 0
+  }
+ ],
+ "weather_first_row_nan_cols": [],
+ "total_seconds": 1643.7
+}

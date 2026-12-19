@@ -1,0 +1,17 @@
+{
+ "decision": "D65: deep swapped-input predictions of the test folds (seed 0), no score",
+ "scored": false,
+ "models_found": 0,
+ "models_expected": 72,
+ "swapped_found": 0,
+ "swapped_expected": 144,
+ "gates_passed": 0,
+ "gates_exact": 0,
+ "gates_failed": [],
+ "gates": {},
+ "complete": false,
+ "gpu_h": 0.0,
+ "storage_bytes": 0,
+ "files": {},
+ "smoke": false
+}

@@ -1,0 +1,61 @@
+{
+ "decision": "D59 (amended)",
+ "smoke": false,
+ "source": "zip",
+ "units_done": 216,
+ "units_planned": 216,
+ "done_by_fold": {
+  "A": 108,
+  "B": 108
+ },
+ "gpu_h_done": 24.87032450908638,
+ "projection_done_units_h": [
+  16.487803163254057,
+  27.798541723279033
+ ],
+ "remaining_projection_h": [
+  0.0,
+  0.0
+ ],
+ "remaining_at_observed_ratio_h": 0.0,
+ "observed_ratio_to_hi": 0.8946629199710678,
+ "by_model_horizon": {
+  "NHITS_da": {
+   "done": 72,
+   "planned": 72,
+   "gpu_h": 5.386905743632502,
+   "ratio_to_hi": 0.9800368838095409
+  },
+  "NHITS_h1": {
+   "done": 72,
+   "planned": 72,
+   "gpu_h": 11.180493373063328,
+   "ratio_to_hi": 0.9379695096827557
+  },
+  "PatchTST_da": {
+   "done": 72,
+   "planned": 72,
+   "gpu_h": 8.302925392390554,
+   "ratio_to_hi": 0.7997411471773085
+  }
+ },
+ "gpus": [
+  "Tesla T4"
+ ],
+ "checks": {
+  "units": 216,
+  "max_weather_param_diff": 3.552713678800501e-15,
+  "cpu_input_hashes": {
+   "matched": 144,
+   "pending": 0
+  }
+ },
+ "notebook_code_cells_changed": [
+  5,
+  6
+ ],
+ "sessions": [
+  "summary_2026-12-14_141140.json"
+ ],
+ "note": "no score here; test folds are run once (D08); scores after all 216 units"
+}

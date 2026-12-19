@@ -1,0 +1,93 @@
+{
+ "decision": "D60 (one scoring pass), D64",
+ "commit": "e52c9218f560389fdd9eabedfd1ba038c0530b50",
+ "checks": {
+  "deep_test_folds_done": true,
+  "deep_test_units_done": "216/216",
+  "cpu_test_folds_pred_files": 512,
+  "d61_predictions_complete": true,
+  "d61_pred_files": 208,
+  "d61_nhits_complete": true,
+  "d61_nhits_files": "151/151 of the D67 set (152 pulled)",
+  "nb6_predictions_complete": true,
+  "nb6_pred_files": 24,
+  "swapped_pred_A": "256/256 (D68: LightGBM seed 0)",
+  "swapped_A_gates_missing": "0 of 64 groups",
+  "swapped_A_complete": true,
+  "swapped_pred_B": "256/256 (D68: LightGBM seed 0)",
+  "swapped_B_gates_missing": "0 of 64 groups",
+  "swapped_B_complete": true,
+  "d69_sample": "16 files, content hashes match the manifest",
+  "d69_sample_ok": true,
+  "deep_swapped": "0/144, gates failed []; D67: not required (no Colab time left), the test-fold decomposition covers the CPU models",
+  "already_run": false,
+  "ready": true
+ },
+ "steps": [
+  {
+   "step": "nb5_A",
+   "command": "tools/nb5_analysis.py --fold A --scoring-pass",
+   "start": "2026-12-16T00:57:12",
+   "runtime_s": 1466.8,
+   "exit_code": 0
+  },
+  {
+   "step": "nb5_B",
+   "command": "tools/nb5_analysis.py --fold B --scoring-pass",
+   "start": "2026-12-16T01:21:39",
+   "runtime_s": 2280.7,
+   "exit_code": 0
+  },
+  {
+   "step": "d61",
+   "command": "tools/nb3_forecast_score.py --scoring-pass --out results/nb5/test/d61",
+   "start": "2026-12-16T01:59:40",
+   "runtime_s": 2.5,
+   "exit_code": 1
+  },
+  {
+   "step": "d61",
+   "command": "tools/nb3_forecast_score.py --scoring-pass --out results/nb5/test/d61",
+   "start": "2026-12-16T02:04:00",
+   "runtime_s": 1233.7,
+   "exit_code": 0
+  },
+  {
+   "step": "nb6",
+   "command": "tools/nb6_forecast_score.py --scoring-pass --out results/nb5/test/nb6",
+   "start": "2026-12-16T02:24:34",
+   "runtime_s": 41.3,
+   "exit_code": 0
+  }
+ ],
+ "resumed": [
+  {
+   "time": "2026-12-16T02:04:00",
+   "commit": "8a67cb7cb18f338b53c3bef98b41988bcc8b3b63",
+   "from_step": "d61",
+   "reason": "D61 step stopped in its input check (KeyError: 6 Cooling files missing from the prediction manifest), 2.5 s, no output written; manifest repaired from the files' sidecar meta and run.log gates (tools/nb3_forecast_run.py --repair-manifest), tools/d61_precheck.py ok",
+   "checks": {
+    "deep_test_folds_done": true,
+    "deep_test_units_done": "216/216",
+    "cpu_test_folds_pred_files": 512,
+    "d61_predictions_complete": true,
+    "d61_pred_files": 208,
+    "d61_nhits_complete": true,
+    "d61_nhits_files": "151/151 of the D67 set (152 pulled)",
+    "nb6_predictions_complete": true,
+    "nb6_pred_files": 24,
+    "swapped_pred_A": "256/256 (D68: LightGBM seed 0)",
+    "swapped_A_gates_missing": "0 of 64 groups",
+    "swapped_A_complete": true,
+    "swapped_pred_B": "256/256 (D68: LightGBM seed 0)",
+    "swapped_B_gates_missing": "0 of 64 groups",
+    "swapped_B_complete": true,
+    "d69_sample": "16 files, content hashes match the manifest",
+    "d69_sample_ok": true,
+    "deep_swapped": "0/144, gates failed []; D67: not required (no Colab time left), the test-fold decomposition covers the CPU models",
+    "already_run": true,
+    "ready": false
+   }
+  }
+ ]
+}

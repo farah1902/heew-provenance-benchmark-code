@@ -1,0 +1,17 @@
+fold,eval_year,variable,version,status,buildings,cells,cells_zero,buildings_positive,cells_positive,buildings_with_series_in_version
+dev,2017,E,V0,no E_del_col cells,0,0,0,0,0,0
+dev,2017,E,V1,no E_del_col cells,0,0,0,0,0,0
+dev,2017,E,V2,no E_del_col cells,0,0,0,0,0,0
+dev,2017,E,V3,no E_del_col cells,0,0,0,0,0,0
+dev,2017,C,V0,"no series, not forecastable",11,96360,96360,0,0,0
+dev,2017,C,V1,series present; accuracy on raw > 0 cells,11,96360,96360,0,0,11
+dev,2017,C,V2,series present; accuracy on raw > 0 cells,11,96360,96360,0,0,11
+dev,2017,C,V3,series present; accuracy on raw > 0 cells (V3 not in the dev loop),11,96360,96360,0,0,11
+dev,2017,H,V0,"no series, not forecastable",19,166426,144743,9,21683,0
+dev,2017,H,V1,series present; accuracy on raw > 0 cells,19,166426,144743,9,21683,19
+dev,2017,H,V2,series present; accuracy on raw > 0 cells,19,166426,144743,9,21683,19
+dev,2017,H,V3,series present; accuracy on raw > 0 cells (V3 not in the dev loop),19,166426,144743,9,21683,19
+dev,2017,PV,V0,no E_del_col cells,0,0,0,0,0,0
+dev,2017,PV,V1,no E_del_col cells,0,0,0,0,0,0
+dev,2017,PV,V2,no E_del_col cells,0,0,0,0,0,0
+dev,2017,PV,V3,no E_del_col cells,0,0,0,0,0,0

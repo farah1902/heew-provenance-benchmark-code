@@ -1,0 +1,5 @@
+variable,code4_valid_cells,code4_cells_in_EX_columns,code4_cells_in_other_columns,code4_cells_Z_for_E_PV,code4_cells_present_V1,code4_cells_present_V2,code4_cells_R5_in_V2,code4_cells_present_V3
+E,31,0,31,0,31,31,0,0
+PV,0,0,0,0,0,0,0,0
+C,873172,867539,5633,0,873172,873172,0,855149
+H,1971691,1971691,0,0,1971691,1971691,0,1943982

@@ -1,0 +1,58 @@
+{
+ "tool": "tools/nb5_analysis.py",
+ "fold": "A",
+ "label": "test fold A",
+ "periods": [
+  "2018",
+  "2019",
+  "fold"
+ ],
+ "train_years": [
+  2014,
+  2017
+ ],
+ "parts": [
+  "decomposition"
+ ],
+ "boot": 1000,
+ "boot_block_h": 168,
+ "boot_seed": 64,
+ "dm_lag": "h-1",
+ "ratio_groups": "fill-method",
+ "dm_boot_check": 0.0,
+ "rep_class": "plausible",
+ "out": "results\\nb5\\test\\plausibility\\plausible\\A",
+ "prediction_files": 364,
+ "models": [
+  "lgbm",
+  "naive_daily",
+  "naive_weekly",
+  "nhits",
+  "patchtst",
+  "ridge"
+ ],
+ "runtime_s": 438.2,
+ "runtime_s_per_group": {
+  "E_building_h1": 45.6,
+  "E_building_da": 55.7,
+  "C_building_h1": 43.3,
+  "C_building_da": 55.0,
+  "H_building_h1": 16.5,
+  "H_building_da": 14.1,
+  "PV_building_h1": 16.0,
+  "PV_building_da": 13.7
+ },
+ "python": "3.12.1",
+ "numpy": "1.26.4",
+ "pandas": "2.2.0",
+ "unlabelled_filled_cells": {},
+ "outputs": [
+  "decomposition.csv",
+  "decomposition_scores.csv",
+  "peaks.csv",
+  "summary_parts.json",
+  "tables.md",
+  "version_tests.csv"
+ ],
+ "overlap_dev": null
+}

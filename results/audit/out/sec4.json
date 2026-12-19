@@ -1,0 +1,577 @@
+{
+ "negatives": [
+  {
+   "variable": "Electricity",
+   "negative_cells": 14,
+   "files": 1,
+   "building_files": 1,
+   "min_value": -0.5,
+   "cells_eq_minus0p01": 0
+  },
+  {
+   "variable": "PV",
+   "negative_cells": 0,
+   "files": 0,
+   "building_files": 0,
+   "min_value": NaN,
+   "cells_eq_minus0p01": 0
+  },
+  {
+   "variable": "Cooling",
+   "negative_cells": 323,
+   "files": 6,
+   "building_files": 6,
+   "min_value": -0.5,
+   "cells_eq_minus0p01": 2
+  },
+  {
+   "variable": "Heat",
+   "negative_cells": 0,
+   "files": 0,
+   "building_files": 0,
+   "min_value": NaN,
+   "cells_eq_minus0p01": 0
+  },
+  {
+   "variable": "Total Energy",
+   "negative_cells": 0,
+   "files": 0,
+   "building_files": 0,
+   "min_value": NaN,
+   "cells_eq_minus0p01": 0
+  },
+  {
+   "variable": "Emission",
+   "negative_cells": 236678,
+   "files": 27,
+   "building_files": 27,
+   "min_value": -0.532,
+   "cells_eq_minus0p01": 6647
+  }
+ ],
+ "neg_files": {
+  "C": [
+   "BN018",
+   "BN055",
+   "BN056",
+   "BN105",
+   "BN123",
+   "BN142"
+  ],
+  "E": [
+   "BN053"
+  ]
+ },
+ "pv_night": {
+  "region": {
+   "file": "Total",
+   "total_PV": 118342283.958,
+   "night_cells_gt0": 32870,
+   "night_share_pct": 0.23942949935000438,
+   "deep_night_cells_gt0": 19722,
+   "deep_night_share_pct": 0.13662663470090133
+  },
+  "n_files": 51,
+  "n_buildings": 46,
+  "buildings_night_share_gt1pct": 7,
+  "total_night_cells_buildings": 282619
+ },
+ "te_ghg": {
+  "TE_negative": 0,
+  "GHG_negative": 236678,
+  "GHG_negative_files": 27,
+  "GHG_negative_files_with_PV": 27,
+  "GHG_negative_region": 0,
+  "GHG_negative_CN": 0,
+  "GHG_negative_when_TE0": 53124
+ },
+ "seasonality": {
+  "monthly": {
+   "1": {
+    "Electricity": 21601.43,
+    "Cooling": 3144.65,
+    "Heat": 8.56,
+    "PV": 1048.29
+   },
+   "2": {
+    "Electricity": 22467.21,
+    "Cooling": 3718.45,
+    "Heat": 8.02,
+    "PV": 1357.08
+   },
+   "3": {
+    "Electricity": 22721.04,
+    "Cooling": 4765.08,
+    "Heat": 6.86,
+    "PV": 1666.28
+   },
+   "4": {
+    "Electricity": 24308.01,
+    "Cooling": 6262.29,
+    "Heat": 6.08,
+    "PV": 1906.01
+   },
+   "5": {
+    "Electricity": 23666.11,
+    "Cooling": 7276.26,
+    "Heat": 5.23,
+    "PV": 1976.72
+   },
+   "6": {
+    "Electricity": 27717.77,
+    "Cooling": 10182.87,
+    "Heat": 4.56,
+    "PV": 1777.73
+   },
+   "7": {
+    "Electricity": 31146.5,
+    "Cooling": 12552.54,
+    "Heat": 4.37,
+    "PV": 1578.81
+   },
+   "8": {
+    "Electricity": 32547.95,
+    "Cooling": 12985.28,
+    "Heat": 4.55,
+    "PV": 1574.3
+   },
+   "9": {
+    "Electricity": 31357.2,
+    "Cooling": 11249.86,
+    "Heat": 4.71,
+    "PV": 1553.67
+   },
+   "10": {
+    "Electricity": 26227.69,
+    "Cooling": 7601.63,
+    "Heat": 5.43,
+    "PV": 1463.99
+   },
+   "11": {
+    "Electricity": 24010.78,
+    "Cooling": 4827.89,
+    "Heat": 6.83,
+    "PV": 1186.01
+   },
+   "12": {
+    "Electricity": 21481.49,
+    "Cooling": 3150.77,
+    "Heat": 8.34,
+    "PV": 913.49
+   }
+  },
+  "peak_month": {
+   "Electricity": 8,
+   "Cooling": 8,
+   "Heat": 1,
+   "PV": 5
+  },
+  "low_month": {
+   "Electricity": 12,
+   "Cooling": 1,
+   "Heat": 7,
+   "PV": 12
+  }
+ },
+ "weather_ranges": [
+  {
+   "check": "Dew Point > Temperature",
+   "cleaned": 0,
+   "raw": 0
+  },
+  {
+   "check": "Dew Point exactly 0",
+   "cleaned": 119,
+   "raw": 119
+  },
+  {
+   "check": "Humidity < 0 or > 100",
+   "cleaned": 0,
+   "raw": 0
+  },
+  {
+   "check": "Humidity exactly 0",
+   "cleaned": 17,
+   "raw": 17
+  },
+  {
+   "check": "Precip < 0",
+   "cleaned": 0,
+   "raw": 0
+  },
+  {
+   "check": "Pressure < 29 or > 31 inHg",
+   "cleaned": 76604,
+   "raw": 76417
+  },
+  {
+   "check": "Pressure exactly 0",
+   "cleaned": 3,
+   "raw": 3
+  },
+  {
+   "check": "Temperature < 20 F or > 122 F",
+   "cleaned": 15,
+   "raw": 15
+  },
+  {
+   "check": "Temperature exactly 0",
+   "cleaned": 15,
+   "raw": 15
+  },
+  {
+   "check": "Wind Gust = 0 (no gust reported)",
+   "cleaned": 73879,
+   "raw": 73717
+  },
+  {
+   "check": "Wind Gust > 0 and < Wind Speed",
+   "cleaned": 1,
+   "raw": 0
+  },
+  {
+   "check": "Wind Speed < 0",
+   "cleaned": 0,
+   "raw": 0
+  }
+ ],
+ "pressure_quantiles": [
+  0.0,
+  28.45,
+  28.7,
+  29.06,
+  29.28
+ ],
+ "spikes": [
+  {
+   "file": "Total",
+   "variable": "Electricity",
+   "p50": 24904.575,
+   "p99_99": 44509.86255299845,
+   "max": 45834.36,
+   "n_gt_p99_99": 8,
+   "q75": 29014.192499999997,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 1.8403992037607548
+  },
+  {
+   "file": "Total",
+   "variable": "PV",
+   "p50": 65.83500000000001,
+   "p99_99": 7502.899728499953,
+   "max": 7677.194,
+   "n_gt_p99_99": 8,
+   "q75": 3117.3112499999997,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 116.61265284423179
+  },
+  {
+   "file": "Total",
+   "variable": "Cooling",
+   "p50": 6476.6900000000005,
+   "p99_99": 20351.280000499937,
+   "max": 20680.448,
+   "n_gt_p99_99": 8,
+   "q75": 10254.5,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 3.193058182497541
+  },
+  {
+   "file": "Total",
+   "variable": "Heat",
+   "p50": 5.72,
+   "p99_99": 14.05289379999973,
+   "max": 14.965,
+   "n_gt_p99_99": 8,
+   "q75": 7.285,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 2.6162587412587412
+  },
+  {
+   "file": "Total",
+   "variable": "Total Energy",
+   "p50": 167.356,
+   "p99_99": 394.25515039999783,
+   "max": 401.995,
+   "n_gt_p99_99": 8,
+   "q75": 226.65925,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 2.4020351824852413
+  },
+  {
+   "file": "Total",
+   "variable": "Emission",
+   "p50": 25.745,
+   "p99_99": 61.125111299999986,
+   "max": 61.957,
+   "n_gt_p99_99": 8,
+   "q75": 35.17125,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 2.406564381433288
+  },
+  {
+   "file": "CN01",
+   "variable": "Electricity",
+   "p50": 1022.87,
+   "p99_99": 2325.4680629999843,
+   "max": 2400.73,
+   "n_gt_p99_99": 8,
+   "q75": 1257.9225000000001,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 2.3470529001730425
+  },
+  {
+   "file": "CN01",
+   "variable": "PV",
+   "p50": 0.13,
+   "p99_99": 66.6844519999996,
+   "max": 68.34,
+   "n_gt_p99_99": 8,
+   "q75": 31.14,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 525.6923076923077
+  },
+  {
+   "file": "CN01",
+   "variable": "Cooling",
+   "p50": 181.025,
+   "p99_99": 771.1201359999925,
+   "max": 821.86,
+   "n_gt_p99_99": 8,
+   "q75": 311.2975,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 4.5400359066427285
+  },
+  {
+   "file": "CN01",
+   "variable": "Heat",
+   "p50": 0.08,
+   "p99_99": 0.5,
+   "max": 0.55,
+   "n_gt_p99_99": 3,
+   "q75": 0.15,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 6.875
+  },
+  {
+   "file": "CN01",
+   "variable": "Total Energy",
+   "p50": 5.813,
+   "p99_99": 15.505900599999354,
+   "max": 16.058,
+   "n_gt_p99_99": 8,
+   "q75": 7.882,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 2.7624290383622916
+  },
+  {
+   "file": "CN01",
+   "variable": "Emission",
+   "p50": 0.918,
+   "p99_99": 2.4533338999999685,
+   "max": 2.534,
+   "n_gt_p99_99": 8,
+   "q75": 1.244,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 2.7603485838779953
+  },
+  {
+   "file": "CN02",
+   "variable": "Electricity",
+   "p50": 1512.75,
+   "p99_99": 3156.5206809998394,
+   "max": 3299.362,
+   "n_gt_p99_99": 8,
+   "q75": 1830.4225000000001,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 2.181035861841018
+  },
+  {
+   "file": "CN02",
+   "variable": "PV",
+   "p50": 0.4,
+   "p99_99": 49.7,
+   "max": 49.74,
+   "n_gt_p99_99": 7,
+   "q75": 9.85,
+   "n_gt_5xQ75": 159.0,
+   "max_over_p50": 124.35
+  },
+  {
+   "file": "CN02",
+   "variable": "Cooling",
+   "p50": 186.64,
+   "p99_99": 964.389099999927,
+   "max": 1088.035,
+   "n_gt_p99_99": 8,
+   "q75": 372.0625,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 5.829591727389628
+  },
+  {
+   "file": "CN02",
+   "variable": "Heat",
+   "p50": 0.03,
+   "p99_99": 0.44,
+   "max": 0.44,
+   "n_gt_p99_99": 0,
+   "q75": 0.09,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 14.666666666666668
+  },
+  {
+   "file": "CN02",
+   "variable": "Total Energy",
+   "p50": 7.577,
+   "p99_99": 21.492782499999738,
+   "max": 23.136,
+   "n_gt_p99_99": 8,
+   "q75": 10.353,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 3.0534512339976243
+  },
+  {
+   "file": "CN02",
+   "variable": "Emission",
+   "p50": 1.202,
+   "p99_99": 3.401890399999916,
+   "max": 3.683,
+   "n_gt_p99_99": 8,
+   "q75": 1.642,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 3.0640599001663893
+  },
+  {
+   "file": "CN03",
+   "variable": "Electricity",
+   "p50": 21009.015,
+   "p99_99": 38513.44218399994,
+   "max": 39515.04,
+   "n_gt_p99_99": 8,
+   "q75": 24701.00625,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 1.8808611446086358
+  },
+  {
+   "file": "CN03",
+   "variable": "PV",
+   "p50": 63.0,
+   "p99_99": 7391.679749999922,
+   "max": 7562.544,
+   "n_gt_p99_99": 8,
+   "q75": 3069.4475,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 120.04038095238096
+  },
+  {
+   "file": "CN03",
+   "variable": "Cooling",
+   "p50": 5461.1810000000005,
+   "p99_99": 16224.520444999607,
+   "max": 16527.981,
+   "n_gt_p99_99": 8,
+   "q75": 8533.72625,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 3.0264481254146305
+  },
+  {
+   "file": "CN03",
+   "variable": "Heat",
+   "p50": 5.6,
+   "p99_99": 13.977354299998842,
+   "max": 14.715,
+   "n_gt_p99_99": 8,
+   "q75": 7.11,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 2.6276785714285715
+  },
+  {
+   "file": "CN03",
+   "variable": "Total Energy",
+   "p50": 141.825,
+   "p99_99": 325.0021452999981,
+   "max": 336.629,
+   "n_gt_p99_99": 8,
+   "q75": 191.27425,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 2.373551912568306
+  },
+  {
+   "file": "CN03",
+   "variable": "Emission",
+   "p50": 21.689,
+   "p99_99": 50.11822259999998,
+   "max": 51.307,
+   "n_gt_p99_99": 8,
+   "q75": 29.568,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 2.3655770206095257
+  },
+  {
+   "file": "CN04",
+   "variable": "Electricity",
+   "p50": 1354.525,
+   "p99_99": 3809.95103799982,
+   "max": 4270.418,
+   "n_gt_p99_99": 8,
+   "q75": 1665.0,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 3.1527051918569238
+  },
+  {
+   "file": "CN04",
+   "variable": "PV",
+   "p50": 0.0,
+   "p99_99": 5.2,
+   "max": 5.2,
+   "n_gt_p99_99": 0,
+   "q75": 0.0,
+   "n_gt_5xQ75": NaN,
+   "max_over_p50": NaN
+  },
+  {
+   "file": "CN04",
+   "variable": "Cooling",
+   "p50": 595.98,
+   "p99_99": 2907.9535144998367,
+   "max": 2960.66,
+   "n_gt_p99_99": 8,
+   "q75": 1131.51,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 4.967717037484479
+  },
+  {
+   "file": "CN04",
+   "variable": "Heat",
+   "p50": NaN,
+   "p99_99": NaN,
+   "max": NaN,
+   "n_gt_p99_99": 0,
+   "q75": NaN,
+   "n_gt_5xQ75": NaN,
+   "max_over_p50": NaN
+  },
+  {
+   "file": "CN04",
+   "variable": "Total Energy",
+   "p50": 12.179,
+   "p99_99": 40.169222599999976,
+   "max": 41.518,
+   "n_gt_p99_99": 8,
+   "q75": 18.302,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 3.4089826750964773
+  },
+  {
+   "file": "CN04",
+   "variable": "Emission",
+   "p50": 1.938,
+   "p99_99": 6.390445199999958,
+   "max": 6.608,
+   "n_gt_p99_99": 8,
+   "q75": 2.913,
+   "n_gt_5xQ75": 0.0,
+   "max_over_p50": 3.409700722394221
+  }
+ ]
+}

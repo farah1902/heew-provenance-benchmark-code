@@ -1,0 +1,29 @@
+version,column,missing,filled_by_us_S
+V0,Temperature,0,0
+V0,Dew Point,0,0
+V0,Humidity,0,0
+V0,Wind Speed,0,0
+V0,Wind Gust,0,0
+V0,Pressure,0,0
+V0,Precip,0,0
+V1,Temperature,187,0
+V1,Dew Point,187,0
+V1,Humidity,187,0
+V1,Wind Speed,187,0
+V1,Wind Gust,187,0
+V1,Pressure,187,0
+V1,Precip,187,0
+V2,Temperature,114,88
+V2,Dew Point,114,88
+V2,Humidity,114,88
+V2,Wind Speed,106,81
+V2,Wind Gust,106,81
+V2,StationPressure,106,84
+V2,Precip,106,81
+V3,Temperature,187,0
+V3,Dew Point,187,0
+V3,Humidity,187,0
+V3,Wind Speed,187,0
+V3,Wind Gust,187,0
+V3,Pressure,187,0
+V3,Precip,187,0

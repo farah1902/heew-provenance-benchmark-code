@@ -1,0 +1,143 @@
+{
+ "heew_per_variable": [
+  {
+   "variable": "Electricity",
+   "columns_with_raw_values": 146,
+   "tcca_theta_zero_columns": 0,
+   "tcca_theta_zero_positive_readings": 0,
+   "shesd_rounding_level_columns": 0,
+   "shesd_rounding_level_at_cap_columns": 0,
+   "both_theta_zero_and_rounding_level": 0,
+   "shesd_removed_in_rounding_level_columns": 0,
+   "shesd_removed_zero_in_rounding_level_columns": 0,
+   "shesd_removed_in_top_cap_in_rounding_level_columns": 0,
+   "rounding_level_median_zero_share": NaN,
+   "rounding_level_median_mode_share": NaN
+  },
+  {
+   "variable": "PV",
+   "columns_with_raw_values": 46,
+   "tcca_theta_zero_columns": 0,
+   "tcca_theta_zero_positive_readings": 0,
+   "shesd_rounding_level_columns": 1,
+   "shesd_rounding_level_at_cap_columns": 1,
+   "both_theta_zero_and_rounding_level": 0,
+   "shesd_removed_in_rounding_level_columns": 1577,
+   "shesd_removed_zero_in_rounding_level_columns": 0,
+   "shesd_removed_in_top_cap_in_rounding_level_columns": 1577,
+   "rounding_level_median_zero_share": 0.6883859515658679,
+   "rounding_level_median_mode_share": 0.6883859515658679
+  },
+  {
+   "variable": "Cooling",
+   "columns_with_raw_values": 102,
+   "tcca_theta_zero_columns": 13,
+   "tcca_theta_zero_positive_readings": 138426,
+   "shesd_rounding_level_columns": 14,
+   "shesd_rounding_level_at_cap_columns": 13,
+   "both_theta_zero_and_rounding_level": 13,
+   "shesd_removed_in_rounding_level_columns": 21377,
+   "shesd_removed_zero_in_rounding_level_columns": 2925,
+   "shesd_removed_in_top_cap_in_rounding_level_columns": 21377,
+   "rounding_level_median_zero_share": 0.8440598453150754,
+   "rounding_level_median_mode_share": 0.8440598453150754
+  },
+  {
+   "variable": "Heat",
+   "columns_with_raw_values": 70,
+   "tcca_theta_zero_columns": 25,
+   "tcca_theta_zero_positive_readings": 151738,
+   "shesd_rounding_level_columns": 42,
+   "shesd_rounding_level_at_cap_columns": 32,
+   "both_theta_zero_and_rounding_level": 25,
+   "shesd_removed_in_rounding_level_columns": 54517,
+   "shesd_removed_zero_in_rounding_level_columns": 0,
+   "shesd_removed_in_top_cap_in_rounding_level_columns": 54517,
+   "rounding_level_median_zero_share": 0.8155398894355126,
+   "rounding_level_median_mode_share": 0.8155398894355126
+  }
+ ],
+ "bdg2_rounding_level_per_meter": [
+  {
+   "meter": "electricity",
+   "rounding_level_columns": 23,
+   "release_cleaned": 23,
+   "release_at_cap": 15,
+   "release_removed": 5042,
+   "release_removed_zero": 0,
+   "release_removed_in_top_cap": 4925
+  },
+  {
+   "meter": "chilledwater",
+   "rounding_level_columns": 68,
+   "release_cleaned": 66,
+   "release_at_cap": 61,
+   "release_removed": 21041,
+   "release_removed_zero": 0,
+   "release_removed_in_top_cap": 21041
+  },
+  {
+   "meter": "gas",
+   "rounding_level_columns": 54,
+   "release_cleaned": 50,
+   "release_at_cap": 45,
+   "release_removed": 16201,
+   "release_removed_zero": 0,
+   "release_removed_in_top_cap": 15858
+  },
+  {
+   "meter": "hotwater",
+   "rounding_level_columns": 61,
+   "release_cleaned": 56,
+   "release_at_cap": 53,
+   "release_removed": 18178,
+   "release_removed_zero": 0,
+   "release_removed_in_top_cap": 18177
+  },
+  {
+   "meter": "irrigation",
+   "rounding_level_columns": 33,
+   "release_cleaned": 32,
+   "release_at_cap": 19,
+   "release_removed": 6962,
+   "release_removed_zero": 0,
+   "release_removed_in_top_cap": 6962
+  },
+  {
+   "meter": "solar",
+   "rounding_level_columns": 1,
+   "release_cleaned": 1,
+   "release_at_cap": 1,
+   "release_removed": 349,
+   "release_removed_zero": 0,
+   "release_removed_in_top_cap": 349
+  },
+  {
+   "meter": "steam",
+   "rounding_level_columns": 34,
+   "release_cleaned": 30,
+   "release_at_cap": 26,
+   "release_removed": 8982,
+   "release_removed_zero": 0,
+   "release_removed_in_top_cap": 8964
+  },
+  {
+   "meter": "water",
+   "rounding_level_columns": 63,
+   "release_cleaned": 57,
+   "release_at_cap": 42,
+   "release_removed": 14318,
+   "release_removed_zero": 0,
+   "release_removed_in_top_cap": 14318
+  }
+ ],
+ "bdg2_rounding_level_total": {
+  "rounding_level_columns": 337,
+  "release_cleaned": 315,
+  "release_at_cap": 262,
+  "release_removed": 91073,
+  "release_removed_zero": 0,
+  "release_removed_in_top_cap": 90594
+ },
+ "bdg2_columns_checked_mode_share_gt_0_5": 374
+}

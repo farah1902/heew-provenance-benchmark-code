@@ -1,0 +1,17 @@
+fold,variable,level,series,ex,status,pairs
+dev,C,building,BN055,False,zero,15598
+dev,C,building,BN105,False,zero,15599
+2018,C,building,BN055,False,zero,24346
+2018,C,building,BN105,False,zero,24347
+2019,C,building,BN055,False,zero,33104
+2019,C,building,BN105,False,zero,33105
+2020,C,building,BN055,False,zero,41864
+2020,C,building,BN105,False,zero,41865
+2021,C,building,BN055,False,zero,50646
+2021,C,building,BN105,False,zero,50647
+2022,C,building,BN055,False,zero,59364
+2022,C,building,BN105,False,zero,59365
+A,C,building,BN055,False,zero,24346
+A,C,building,BN105,False,zero,24347
+B,C,building,BN055,False,zero,41864
+B,C,building,BN105,False,zero,41865

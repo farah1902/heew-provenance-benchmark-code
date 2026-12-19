@@ -1,0 +1,231 @@
+{
+ "key": "patchtst_E_building_da_V0_s0_B",
+ "settings": {
+  "design": "D59 amended",
+  "family": "patchtst",
+  "variable": "E",
+  "level": "building",
+  "horizon": "da",
+  "version": "V0",
+  "fold": "B",
+  "part": "test_fold",
+  "config": 0,
+  "cfg": {
+   "input_size": 336,
+   "learning_rate": 0.001,
+   "batch_size": 32,
+   "windows_batch_size": 1024,
+   "scaler_type": "identity",
+   "hidden_size": 128,
+   "n_heads": 16,
+   "patch_len": 16,
+   "stride": 8,
+   "revin": true
+  },
+  "seed": 0,
+  "max_steps": 3000,
+  "validation": null,
+  "weights": "final",
+  "train_years": [
+   2014,
+   2019
+  ],
+  "test_years": [
+   2020,
+   2021,
+   2022
+  ],
+  "smoke": false,
+  "n_series_smoke": null
+ },
+ "group_file": "test_B_E_building_V0.npz",
+ "group_sha": "6c26aae931013a90a510fea07012d90284c95a795cfa4a8d0a4b7f0bba51dea6",
+ "deep_sha": "828cca6236632133e5b2a17d5fb79ff2ae69a3a4c0f54f50b757b50c3480642c",
+ "backend": "gpu",
+ "gpu": "Tesla T4",
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "neuralforecast": "3.0.2",
+  "pytorch_lightning": "2.6.6",
+  "ray": "2.45.0"
+ },
+ "n_series": 146,
+ "frame_s": 2.4640992309996363,
+ "fit_s": 421.3472318519998,
+ "predict_s": 9.454934737999793,
+ "save_s": 1.0465341939998325,
+ "steps": 3000,
+ "train_loss_blocks": [
+  [
+   100,
+   1.074325941801071
+  ],
+  [
+   200,
+   0.8214768761396408
+  ],
+  [
+   300,
+   0.7756080955266953
+  ],
+  [
+   400,
+   0.7578522700071335
+  ],
+  [
+   500,
+   0.741732280254364
+  ],
+  [
+   600,
+   0.7288443553447723
+  ],
+  [
+   700,
+   0.727352865934372
+  ],
+  [
+   800,
+   0.7150958520174027
+  ],
+  [
+   900,
+   0.718205069899559
+  ],
+  [
+   1000,
+   0.7120353662967682
+  ],
+  [
+   1100,
+   0.7122816652059555
+  ],
+  [
+   1200,
+   0.725675972700119
+  ],
+  [
+   1300,
+   0.7032175296545029
+  ],
+  [
+   1400,
+   0.6974649024009705
+  ],
+  [
+   1500,
+   0.6950925695896149
+  ],
+  [
+   1600,
+   0.7166192424297333
+  ],
+  [
+   1700,
+   0.709208111166954
+  ],
+  [
+   1800,
+   0.6992259556055069
+  ],
+  [
+   1900,
+   0.7026524257659912
+  ],
+  [
+   2000,
+   0.696452048420906
+  ],
+  [
+   2100,
+   0.7044484663009644
+  ],
+  [
+   2200,
+   0.6997634172439575
+  ],
+  [
+   2300,
+   0.7067925655841827
+  ],
+  [
+   2400,
+   0.7211728483438492
+  ],
+  [
+   2500,
+   0.7209185534715652
+  ],
+  [
+   2600,
+   0.792595985531807
+  ],
+  [
+   2700,
+   0.7288375496864319
+  ],
+  [
+   2800,
+   0.7205621910095215
+  ],
+  [
+   2900,
+   0.7085236382484436
+  ],
+  [
+   3000,
+   0.711089728474617
+  ]
+ ],
+ "train_traj_last": [
+  [
+   2995,
+   0.7458868026733398
+  ],
+  [
+   2996,
+   0.6898792386054993
+  ],
+  [
+   2997,
+   0.7147672772407532
+  ],
+  [
+   2998,
+   0.6774618029594421
+  ],
+  [
+   2999,
+   0.734501302242279
+  ]
+ ],
+ "pred_finite_share": 1.0,
+ "fit_last_hour": "2019-12-31 23:00:00",
+ "test_years_predicted": [
+  2020,
+  2021,
+  2022
+ ],
+ "test_values_used_for_fit": false,
+ "pipeline": {
+  "model_class": "PatchTST",
+  "h": 24,
+  "step_size": 24,
+  "input_size": 336,
+  "futr_exog": [],
+  "hist_exog": [],
+  "inputs": "deep.snaive_fill(x / own) with the version's values x of the bundle file; mask channel 'filled' (N-HiTS)",
+  "calendar": "deep.calendar_features",
+  "weather": "deep.weather_apply(weather_<V>, w_mu, w_sd) (w_mu, w_sd in the .npz)",
+  "own_scale": "own in the .npz (= the bundle file's)",
+  "weights": "patchtst_E_building_da_V0_s0_B.pt",
+  "weights_sha256": "7cd0e0861e91bbeec1d53a967eadbcc131d2f7b0d6802f7ae46321d235a39725",
+  "n_params": 535585,
+  "series_order": "names in the .npz (sorted; neuralforecast's order)"
+ },
+ "finished": "2026-12-13 18:20:08"
+}

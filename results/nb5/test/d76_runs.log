@@ -1,0 +1,52 @@
+22:16:52 start nw A
+22:16:53 fold A: 364 prediction files; models ['lgbm', 'naive_daily', 'naive_weekly', 'nhits', 'patchtst', 'ridge']
+22:18:39 E building h1: 25 prediction files, 106.1 s
+22:18:44 E aggregate h1: 25 prediction files, 4.6 s
+22:20:15 C building h1: 25 prediction files, 90.7 s
+22:20:19 C aggregate h1: 25 prediction files, 4.5 s
+22:20:48 H building h1: 16 prediction files, 28.8 s
+22:20:51 H aggregate h1: 16 prediction files, 2.8 s
+22:21:19 PV building h1: 16 prediction files, 28.2 s
+22:21:21 PV aggregate h1: 16 prediction files, 2.3 s
+22:21:29 NB5 A: done in 276.1 s; outputs in results/nb5/test/robust_dm/A/
+{}
+22:21:30 end nw A exit 0
+22:21:30 start nw B
+22:21:32 fold B: 364 prediction files; models ['lgbm', 'naive_daily', 'naive_weekly', 'nhits', 'patchtst', 'ridge']
+22:25:20 E building h1: 25 prediction files, 227.9 s
+22:25:30 E aggregate h1: 25 prediction files, 10.0 s
+22:28:59 C building h1: 25 prediction files, 209.1 s
+22:29:17 C aggregate h1: 25 prediction files, 17.6 s
+22:31:01 H building h1: 16 prediction files, 103.9 s
+22:31:08 H aggregate h1: 16 prediction files, 7.2 s
+22:32:22 PV building h1: 16 prediction files, 74.2 s
+22:32:28 PV aggregate h1: 16 prediction files, 6.1 s
+22:32:52 NB5 B: done in 680.1 s; outputs in results/nb5/test/robust_dm/B/
+{}
+22:32:53 end nw B exit 0
+22:32:53 start R A
+22:32:56 fold A: 364 prediction files; models ['lgbm', 'naive_daily', 'naive_weekly', 'nhits', 'patchtst', 'ridge']
+22:36:50 E building h1: 25 prediction files, 234.2 s
+22:42:17 E building da: 34 prediction files, 326.5 s
+22:45:54 C building h1: 25 prediction files, 217.1 s
+22:49:55 C building da: 34 prediction files, 240.9 s
+22:51:03 H building h1: 16 prediction files, 68.1 s
+22:52:11 H building da: 16 prediction files, 67.8 s
+22:53:12 PV building h1: 16 prediction files, 61.2 s
+22:54:10 PV building da: 16 prediction files, 57.4 s
+22:54:25 NB5 A: done in 1289.4 s; outputs in results/nb5/test/R_by_code/A/
+{}
+22:54:26 end R A exit 0
+22:54:26 start R B
+22:54:28 fold B: 364 prediction files; models ['lgbm', 'naive_daily', 'naive_weekly', 'nhits', 'patchtst', 'ridge']
+23:01:00 E building h1: 25 prediction files, 391.3 s
+23:08:26 E building da: 34 prediction files, 446.1 s
+23:12:51 C building h1: 25 prediction files, 265.3 s
+23:18:14 C building da: 34 prediction files, 322.6 s
+23:20:04 H building h1: 16 prediction files, 110.6 s
+23:21:42 H building da: 16 prediction files, 97.0 s
+23:22:48 PV building h1: 16 prediction files, 66.0 s
+23:23:55 PV building da: 16 prediction files, 67.7 s
+23:24:21 NB5 B: done in 1792.6 s; outputs in results/nb5/test/R_by_code/B/
+{}
+23:24:22 end R B exit 0

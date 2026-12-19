@@ -1,0 +1,1080 @@
+{
+ "categories": {
+  "Electricity": {
+   "unchanged": 11081749,
+   "filled_from_empty": 6100,
+   "filled_from_code": 28734,
+   "replaced_value": 15098,
+   "deleted_to_minus1": 31,
+   "placeholder_empty": 346303,
+   "placeholder_code": 118521,
+   "filled_total (1+2+3)": 49932
+  },
+  "PV": {
+   "unchanged": 3601178,
+   "filled_from_empty": 1072,
+   "filled_from_code": 13,
+   "replaced_value": 15143,
+   "deleted_to_minus1": 0,
+   "placeholder_empty": 351331,
+   "placeholder_code": 7627799,
+   "filled_total (1+2+3)": 16228
+  },
+  "Cooling": {
+   "unchanged": 6819910,
+   "filled_from_empty": 4795,
+   "filled_from_code": 32186,
+   "replaced_value": 44087,
+   "deleted_to_minus1": 873172,
+   "placeholder_empty": 347608,
+   "placeholder_code": 3474778,
+   "filled_total (1+2+3)": 81068
+  },
+  "Heat": {
+   "unchanged": 3430743,
+   "filled_from_empty": 3205,
+   "filled_from_code": 2,
+   "replaced_value": 54690,
+   "deleted_to_minus1": 1971691,
+   "placeholder_empty": 349198,
+   "placeholder_code": 5787007,
+   "filled_total (1+2+3)": 57897
+  }
+ },
+ "deleted": [
+  {
+   "variable": "Cooling",
+   "files": 17,
+   "deleted_cells": 873172,
+   "deleted_positive": 142974
+  },
+  {
+   "variable": "Electricity",
+   "files": 2,
+   "deleted_cells": 31,
+   "deleted_positive": 31
+  },
+  {
+   "variable": "Heat",
+   "files": 25,
+   "deleted_cells": 1971691,
+   "deleted_positive": 151738
+  }
+ ],
+ "deleted_detail": {
+  "n_columns": 44,
+  "n_columns_whole": 36,
+  "n_columns_q75_zero": 37
+ },
+ "by_year": {
+  "Cooling": {
+   "2014": 15032,
+   "2015": 14380,
+   "2016": 12530,
+   "2017": 9171,
+   "2018": 7165,
+   "2019": 5493,
+   "2020": 7868,
+   "2021": 5657,
+   "2022": 3772
+  },
+  "Electricity": {
+   "2014": 2168,
+   "2015": 2450,
+   "2016": 4988,
+   "2017": 1976,
+   "2018": 3966,
+   "2019": 2230,
+   "2020": 3308,
+   "2021": 14091,
+   "2022": 14755
+  },
+  "Heat": {
+   "2014": 7090,
+   "2015": 5009,
+   "2016": 5064,
+   "2017": 2289,
+   "2018": 4626,
+   "2019": 6434,
+   "2020": 5940,
+   "2021": 8969,
+   "2022": 12476
+  },
+  "PV": {
+   "2014": 1630,
+   "2015": 472,
+   "2016": 828,
+   "2017": 3183,
+   "2018": 3740,
+   "2019": 2032,
+   "2020": 2821,
+   "2021": 1509,
+   "2022": 13
+  }
+ },
+ "E_year_month": {
+  "2014": {
+   "1": 136,
+   "2": 257,
+   "3": 537,
+   "4": 185,
+   "5": 52,
+   "6": 0,
+   "7": 11,
+   "8": 78,
+   "9": 188,
+   "10": 285,
+   "11": 274,
+   "12": 165
+  },
+  "2015": {
+   "1": 208,
+   "2": 240,
+   "3": 352,
+   "4": 232,
+   "5": 174,
+   "6": 60,
+   "7": 60,
+   "8": 81,
+   "9": 259,
+   "10": 259,
+   "11": 292,
+   "12": 233
+  },
+  "2016": {
+   "1": 223,
+   "2": 250,
+   "3": 317,
+   "4": 209,
+   "5": 210,
+   "6": 30,
+   "7": 24,
+   "8": 850,
+   "9": 868,
+   "10": 1121,
+   "11": 439,
+   "12": 447
+  },
+  "2017": {
+   "1": 484,
+   "2": 125,
+   "3": 100,
+   "4": 47,
+   "5": 58,
+   "6": 28,
+   "7": 16,
+   "8": 140,
+   "9": 180,
+   "10": 149,
+   "11": 525,
+   "12": 124
+  },
+  "2018": {
+   "1": 356,
+   "2": 926,
+   "3": 553,
+   "4": 266,
+   "5": 59,
+   "6": 51,
+   "7": 35,
+   "8": 156,
+   "9": 201,
+   "10": 548,
+   "11": 438,
+   "12": 377
+  },
+  "2019": {
+   "1": 302,
+   "2": 402,
+   "3": 201,
+   "4": 219,
+   "5": 42,
+   "6": 66,
+   "7": 72,
+   "8": 169,
+   "9": 289,
+   "10": 171,
+   "11": 93,
+   "12": 204
+  },
+  "2020": {
+   "1": 143,
+   "2": 161,
+   "3": 40,
+   "4": 3,
+   "5": 0,
+   "6": 1,
+   "7": 38,
+   "8": 909,
+   "9": 318,
+   "10": 25,
+   "11": 427,
+   "12": 1243
+  },
+  "2021": {
+   "1": 1906,
+   "2": 1300,
+   "3": 1079,
+   "4": 1249,
+   "5": 2716,
+   "6": 519,
+   "7": 588,
+   "8": 693,
+   "9": 720,
+   "10": 981,
+   "11": 1115,
+   "12": 1225
+  },
+  "2022": {
+   "1": 1270,
+   "2": 1296,
+   "3": 1172,
+   "4": 2075,
+   "5": 1576,
+   "6": 1169,
+   "7": 811,
+   "8": 798,
+   "9": 844,
+   "10": 887,
+   "11": 1401,
+   "12": 1456
+  }
+ },
+ "top_buildings": [
+  {
+   "file": "BN037",
+   "filled_total": 16984,
+   "active_cells": 157776,
+   "filled_share_pct": 10.764628333840381
+  },
+  {
+   "file": "BN053",
+   "filled_total": 6705,
+   "active_cells": 63854,
+   "filled_share_pct": 10.500516803959032
+  },
+  {
+   "file": "BN077",
+   "filled_total": 7902,
+   "active_cells": 78888,
+   "filled_share_pct": 10.016732582902343
+  },
+  {
+   "file": "BN123",
+   "filled_total": 8478,
+   "active_cells": 89145,
+   "filled_share_pct": 9.510348308934882
+  },
+  {
+   "file": "BN033",
+   "filled_total": 13563,
+   "active_cells": 157736,
+   "filled_share_pct": 8.598544403306791
+  },
+  {
+   "file": "BN142",
+   "filled_total": 6853,
+   "active_cells": 88999,
+   "filled_share_pct": 7.700086517826043
+  },
+  {
+   "file": "BN014",
+   "filled_total": 10566,
+   "active_cells": 157776,
+   "filled_share_pct": 6.696836020687557
+  },
+  {
+   "file": "BN139",
+   "filled_total": 5171,
+   "active_cells": 78888,
+   "filled_share_pct": 6.554862590001014
+  },
+  {
+   "file": "BN018",
+   "filled_total": 4722,
+   "active_cells": 74429,
+   "filled_share_pct": 6.344301280414892
+  },
+  {
+   "file": "BN144",
+   "filled_total": 14199,
+   "active_cells": 234154,
+   "filled_share_pct": 6.063957908043425
+  }
+ ],
+ "top_by_var": {
+  "Cooling": {
+   "BN123": 0.1955,
+   "BN033": 0.1708,
+   "BN056": 0.1584,
+   "BN014": 0.1337,
+   "BN142": 0.1302,
+   "BN018": 0.1157,
+   "BN105": 0.0655,
+   "BN028": 0.0436,
+   "BN081": 0.0282,
+   "BN093": 0.0191
+  },
+  "Electricity": {
+   "BN037": 0.2151,
+   "BN053": 0.105,
+   "BN077": 0.1002,
+   "BN139": 0.0655,
+   "BN038": 0.0313,
+   "BN081": 0.0282,
+   "BN142": 0.0252,
+   "BN048": 0.016,
+   "BN018": 0.0121,
+   "BN116": 0.0079
+  },
+  "Heat": {
+   "BN063": 0.1354,
+   "BN095": 0.1306,
+   "BN100": 0.1117,
+   "BN132": 0.0653,
+   "BN052": 0.0649,
+   "BN057": 0.0542,
+   "BN118": 0.0382,
+   "BN045": 0.0295,
+   "BN083": 0.0292,
+   "BN081": 0.0282
+  },
+  "PV": {
+   "BN144": 0.1794,
+   "BN032": 0.0108,
+   "BN115": 0.0025,
+   "BN126": 0.0008,
+   "BN127": 0.0008,
+   "BN047": 0.0007,
+   "BN064": 0.0006,
+   "BN132": 0.0005,
+   "BN079": 0.0004,
+   "BN076": 0.0004
+  }
+ },
+ "region_share": [
+  {
+   "scope": "Region",
+   "variable": "Electricity",
+   "energy_share_pct": 0.6801347392918881,
+   "hours_any_filled": 32251,
+   "hours_share_gt_10pct": 1542,
+   "hours_share_gt_50pct": 19,
+   "max_hourly_share_pct": 100.0,
+   "pct_2014": 0.05400888379067599,
+   "pct_2015": 0.19376433044254643,
+   "pct_2016": 0.202851207444244,
+   "pct_2017": 0.14928339431702894,
+   "pct_2018": 0.11624289204797741,
+   "pct_2019": 0.08563176097885956,
+   "pct_2020": 1.091495758393383,
+   "pct_2021": 2.31954689880592,
+   "pct_2022": 2.1559382335776403
+  },
+  {
+   "scope": "CN01",
+   "variable": "Electricity",
+   "energy_share_pct": 0.02117657664606104,
+   "hours_any_filled": 23,
+   "hours_share_gt_10pct": 21,
+   "hours_share_gt_50pct": 19,
+   "max_hourly_share_pct": 100.0,
+   "pct_2014": 0.0,
+   "pct_2015": 0.0,
+   "pct_2016": 0.014831911493567754,
+   "pct_2017": 0.0,
+   "pct_2018": 0.0,
+   "pct_2019": 0.0,
+   "pct_2020": 0.0,
+   "pct_2021": 0.17710106549142227,
+   "pct_2022": 0.0008786572337208582
+  },
+  {
+   "scope": "CN02",
+   "variable": "Electricity",
+   "energy_share_pct": 0.09456281257173617,
+   "hours_any_filled": 1096,
+   "hours_share_gt_10pct": 61,
+   "hours_share_gt_50pct": 18,
+   "max_hourly_share_pct": 100.0,
+   "pct_2014": 0.02509913897540414,
+   "pct_2015": 0.06637483352224108,
+   "pct_2016": 0.04884085746507531,
+   "pct_2017": 0.04748336407256476,
+   "pct_2018": 0.05990534931577133,
+   "pct_2019": 0.09068602662649089,
+   "pct_2020": 0.10652312593625353,
+   "pct_2021": 0.2794510182618312,
+   "pct_2022": 0.13624863179767016
+  },
+  {
+   "scope": "CN03",
+   "variable": "Electricity",
+   "energy_share_pct": 0.7941515577854642,
+   "hours_any_filled": 29514,
+   "hours_share_gt_10pct": 2354,
+   "hours_share_gt_50pct": 19,
+   "max_hourly_share_pct": 100.0,
+   "pct_2014": 0.06357073408962884,
+   "pct_2015": 0.22161041623163355,
+   "pct_2016": 0.23149802072073924,
+   "pct_2017": 0.1720937522231616,
+   "pct_2018": 0.12343317457813864,
+   "pct_2019": 0.09089891211776918,
+   "pct_2020": 1.2914390053265332,
+   "pct_2021": 2.737119238276091,
+   "pct_2022": 2.5141990795097957
+  },
+  {
+   "scope": "CN04",
+   "variable": "Electricity",
+   "energy_share_pct": 0.0727878016245328,
+   "hours_any_filled": 6167,
+   "hours_share_gt_10pct": 29,
+   "hours_share_gt_50pct": 19,
+   "max_hourly_share_pct": 100.0,
+   "pct_2014": 0.0029734471279565813,
+   "pct_2015": 0.006064900242314799,
+   "pct_2016": 0.018661317598296197,
+   "pct_2017": 0.019854182167510778,
+   "pct_2018": 0.16229274108924768,
+   "pct_2019": 0.07296572233020598,
+   "pct_2020": 0.06558070235669484,
+   "pct_2021": 0.21608720355451544,
+   "pct_2022": 0.09144417017329709
+  },
+  {
+   "scope": "Region",
+   "variable": "PV",
+   "energy_share_pct": 0.2714396048955795,
+   "hours_any_filled": 14955,
+   "hours_share_gt_10pct": 834,
+   "hours_share_gt_50pct": 191,
+   "max_hourly_share_pct": 100.0,
+   "pct_2014": 0.8741453563136877,
+   "pct_2015": 0.902807448642588,
+   "pct_2016": 0.11395077150619409,
+   "pct_2017": 0.24377374765689738,
+   "pct_2018": 0.060278670787042646,
+   "pct_2019": 0.04812061730634162,
+   "pct_2020": 0.024511833014359392,
+   "pct_2021": 0.09409695565051257,
+   "pct_2022": 0.00010269325815913659
+  },
+  {
+   "scope": "CN01",
+   "variable": "PV",
+   "energy_share_pct": 0.011643218185506475,
+   "hours_any_filled": 20,
+   "hours_share_gt_10pct": 9,
+   "hours_share_gt_50pct": 9,
+   "max_hourly_share_pct": 100.0,
+   "pct_2014": 0.0,
+   "pct_2015": 0.0,
+   "pct_2016": 0.023567412073997193,
+   "pct_2017": 0.0,
+   "pct_2018": 0.0,
+   "pct_2019": 0.0,
+   "pct_2020": 0.0,
+   "pct_2021": 0.0819669282879482,
+   "pct_2022": 0.0
+  },
+  {
+   "scope": "CN02",
+   "variable": "PV",
+   "energy_share_pct": 4.906973281788813,
+   "hours_any_filled": 850,
+   "hours_share_gt_10pct": 814,
+   "hours_share_gt_50pct": 814,
+   "max_hourly_share_pct": 100.0,
+   "pct_2014": 2.7821914834813555,
+   "pct_2015": 7.307290111834079,
+   "pct_2016": 7.837217199196978,
+   "pct_2017": 8.59922696373311,
+   "pct_2018": 1.053264464475496,
+   "pct_2019": 3.8932174694029342,
+   "pct_2020": 0.14620804805506732,
+   "pct_2021": 1.6761531928121693,
+   "pct_2022": 0.0
+  },
+  {
+   "scope": "CN03",
+   "variable": "PV",
+   "energy_share_pct": 0.23983757809294642,
+   "hours_any_filled": 257,
+   "hours_share_gt_10pct": 215,
+   "hours_share_gt_50pct": 20,
+   "max_hourly_share_pct": 100.0,
+   "pct_2014": 0.8633328531910732,
+   "pct_2015": 0.8676909093062553,
+   "pct_2016": 0.0569319755611148,
+   "pct_2017": 0.17528352804272967,
+   "pct_2018": 0.03813494236585176,
+   "pct_2019": 0.0003013116381797854,
+   "pct_2020": 0.004628400121993195,
+   "pct_2021": 0.08472647101724233,
+   "pct_2022": 3.6925305965695464e-05
+  },
+  {
+   "scope": "CN04",
+   "variable": "PV",
+   "energy_share_pct": 36.679016091509666,
+   "hours_any_filled": 14153,
+   "hours_share_gt_10pct": 6506,
+   "hours_share_gt_50pct": 6506,
+   "max_hourly_share_pct": 100.0,
+   "pct_2014": 22.050552937621372,
+   "pct_2015": 23.87156845442761,
+   "pct_2016": 32.05950826188178,
+   "pct_2017": 48.006127778436365,
+   "pct_2018": 44.38419140523812,
+   "pct_2019": 32.76262108537648,
+   "pct_2020": 48.88978668041975,
+   "pct_2021": 35.54923124978309,
+   "pct_2022": 3.3300933947512994
+  },
+  {
+   "scope": "Region",
+   "variable": "Cooling",
+   "energy_share_pct": 0.37267312342826686,
+   "hours_any_filled": 46797,
+   "hours_share_gt_10pct": 95,
+   "hours_share_gt_50pct": 19,
+   "max_hourly_share_pct": 100.0,
+   "pct_2014": 0.6244963952275415,
+   "pct_2015": 0.6016130324380088,
+   "pct_2016": 0.5983276374055833,
+   "pct_2017": 0.3202153285998753,
+   "pct_2018": 0.18411695974336068,
+   "pct_2019": 0.12395919965963777,
+   "pct_2020": 0.506057213327776,
+   "pct_2021": 0.2848987272390497,
+   "pct_2022": 0.18709390286415786
+  },
+  {
+   "scope": "CN01",
+   "variable": "Cooling",
+   "energy_share_pct": 0.16861352774644395,
+   "hours_any_filled": 152,
+   "hours_share_gt_10pct": 150,
+   "hours_share_gt_50pct": 26,
+   "max_hourly_share_pct": 100.0,
+   "pct_2014": 0.0,
+   "pct_2015": 0.0,
+   "pct_2016": 0.07613982204891163,
+   "pct_2017": 1.0318022177280788,
+   "pct_2018": 0.0,
+   "pct_2019": 0.0,
+   "pct_2020": 0.0,
+   "pct_2021": 0.21149556561902036,
+   "pct_2022": 0.0
+  },
+  {
+   "scope": "CN02",
+   "variable": "Cooling",
+   "energy_share_pct": 1.9626059143683352,
+   "hours_any_filled": 27868,
+   "hours_share_gt_10pct": 6035,
+   "hours_share_gt_50pct": 617,
+   "max_hourly_share_pct": 100.0,
+   "pct_2014": 4.016173160571659,
+   "pct_2015": 5.1213571354907135,
+   "pct_2016": 3.8295845691010277,
+   "pct_2017": 1.297091315605449,
+   "pct_2018": 0.5884696569309865,
+   "pct_2019": 1.0423734993672469,
+   "pct_2020": 0.8518951271809971,
+   "pct_2021": 0.8944635300538392,
+   "pct_2022": 0.8347738038741906
+  },
+  {
+   "scope": "CN03",
+   "variable": "Cooling",
+   "energy_share_pct": 0.2442356945897875,
+   "hours_any_filled": 30687,
+   "hours_share_gt_10pct": 46,
+   "hours_share_gt_50pct": 19,
+   "max_hourly_share_pct": 100.0,
+   "pct_2014": 0.12366300877462952,
+   "pct_2015": 0.3367636404291108,
+   "pct_2016": 0.3038217232982087,
+   "pct_2017": 0.28861840694156826,
+   "pct_2018": 0.18449677169046644,
+   "pct_2019": 0.0890232925576897,
+   "pct_2020": 0.4982970088631567,
+   "pct_2021": 0.2385682657060831,
+   "pct_2022": 0.1566344654808936
+  },
+  {
+   "scope": "CN04",
+   "variable": "Cooling",
+   "energy_share_pct": 0.9209631644906195,
+   "hours_any_filled": 8581,
+   "hours_share_gt_10pct": 2148,
+   "hours_share_gt_50pct": 70,
+   "max_hourly_share_pct": 100.0,
+   "pct_2014": 3.4253001979181708,
+   "pct_2015": 1.3980010083015133,
+   "pct_2016": 1.7149154313650534,
+   "pct_2017": 0.014081278523066036,
+   "pct_2018": 0.11999673181875871,
+   "pct_2019": 0.1383575174068992,
+   "pct_2020": 0.9619833589955186,
+   "pct_2021": 0.6478312911883568,
+   "pct_2022": 0.2778449546094236
+  },
+  {
+   "scope": "Region",
+   "variable": "Heat",
+   "energy_share_pct": 0.6131275038532588,
+   "hours_any_filled": 33238,
+   "hours_share_gt_10pct": 611,
+   "hours_share_gt_50pct": 20,
+   "max_hourly_share_pct": 100.0,
+   "pct_2014": 0.9959002657886773,
+   "pct_2015": 0.7833435936098446,
+   "pct_2016": 1.2751726846217513,
+   "pct_2017": 0.20370774102167608,
+   "pct_2018": 0.32351751384499056,
+   "pct_2019": 0.28796275766526036,
+   "pct_2020": 0.5151341595209947,
+   "pct_2021": 0.4244660962849959,
+   "pct_2022": 0.7733206251544349
+  },
+  {
+   "scope": "CN01",
+   "variable": "Heat",
+   "energy_share_pct": 0.0393093168357319,
+   "hours_any_filled": 29,
+   "hours_share_gt_10pct": 28,
+   "hours_share_gt_50pct": 28,
+   "max_hourly_share_pct": 100.0,
+   "pct_2014": NaN,
+   "pct_2015": NaN,
+   "pct_2016": 0.17693407965340763,
+   "pct_2017": 0.07269668659316891,
+   "pct_2018": 0.0,
+   "pct_2019": 0.0,
+   "pct_2020": 0.0,
+   "pct_2021": 0.18430155537019768,
+   "pct_2022": 0.0
+  },
+  {
+   "scope": "CN02",
+   "variable": "Heat",
+   "energy_share_pct": 0.7278834701917782,
+   "hours_any_filled": 123,
+   "hours_share_gt_10pct": 122,
+   "hours_share_gt_50pct": 122,
+   "max_hourly_share_pct": 100.0,
+   "pct_2014": 0.0,
+   "pct_2015": 0.0,
+   "pct_2016": 0.012745528443770976,
+   "pct_2017": 0.0,
+   "pct_2018": 0.6632554448999521,
+   "pct_2019": 1.7636357428876603,
+   "pct_2020": 0.0,
+   "pct_2021": 0.050494741026439915,
+   "pct_2022": 0.0
+  },
+  {
+   "scope": "CN03",
+   "variable": "Heat",
+   "energy_share_pct": 0.61884401832218,
+   "hours_any_filled": 33184,
+   "hours_share_gt_10pct": 621,
+   "hours_share_gt_50pct": 20,
+   "max_hourly_share_pct": 100.0,
+   "pct_2014": 0.9959239961307854,
+   "pct_2015": 0.7849604721843575,
+   "pct_2016": 1.2888981964061335,
+   "pct_2017": 0.20748052176913487,
+   "pct_2018": 0.32397801141242133,
+   "pct_2019": 0.25047310299931785,
+   "pct_2020": 0.5289748200609722,
+   "pct_2021": 0.4308017513946131,
+   "pct_2022": 0.7913227513676823
+  },
+  {
+   "scope": "CN04",
+   "variable": "Heat",
+   "energy_share_pct": NaN,
+   "hours_any_filled": 0,
+   "hours_share_gt_10pct": 0,
+   "hours_share_gt_50pct": 0,
+   "max_hourly_share_pct": 0.0,
+   "pct_2014": NaN,
+   "pct_2015": NaN,
+   "pct_2016": NaN,
+   "pct_2017": NaN,
+   "pct_2018": NaN,
+   "pct_2019": NaN,
+   "pct_2020": NaN,
+   "pct_2021": NaN,
+   "pct_2022": NaN
+  }
+ ],
+ "hours_E_share_gt_50pct": [
+  {
+   "timestamp": "2016-03-23 16:00",
+   "E_filled_share": 0.9993816502243196,
+   "buildings_raw_empty": 146
+  },
+  {
+   "timestamp": "2016-05-23 02:00",
+   "E_filled_share": 0.7689991542013765,
+   "buildings_raw_empty": 82
+  },
+  {
+   "timestamp": "2021-04-21 08:00",
+   "E_filled_share": 1.0,
+   "buildings_raw_empty": 147
+  },
+  {
+   "timestamp": "2021-04-21 09:00",
+   "E_filled_share": 1.0,
+   "buildings_raw_empty": 147
+  },
+  {
+   "timestamp": "2021-05-18 19:00",
+   "E_filled_share": 1.0,
+   "buildings_raw_empty": 147
+  },
+  {
+   "timestamp": "2021-05-18 20:00",
+   "E_filled_share": 1.0,
+   "buildings_raw_empty": 147
+  },
+  {
+   "timestamp": "2021-05-18 21:00",
+   "E_filled_share": 1.0,
+   "buildings_raw_empty": 147
+  },
+  {
+   "timestamp": "2021-05-18 22:00",
+   "E_filled_share": 1.0,
+   "buildings_raw_empty": 147
+  },
+  {
+   "timestamp": "2021-05-18 23:00",
+   "E_filled_share": 1.0,
+   "buildings_raw_empty": 147
+  },
+  {
+   "timestamp": "2021-05-19 00:00",
+   "E_filled_share": 1.0,
+   "buildings_raw_empty": 147
+  },
+  {
+   "timestamp": "2021-05-19 01:00",
+   "E_filled_share": 1.0,
+   "buildings_raw_empty": 147
+  },
+  {
+   "timestamp": "2021-05-19 02:00",
+   "E_filled_share": 1.0,
+   "buildings_raw_empty": 147
+  },
+  {
+   "timestamp": "2021-05-19 03:00",
+   "E_filled_share": 1.0,
+   "buildings_raw_empty": 147
+  },
+  {
+   "timestamp": "2021-05-19 04:00",
+   "E_filled_share": 1.0,
+   "buildings_raw_empty": 147
+  },
+  {
+   "timestamp": "2021-05-19 05:00",
+   "E_filled_share": 1.0,
+   "buildings_raw_empty": 147
+  },
+  {
+   "timestamp": "2021-05-19 06:00",
+   "E_filled_share": 1.0,
+   "buildings_raw_empty": 147
+  },
+  {
+   "timestamp": "2021-05-19 07:00",
+   "E_filled_share": 1.0,
+   "buildings_raw_empty": 147
+  },
+  {
+   "timestamp": "2021-05-19 08:00",
+   "E_filled_share": 1.0,
+   "buildings_raw_empty": 147
+  },
+  {
+   "timestamp": "2021-05-19 09:00",
+   "E_filled_share": 1.0,
+   "buildings_raw_empty": 126
+  }
+ ],
+ "paper_counts": {
+  "paper": {
+   "energy consumption": 795852,
+   "PV": 12625,
+   "GHG": 50364,
+   "weather": 8356
+  },
+  "matches": {
+   "energy consumption": [],
+   "PV": [],
+   "GHG": [],
+   "weather": []
+  },
+  "candidates": [
+   {
+    "scope": "147 BN",
+    "variable": "Electricity",
+    "raw_empty": 352403,
+    "raw_code_le_minus0p01": 147255,
+    "raw_empty_or_code": 499658,
+    "empty_or_code_not_leading": 35580,
+    "empty_not_leading": 6100
+   },
+   {
+    "scope": "147 BN",
+    "variable": "PV",
+    "raw_empty": 352403,
+    "raw_code_le_minus0p01": 7627812,
+    "raw_empty_or_code": 7980215,
+    "empty_or_code_not_leading": 1085,
+    "empty_not_leading": 1072
+   },
+   {
+    "scope": "147 BN",
+    "variable": "Cooling",
+    "raw_empty": 352403,
+    "raw_code_le_minus0p01": 3506964,
+    "raw_empty_or_code": 3859367,
+    "empty_or_code_not_leading": 37451,
+    "empty_not_leading": 4996
+   },
+   {
+    "scope": "147 BN",
+    "variable": "Heat",
+    "raw_empty": 352403,
+    "raw_code_le_minus0p01": 5787009,
+    "raw_empty_or_code": 6139412,
+    "empty_or_code_not_leading": 3716,
+    "empty_not_leading": 3711
+   },
+   {
+    "scope": "147 BN",
+    "variable": "Total Energy",
+    "raw_empty": 352403,
+    "raw_code_le_minus0p01": 44148,
+    "raw_empty_or_code": 396551,
+    "empty_or_code_not_leading": 50134,
+    "empty_not_leading": 6127
+   },
+   {
+    "scope": "147 BN",
+    "variable": "Emission",
+    "raw_empty": 352403,
+    "raw_code_le_minus0p01": 39715,
+    "raw_empty_or_code": 392118,
+    "empty_or_code_not_leading": 45701,
+    "empty_not_leading": 6127
+   },
+   {
+    "scope": "152 files",
+    "variable": "Electricity",
+    "raw_empty": 352620,
+    "raw_code_le_minus0p01": 147358,
+    "raw_empty_or_code": 499978,
+    "empty_or_code_not_leading": 35900,
+    "empty_not_leading": 6317
+   },
+   {
+    "scope": "152 files",
+    "variable": "PV",
+    "raw_empty": 352501,
+    "raw_code_le_minus0p01": 7627812,
+    "raw_empty_or_code": 7980313,
+    "empty_or_code_not_leading": 1183,
+    "empty_not_leading": 1170
+   },
+   {
+    "scope": "152 files",
+    "variable": "Cooling",
+    "raw_empty": 352638,
+    "raw_code_le_minus0p01": 3506964,
+    "raw_empty_or_code": 3859602,
+    "empty_or_code_not_leading": 37686,
+    "empty_not_leading": 5231
+   },
+   {
+    "scope": "152 files",
+    "variable": "Heat",
+    "raw_empty": 589119,
+    "raw_code_le_minus0p01": 5787016,
+    "raw_empty_or_code": 6376135,
+    "empty_or_code_not_leading": 3775,
+    "empty_not_leading": 3763
+   },
+   {
+    "scope": "152 files",
+    "variable": "Total Energy",
+    "raw_empty": 589237,
+    "raw_code_le_minus0p01": 44249,
+    "raw_empty_or_code": 633486,
+    "empty_or_code_not_leading": 50405,
+    "empty_not_leading": 6297
+   },
+   {
+    "scope": "152 files",
+    "variable": "Emission",
+    "raw_empty": 589237,
+    "raw_code_le_minus0p01": 39816,
+    "raw_empty_or_code": 629053,
+    "empty_or_code_not_leading": 45972,
+    "empty_not_leading": 6297
+   }
+  ],
+  "sums": {
+   "147 BN|E+C+H|raw_empty": 1057209,
+   "147 BN|E+C+H+TE|raw_empty": 1409612,
+   "147 BN|E+C+H|raw_empty_or_code": 10498437,
+   "147 BN|E+C+H+TE|raw_empty_or_code": 10894988,
+   "147 BN|E+C+H|empty_or_code_not_leading": 76747,
+   "147 BN|E+C+H+TE|empty_or_code_not_leading": 126881,
+   "147 BN|E+C+H|empty_not_leading": 14807,
+   "147 BN|E+C+H+TE|empty_not_leading": 20934,
+   "152 files|E+C+H|raw_empty": 1294377,
+   "152 files|E+C+H+TE|raw_empty": 1883614,
+   "152 files|E+C+H|raw_empty_or_code": 10735715,
+   "152 files|E+C+H+TE|raw_empty_or_code": 11369201,
+   "152 files|E+C+H|empty_or_code_not_leading": 77361,
+   "152 files|E+C+H+TE|empty_or_code_not_leading": 127766,
+   "152 files|E+C+H|empty_not_leading": 15311,
+   "152 files|E+C+H+TE|empty_not_leading": 21608
+  }
+ },
+ "weather": {
+  "table": [
+   {
+    "column": "Temperature",
+    "raw_empty": 187,
+    "filled": 187,
+    "changed_valid": 0
+   },
+   {
+    "column": "Dew Point",
+    "raw_empty": 187,
+    "filled": 187,
+    "changed_valid": 0
+   },
+   {
+    "column": "Humidity",
+    "raw_empty": 187,
+    "filled": 187,
+    "changed_valid": 0
+   },
+   {
+    "column": "Wind Speed",
+    "raw_empty": 187,
+    "filled": 187,
+    "changed_valid": 0
+   },
+   {
+    "column": "Wind Gust",
+    "raw_empty": 187,
+    "filled": 187,
+    "changed_valid": 0
+   },
+   {
+    "column": "Pressure",
+    "raw_empty": 187,
+    "filled": 187,
+    "changed_valid": 0
+   },
+   {
+    "column": "Precip",
+    "raw_empty": 187,
+    "filled": 187,
+    "changed_valid": 0
+   }
+  ],
+  "total_filled": 1309,
+  "n_gaps": 72,
+  "longest_gap_h": 29,
+  "longest_gap_start": "2020-11-07 20:00"
+ },
+ "heuristic": [
+  {
+   "variable": "Electricity",
+   "rule": "neighbour-mean (+/-1, 24, 168, 720 h)",
+   "flagged": 589757,
+   "true_filled": 49932,
+   "TP": 29975,
+   "precision": 0.05082601817358675,
+   "recall": 0.6003164303452696
+  },
+  {
+   "variable": "Electricity",
+   "rule": "same, excluding constant triples",
+   "flagged": 76809,
+   "true_filled": 49932,
+   "TP": 24553,
+   "precision": 0.31966306031845226,
+   "recall": 0.49172875110149805
+  },
+  {
+   "variable": "PV",
+   "rule": "neighbour-mean (+/-1, 24, 168, 720 h)",
+   "flagged": 1653309,
+   "true_filled": 16228,
+   "TP": 14601,
+   "precision": 0.00883137997797145,
+   "recall": 0.8997411880700025
+  },
+  {
+   "variable": "PV",
+   "rule": "same, excluding constant triples",
+   "flagged": 67750,
+   "true_filled": 16228,
+   "TP": 6850,
+   "precision": 0.1011070110701107,
+   "recall": 0.42210993344836084
+  },
+  {
+   "variable": "Cooling",
+   "rule": "neighbour-mean (+/-1, 24, 168, 720 h)",
+   "flagged": 1070129,
+   "true_filled": 81068,
+   "TP": 57351,
+   "precision": 0.053592604256122396,
+   "recall": 0.7074431341589776
+  },
+  {
+   "variable": "Cooling",
+   "rule": "same, excluding constant triples",
+   "flagged": 85968,
+   "true_filled": 81068,
+   "TP": 45569,
+   "precision": 0.530069328122092,
+   "recall": 0.5621083534810283
+  },
+  {
+   "variable": "Heat",
+   "rule": "neighbour-mean (+/-1, 24, 168, 720 h)",
+   "flagged": 2411691,
+   "true_filled": 57897,
+   "TP": 50924,
+   "precision": 0.021115474577796244,
+   "recall": 0.879561980758934
+  },
+  {
+   "variable": "Heat",
+   "rule": "same, excluding constant triples",
+   "flagged": 383376,
+   "true_filled": 57897,
+   "TP": 29452,
+   "precision": 0.07682275364133384,
+   "recall": 0.5086964782285783
+  }
+ ]
+}

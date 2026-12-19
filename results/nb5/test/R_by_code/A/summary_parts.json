@@ -1,0 +1,67 @@
+{
+ "tool": "tools/nb5_analysis.py",
+ "fold": "A",
+ "label": "test fold A",
+ "periods": [
+  "2018",
+  "2019",
+  "fold"
+ ],
+ "train_years": [
+  2014,
+  2017
+ ],
+ "parts": [
+  "ratio"
+ ],
+ "boot": 1000,
+ "boot_block_h": 168,
+ "boot_seed": 64,
+ "dm_lag": "h-1",
+ "ratio_groups": "fill-method-by-code",
+ "dm_boot_check": 0.0,
+ "rep_class": null,
+ "out": "results\\nb5\\test\\R_by_code\\A",
+ "prediction_files": 364,
+ "models": [
+  "lgbm",
+  "naive_daily",
+  "naive_weekly",
+  "nhits",
+  "patchtst",
+  "ridge"
+ ],
+ "runtime_s": 1289.4,
+ "runtime_s_per_group": {
+  "E_building_h1": 234.2,
+  "E_building_da": 326.5,
+  "C_building_h1": 217.1,
+  "C_building_da": 240.9,
+  "H_building_h1": 68.1,
+  "H_building_da": 67.8,
+  "PV_building_h1": 61.2,
+  "PV_building_da": 57.4
+ },
+ "python": "3.12.1",
+ "numpy": "1.26.4",
+ "pandas": "2.2.0",
+ "unlabelled_filled_cells": {
+  "E_(2018,)": 0,
+  "E_(2019,)": 0,
+  "E_(2018, 2019)": 0,
+  "C_(2018,)": 0,
+  "C_(2019,)": 0,
+  "C_(2018, 2019)": 0,
+  "H_(2018,)": 0,
+  "H_(2019,)": 0,
+  "H_(2018, 2019)": 0,
+  "PV_(2018,)": 0,
+  "PV_(2019,)": 0,
+  "PV_(2018, 2019)": 0
+ },
+ "outputs": [
+  "matched_ratio.csv",
+  "tables.md"
+ ],
+ "overlap_dev": null
+}

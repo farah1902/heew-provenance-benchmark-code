@@ -1,0 +1,377 @@
+{
+ "tool": "tools/nb4_dev_report.py",
+ "label": "2017 = selection year, not out-of-sample",
+ "fold": "dev",
+ "python": "3.12.1",
+ "numpy": "1.26.4",
+ "pandas": "2.2.0",
+ "units": 144,
+ "units_with_series": 144,
+ "runtime_h_per_family": {
+  "lgbm": 20.543,
+  "naive": 0.003,
+  "ridge": 1.139
+ },
+ "runtime_h_per_family_without_flagged_excess": {
+  "lgbm": 14.577,
+  "naive": 0.003,
+  "ridge": 1.139
+ },
+ "runtime_note": "wall time (perf_counter); items over 10x the same item's median in the other versions and over 600 s above it are listed in runtime_outliers.csv (excess not removed from runtime_s)",
+ "runtime_outliers": [
+  {
+   "family": "lgbm",
+   "variable": "C",
+   "level": "building",
+   "horizon": "da",
+   "version": "V2",
+   "part": "search",
+   "item": 5,
+   "runtime_s": 21504.4,
+   "median_other_versions_s": 27.9,
+   "excess_s": 21476.4
+  }
+ ],
+ "backend": [
+  "local CPU (Intel64 Family 6 Model 140 Stepping 1, GenuineIntel), 8 threads"
+ ],
+ "package_versions": [
+  {
+   "python": "3.12.1",
+   "numpy": "1.26.4",
+   "pandas": "2.2.0"
+  }
+ ],
+ "deep_joined": true,
+ "deep_units": 540,
+ "deep_families": [
+  "nhits",
+  "patchtst"
+ ],
+ "deep_label": "budget-capped: 1,000 steps, weights of the best validation check (D49 item 3, D50); seeds 0-4; Colab T4 GPU time, not comparable with the CPU wall times",
+ "deep_gpu_h_per_family": {
+  "nhits": 10.798,
+  "patchtst": 5.026
+ },
+ "deep_fits_improving_at_last_check": 374,
+ "deep_fits_best_at_last_check": 309,
+ "deep_package_versions": [
+  "{\"cuda\": \"13.0\", \"neuralforecast\": \"3.0.2\", \"numpy\": \"2.4.6\", \"pandas\": \"2.2.3\", \"python\": \"3.13.16\", \"pytorch_lightning\": \"2.6.6\", \"ray\": \"2.45.0\", \"torch\": \"2.14.1+cu130\"}",
+  "{\"cuda\": \"13.0\", \"neuralforecast\": \"3.0.2\", \"numpy\": \"2.4.6\", \"pandas\": \"2.2.3\", \"python\": \"3.13.18\", \"pytorch_lightning\": \"2.6.6\", \"ray\": \"2.45.0\", \"torch\": \"2.14.1+cu130\"}"
+ ],
+ "rows": "D48: headline = MASE, median over series, all cells (PV: daytime nMAE, D35); secondary: C and H truth > 0 (E_all, E_meas, E_rep), PV MASE on all cells (includes night zeros), E_del_col raw > 0 (V1, V2)",
+ "checks": {
+  "no_test_year_used": true,
+  "deep_series_equal_cpu_units": true,
+  "deep_cells_equal_lgbm": true,
+  "E_del_col_not_scored_for_V0": true,
+  "E_del_col_only_on_positive_raw_cells": true,
+  "E_del_col_positive_cells_match_universe_counts": true,
+  "left_out_matches_eval_scale_status": true,
+  "zero_scale_series_not_scored": true
+ },
+ "series_left_out": [
+  {
+   "fold": "dev",
+   "variable": "C",
+   "level": "building",
+   "series": "BN055",
+   "reason": "evaluation scale zero",
+   "ex": false,
+   "units": "all units with this series"
+  },
+  {
+   "fold": "dev",
+   "variable": "C",
+   "level": "building",
+   "series": "BN055",
+   "reason": "own-version training scale zero (V1)",
+   "ex": null,
+   "units": "lgbm_C_building_da_V1; lgbm_C_building_h1_V1; naive_C_building_da_V1; naive_C_building_h1_V1; ridge_C_building_da_V1; ridge_C_building_h1_V1"
+  },
+  {
+   "fold": "dev",
+   "variable": "C",
+   "level": "building",
+   "series": "BN055",
+   "reason": "own-version training scale zero (V2)",
+   "ex": null,
+   "units": "lgbm_C_building_da_V2; lgbm_C_building_h1_V2; naive_C_building_da_V2; naive_C_building_h1_V2; ridge_C_building_da_V2; ridge_C_building_h1_V2"
+  },
+  {
+   "fold": "dev",
+   "variable": "C",
+   "level": "building",
+   "series": "BN105",
+   "reason": "evaluation scale zero",
+   "ex": false,
+   "units": "all units with this series"
+  }
+ ],
+ "E_del_col_coverage": [
+  {
+   "fold": "dev",
+   "eval_year": 2017,
+   "variable": "E",
+   "version": "V0",
+   "status": "no E_del_col cells",
+   "buildings": 0,
+   "cells": 0,
+   "cells_zero": 0,
+   "buildings_positive": 0,
+   "cells_positive": 0,
+   "buildings_with_series_in_version": 0
+  },
+  {
+   "fold": "dev",
+   "eval_year": 2017,
+   "variable": "E",
+   "version": "V1",
+   "status": "no E_del_col cells",
+   "buildings": 0,
+   "cells": 0,
+   "cells_zero": 0,
+   "buildings_positive": 0,
+   "cells_positive": 0,
+   "buildings_with_series_in_version": 0
+  },
+  {
+   "fold": "dev",
+   "eval_year": 2017,
+   "variable": "E",
+   "version": "V2",
+   "status": "no E_del_col cells",
+   "buildings": 0,
+   "cells": 0,
+   "cells_zero": 0,
+   "buildings_positive": 0,
+   "cells_positive": 0,
+   "buildings_with_series_in_version": 0
+  },
+  {
+   "fold": "dev",
+   "eval_year": 2017,
+   "variable": "E",
+   "version": "V3",
+   "status": "no E_del_col cells",
+   "buildings": 0,
+   "cells": 0,
+   "cells_zero": 0,
+   "buildings_positive": 0,
+   "cells_positive": 0,
+   "buildings_with_series_in_version": 0
+  },
+  {
+   "fold": "dev",
+   "eval_year": 2017,
+   "variable": "C",
+   "version": "V0",
+   "status": "no series, not forecastable",
+   "buildings": 11,
+   "cells": 96360,
+   "cells_zero": 96360,
+   "buildings_positive": 0,
+   "cells_positive": 0,
+   "buildings_with_series_in_version": 0
+  },
+  {
+   "fold": "dev",
+   "eval_year": 2017,
+   "variable": "C",
+   "version": "V1",
+   "status": "series present; accuracy on raw > 0 cells",
+   "buildings": 11,
+   "cells": 96360,
+   "cells_zero": 96360,
+   "buildings_positive": 0,
+   "cells_positive": 0,
+   "buildings_with_series_in_version": 11
+  },
+  {
+   "fold": "dev",
+   "eval_year": 2017,
+   "variable": "C",
+   "version": "V2",
+   "status": "series present; accuracy on raw > 0 cells",
+   "buildings": 11,
+   "cells": 96360,
+   "cells_zero": 96360,
+   "buildings_positive": 0,
+   "cells_positive": 0,
+   "buildings_with_series_in_version": 11
+  },
+  {
+   "fold": "dev",
+   "eval_year": 2017,
+   "variable": "C",
+   "version": "V3",
+   "status": "series present; accuracy on raw > 0 cells (V3 not in the dev loop)",
+   "buildings": 11,
+   "cells": 96360,
+   "cells_zero": 96360,
+   "buildings_positive": 0,
+   "cells_positive": 0,
+   "buildings_with_series_in_version": 11
+  },
+  {
+   "fold": "dev",
+   "eval_year": 2017,
+   "variable": "H",
+   "version": "V0",
+   "status": "no series, not forecastable",
+   "buildings": 19,
+   "cells": 166426,
+   "cells_zero": 144743,
+   "buildings_positive": 9,
+   "cells_positive": 21683,
+   "buildings_with_series_in_version": 0
+  },
+  {
+   "fold": "dev",
+   "eval_year": 2017,
+   "variable": "H",
+   "version": "V1",
+   "status": "series present; accuracy on raw > 0 cells",
+   "buildings": 19,
+   "cells": 166426,
+   "cells_zero": 144743,
+   "buildings_positive": 9,
+   "cells_positive": 21683,
+   "buildings_with_series_in_version": 19
+  },
+  {
+   "fold": "dev",
+   "eval_year": 2017,
+   "variable": "H",
+   "version": "V2",
+   "status": "series present; accuracy on raw > 0 cells",
+   "buildings": 19,
+   "cells": 166426,
+   "cells_zero": 144743,
+   "buildings_positive": 9,
+   "cells_positive": 21683,
+   "buildings_with_series_in_version": 19
+  },
+  {
+   "fold": "dev",
+   "eval_year": 2017,
+   "variable": "H",
+   "version": "V3",
+   "status": "series present; accuracy on raw > 0 cells (V3 not in the dev loop)",
+   "buildings": 19,
+   "cells": 166426,
+   "cells_zero": 144743,
+   "buildings_positive": 9,
+   "cells_positive": 21683,
+   "buildings_with_series_in_version": 19
+  },
+  {
+   "fold": "dev",
+   "eval_year": 2017,
+   "variable": "PV",
+   "version": "V0",
+   "status": "no E_del_col cells",
+   "buildings": 0,
+   "cells": 0,
+   "cells_zero": 0,
+   "buildings_positive": 0,
+   "cells_positive": 0,
+   "buildings_with_series_in_version": 0
+  },
+  {
+   "fold": "dev",
+   "eval_year": 2017,
+   "variable": "PV",
+   "version": "V1",
+   "status": "no E_del_col cells",
+   "buildings": 0,
+   "cells": 0,
+   "cells_zero": 0,
+   "buildings_positive": 0,
+   "cells_positive": 0,
+   "buildings_with_series_in_version": 0
+  },
+  {
+   "fold": "dev",
+   "eval_year": 2017,
+   "variable": "PV",
+   "version": "V2",
+   "status": "no E_del_col cells",
+   "buildings": 0,
+   "cells": 0,
+   "cells_zero": 0,
+   "buildings_positive": 0,
+   "cells_positive": 0,
+   "buildings_with_series_in_version": 0
+  },
+  {
+   "fold": "dev",
+   "eval_year": 2017,
+   "variable": "PV",
+   "version": "V3",
+   "status": "no E_del_col cells",
+   "buildings": 0,
+   "cells": 0,
+   "cells_zero": 0,
+   "buildings_positive": 0,
+   "cells_positive": 0,
+   "buildings_with_series_in_version": 0
+  }
+ ],
+ "lowest_or_tied_D54": [
+  {
+   "level": "aggregate",
+   "set": "E_all",
+   "label": "not tested",
+   "rows": 40
+  },
+  {
+   "level": "aggregate",
+   "set": "E_meas",
+   "label": "not tested",
+   "rows": 40
+  },
+  {
+   "level": "aggregate",
+   "set": "E_rep",
+   "label": "not tested",
+   "rows": 40
+  },
+  {
+   "level": "building",
+   "set": "E_all",
+   "label": "lowest",
+   "rows": 21
+  },
+  {
+   "level": "building",
+   "set": "E_all",
+   "label": "tied",
+   "rows": 3
+  },
+  {
+   "level": "building",
+   "set": "E_meas",
+   "label": "lowest",
+   "rows": 21
+  },
+  {
+   "level": "building",
+   "set": "E_meas",
+   "label": "tied",
+   "rows": 3
+  },
+  {
+   "level": "building",
+   "set": "E_rep",
+   "label": "not tested",
+   "rows": 6
+  },
+  {
+   "level": "building",
+   "set": "E_rep",
+   "label": "tied",
+   "rows": 18
+  }
+ ]
+}

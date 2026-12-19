@@ -1,0 +1,142 @@
+{
+ "key": "nhits_C_aggregate_da_V2_s4",
+ "settings": {
+  "family": "nhits",
+  "variable": "C",
+  "level": "aggregate",
+  "horizon": "da",
+  "version": "V2",
+  "part": "aggregate_refit",
+  "config": 9,
+  "cfg": {
+   "input_size": 168,
+   "learning_rate": 0.0003674158714247844,
+   "batch_size": 64,
+   "windows_batch_size": 512,
+   "scaler_type": "identity",
+   "n_pool_kernel_size": [
+    8,
+    4,
+    1
+   ],
+   "n_freq_downsample": [
+    60,
+    8,
+    1
+   ]
+  },
+  "seed": 4,
+  "max_steps": 1000,
+  "val_check_steps": 100,
+  "keep_best": true,
+  "n_series": 5,
+  "smoke": false
+ },
+ "group_file": "dev_C_aggregate_V2.npz",
+ "group_sha": "fbaa6524eeab4dfee45936f28d1edc82c5379e9cdd8ef25ca4de11a960874e04",
+ "deep_sha": "7d2514d8c9975a467e0038f1cf2d258e550458aa6e6381b242e5439e699985ab",
+ "backend": "gpu",
+ "gpu": "Tesla T4",
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "neuralforecast": "3.0.2",
+  "pytorch_lightning": "2.6.6",
+  "ray": "2.45.0"
+ },
+ "names": [
+  "CN01",
+  "CN02",
+  "CN03",
+  "CN04",
+  "Total"
+ ],
+ "frame_s": 0.03354669300006208,
+ "fit_s": 17.311383434000163,
+ "predict_s": 0.09527753399970607,
+ "steps": 999,
+ "valid_traj": [
+  [
+   0,
+   1.8932198286056519
+  ],
+  [
+   100,
+   0.5679417848587036
+  ],
+  [
+   200,
+   0.4899294674396515
+  ],
+  [
+   300,
+   0.4900173246860504
+  ],
+  [
+   400,
+   0.48775801062583923
+  ],
+  [
+   500,
+   0.4850674867630005
+  ],
+  [
+   600,
+   0.48223820328712463
+  ],
+  [
+   700,
+   0.48446619510650635
+  ],
+  [
+   800,
+   0.48398974537849426
+  ],
+  [
+   900,
+   0.4816129803657532
+  ],
+  [
+   1000,
+   0.4855853021144867
+  ]
+ ],
+ "train_traj_last": [
+  [
+   995,
+   0.15471597015857697
+  ],
+  [
+   996,
+   0.17751409113407135
+  ],
+  [
+   997,
+   0.21840451657772064
+  ],
+  [
+   998,
+   0.1999286413192749
+  ],
+  [
+   999,
+   0.2047044038772583
+  ]
+ ],
+ "best_restored_step": 900,
+ "best_restored_loss": 0.4816129803657532,
+ "budget": {
+  "best_step": 900,
+  "best_loss": 0.4816129803657532,
+  "last_step": 1000,
+  "slope_last": 3.972321748733521e-05,
+  "improving": false
+ },
+ "own_val_MASE": 0.4816129481628367,
+ "pred_finite_share": 1.0,
+ "test_years_used": [],
+ "finished": "2026-12-10 08:53:55"
+}

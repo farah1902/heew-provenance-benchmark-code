@@ -1,0 +1,32 @@
+# input data: never committed (rebuilt by tools/get_data.py, pinned by SHA-256)
+data/raw/
+data/external/
+data/interim/
+# data versions V0-V3 (NB2): rebuilt from the archive; content hashes in results/nb2_versions/versions_manifest.json
+data/versions/
+# the Zenodo release built by tools/make_release.py (D75)
+data/release/
+*.zip
+*.pdf
+# the paper's own figures (NB7, D73) are committed: main.tex includes them
+!paper/figures/*.pdf
+!paper/supplementary/figures/*.pdf
+
+# regenerable caches
+results/audit/cache/
+# run logs (hold local paths)
+results/audit/logs/
+# full text of the HEEW paper, regenerated from the PDF
+results/audit/paper/paper_text.txt
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# local tooling
+.claude/settings.local.json
+.env
+# figure PDFs are results, not the HEEW paper: keep them
+!results/*/figures/*.pdf
+paper/build/
+paper/build.log
+paper/build_ds/

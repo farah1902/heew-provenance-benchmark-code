@@ -1,0 +1,9 @@
+meter,release_removed,release_removed_zeros,release_zeros_kept,release_values_changed,release_values_added
+electricity,192102,43834,1115924,0,0
+chilledwater,79644,858,1609247,0,0
+gas,44494,300,1172237,0,0
+hotwater,39719,816,1068369,0,0
+irrigation,7755,0,497389,0,0
+solar,1399,0,23853,0,0
+steam,59909,668,832511,0,0
+water,29591,347,1231619,0,0

@@ -1,0 +1,777 @@
+fold,period,level,scope,set,subset,metric,variable,horizon,version,lowest,next,series_paired,median_diff,lowest_better_series,W,p,family,family_size,p_holm,label
+B,2020,aggregate,V0V1V2,E_all,all,MASE,C,da,V0,patchtst,nhits,5,0.02208442570687036,1,,,B | 2020 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,all,MASE,C,da,V1,patchtst,lgbm,5,-0.012096939463960843,5,,,B | 2020 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,all,MASE,C,da,V2,patchtst,nhits,5,0.012768699851046894,2,,,B | 2020 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,all,MASE,C,h1,V0,nhits,lgbm,5,-0.030460107677298398,5,,,B | 2020 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,all,MASE,C,h1,V1,lgbm,nhits,5,0.01337289342218484,2,,,B | 2020 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,all,MASE,C,h1,V2,nhits,lgbm,5,-0.009206727479193128,5,,,B | 2020 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,all,MASE,E,da,V0,lgbm,patchtst,3,-0.04927832506711061,2,,,B | 2020 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,all,MASE,E,da,V1,ridge,patchtst,3,-0.1875626084685591,3,,,B | 2020 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,all,MASE,E,da,V2,lgbm,patchtst,3,-0.03731220745212427,2,,,B | 2020 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,all,MASE,E,h1,V0,nhits,lgbm,3,-0.036962978715735506,3,,,B | 2020 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,all,MASE,E,h1,V1,ridge,nhits,3,-0.314302573482274,3,,,B | 2020 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,all,MASE,E,h1,V2,nhits,lgbm,3,-0.02970705583740252,2,,,B | 2020 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,all,MASE,H,da,V0,lgbm,ridge,2,-0.14269365070692833,2,,,B | 2020 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,all,MASE,H,da,V1,lgbm,ridge,2,-0.10820554062302123,2,,,B | 2020 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,all,MASE,H,da,V2,lgbm,ridge,2,-0.12618249666704043,2,,,B | 2020 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,all,MASE,H,h1,V0,lgbm,ridge,2,-0.013806146945854358,2,,,B | 2020 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,all,MASE,H,h1,V1,lgbm,ridge,2,-0.011896342930420412,2,,,B | 2020 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,all,MASE,H,h1,V2,lgbm,ridge,2,-0.011630220258155133,2,,,B | 2020 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,daytime,nMAE,PV,da,V0,lgbm,ridge,1,-0.009961609220711674,1,,,B | 2020 | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,daytime,nMAE,PV,da,V1,lgbm,ridge,1,-0.004216510918580614,1,,,B | 2020 | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,daytime,nMAE,PV,da,V2,lgbm,ridge,1,-0.009338776398494307,1,,,B | 2020 | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,daytime,nMAE,PV,h1,V0,lgbm,ridge,1,-0.007357077705669273,1,,,B | 2020 | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,daytime,nMAE,PV,h1,V1,ridge,lgbm,1,-0.028311117182477773,1,,,B | 2020 | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V1V2,E_all,daytime,nMAE,PV,h1,V2,lgbm,ridge,1,-0.007344874075305499,1,,,B | 2020 | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,all,MASE,C,da,V0,patchtst,lgbm,5,0.029979676487136564,2,,,B | 2020 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,all,MASE,C,da,V1,patchtst,lgbm,5,-0.008499430983058887,3,,,B | 2020 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,all,MASE,C,da,V2,patchtst,lgbm,5,0.03599141957775304,2,,,B | 2020 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,all,MASE,C,h1,V0,nhits,lgbm,5,-0.030463543970225382,5,,,B | 2020 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,all,MASE,C,h1,V1,nhits,lgbm,5,-0.015541587460278228,5,,,B | 2020 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,all,MASE,C,h1,V2,nhits,lgbm,5,-0.012115819443740017,5,,,B | 2020 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,all,MASE,E,da,V0,lgbm,patchtst,3,-0.08475335021430175,2,,,B | 2020 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,all,MASE,E,da,V1,lgbm,patchtst,3,0.030508447339007427,1,,,B | 2020 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,all,MASE,E,da,V2,lgbm,patchtst,3,-0.09083611036919548,2,,,B | 2020 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,all,MASE,E,h1,V0,nhits,lgbm,3,-0.01873582056354589,3,,,B | 2020 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,all,MASE,E,h1,V1,nhits,lgbm,3,-0.0022290811124370258,2,,,B | 2020 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,all,MASE,E,h1,V2,nhits,lgbm,3,-0.017636761518605548,2,,,B | 2020 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,all,MASE,H,da,V0,lgbm,ridge,2,-0.12000983052942107,2,,,B | 2020 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,all,MASE,H,da,V1,lgbm,ridge,2,-0.11509245408549473,2,,,B | 2020 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,all,MASE,H,da,V2,lgbm,ridge,2,-0.1424868433268055,2,,,B | 2020 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,all,MASE,H,h1,V0,lgbm,ridge,2,-0.015122607062474286,2,,,B | 2020 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,all,MASE,H,h1,V1,lgbm,ridge,2,-0.019683303354689513,2,,,B | 2020 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,all,MASE,H,h1,V2,lgbm,ridge,2,-0.018987991464951393,2,,,B | 2020 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,da,V0,lgbm,ridge,1,-0.009973124814416708,1,,,B | 2020 | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,da,V1,lgbm,ridge,1,-0.006614744484390665,1,,,B | 2020 | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,da,V2,lgbm,ridge,1,-0.008952021524132034,1,,,B | 2020 | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,h1,V0,lgbm,ridge,1,-0.0077273212941785414,1,,,B | 2020 | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,h1,V1,lgbm,ridge,1,-0.005071830029234788,1,,,B | 2020 | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,h1,V2,lgbm,ridge,1,-0.007644124011931468,1,,,B | 2020 | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V1V2,E_rep,all,MASE,C,da,V0,lgbm,patchtst,4,-0.019497059698465713,2,,,B | 2020 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_rep,all,MASE,C,da,V1,patchtst,lgbm,4,-0.024280520284523363,2,,,B | 2020 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_rep,all,MASE,C,da,V2,patchtst,lgbm,4,-0.05462875057981123,3,,,B | 2020 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_rep,all,MASE,C,h1,V0,nhits,lgbm,4,-0.015177617606877913,3,,,B | 2020 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_rep,all,MASE,C,h1,V1,lgbm,nhits,4,-0.00022330014313246688,2,,,B | 2020 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_rep,all,MASE,C,h1,V2,nhits,lgbm,4,-0.02589145756371644,3,,,B | 2020 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_rep,all,MASE,E,da,V0,nhits,lgbm,1,-0.028799743152768786,1,,,B | 2020 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_rep,all,MASE,E,da,V1,lgbm,ridge,1,-0.0704605002736407,1,,,B | 2020 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_rep,all,MASE,E,da,V2,lgbm,nhits,1,-0.006073677022516599,1,,,B | 2020 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_rep,all,MASE,E,h1,V0,nhits,lgbm,1,-0.05601748191279099,1,,,B | 2020 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_rep,all,MASE,E,h1,V1,nhits,ridge,1,-0.06737892567955439,1,,,B | 2020 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_rep,all,MASE,E,h1,V2,nhits,ridge,1,-0.09176144528535585,1,,,B | 2020 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_rep,all,MASE,H,da,V0,lgbm,ridge,2,-0.21013823202344334,2,,,B | 2020 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_rep,all,MASE,H,da,V1,lgbm,ridge,2,-0.18419720938839074,2,,,B | 2020 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_rep,all,MASE,H,da,V2,lgbm,ridge,2,-0.15502226047845202,2,,,B | 2020 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_rep,all,MASE,H,h1,V0,lgbm,ridge,2,-0.013710484318758265,2,,,B | 2020 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_rep,all,MASE,H,h1,V1,lgbm,ridge,2,-0.016048800386295192,2,,,B | 2020 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V1V2,E_rep,all,MASE,H,h1,V2,lgbm,ridge,2,-0.014446107238487854,2,,,B | 2020 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_all,all,MASE,C,da,V0,patchtst,nhits,5,0.02208442570687036,1,,,B | 2020 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_all,all,MASE,C,da,V2,patchtst,nhits,5,0.012768699851046894,2,,,B | 2020 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_all,all,MASE,C,h1,V0,nhits,lgbm,5,-0.030460107677298398,5,,,B | 2020 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_all,all,MASE,C,h1,V2,nhits,lgbm,5,-0.009206727479193128,5,,,B | 2020 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_all,all,MASE,E,da,V0,lgbm,patchtst,5,-0.02379567304392849,4,,,B | 2020 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_all,all,MASE,E,da,V2,lgbm,patchtst,5,-0.026532720190005632,4,,,B | 2020 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_all,all,MASE,E,h1,V0,nhits,lgbm,5,-0.01969914356467034,5,,,B | 2020 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_all,all,MASE,E,h1,V2,nhits,lgbm,5,-0.01663160794747265,4,,,B | 2020 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_all,all,MASE,H,da,V0,lgbm,ridge,2,-0.14269365070692833,2,,,B | 2020 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_all,all,MASE,H,da,V2,lgbm,ridge,2,-0.12618249666704043,2,,,B | 2020 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_all,all,MASE,H,h1,V0,lgbm,ridge,2,-0.013806146945854358,2,,,B | 2020 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_all,all,MASE,H,h1,V2,lgbm,ridge,2,-0.011630220258155133,2,,,B | 2020 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_all,daytime,nMAE,PV,da,V0,lgbm,ridge,1,-0.009961609220711674,1,,,B | 2020 | aggregate | V0V2 | E_all | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V2,E_all,daytime,nMAE,PV,da,V2,lgbm,ridge,1,-0.009338776398494307,1,,,B | 2020 | aggregate | V0V2 | E_all | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V2,E_all,daytime,nMAE,PV,h1,V0,lgbm,ridge,1,-0.007357077705669273,1,,,B | 2020 | aggregate | V0V2 | E_all | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V2,E_all,daytime,nMAE,PV,h1,V2,lgbm,ridge,1,-0.007344874075305499,1,,,B | 2020 | aggregate | V0V2 | E_all | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V2,E_meas,all,MASE,C,da,V0,patchtst,lgbm,5,0.029979676487136564,2,,,B | 2020 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_meas,all,MASE,C,da,V2,patchtst,lgbm,5,0.03599141957775304,2,,,B | 2020 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_meas,all,MASE,C,h1,V0,nhits,lgbm,5,-0.030463543970225382,5,,,B | 2020 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_meas,all,MASE,C,h1,V2,nhits,lgbm,5,-0.012115819443740017,5,,,B | 2020 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_meas,all,MASE,E,da,V0,lgbm,patchtst,3,-0.08475335021430175,2,,,B | 2020 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_meas,all,MASE,E,da,V2,lgbm,patchtst,3,-0.09083611036919548,2,,,B | 2020 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_meas,all,MASE,E,h1,V0,nhits,lgbm,3,-0.01873582056354589,3,,,B | 2020 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_meas,all,MASE,E,h1,V2,nhits,lgbm,3,-0.017636761518605548,2,,,B | 2020 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_meas,all,MASE,H,da,V0,lgbm,ridge,2,-0.12000983052942107,2,,,B | 2020 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_meas,all,MASE,H,da,V2,lgbm,ridge,2,-0.1424868433268055,2,,,B | 2020 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_meas,all,MASE,H,h1,V0,lgbm,ridge,2,-0.015122607062474286,2,,,B | 2020 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_meas,all,MASE,H,h1,V2,lgbm,ridge,2,-0.018987991464951393,2,,,B | 2020 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_meas,daytime,nMAE,PV,da,V0,lgbm,ridge,1,-0.009973124814416708,1,,,B | 2020 | aggregate | V0V2 | E_meas | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V2,E_meas,daytime,nMAE,PV,da,V2,lgbm,ridge,1,-0.008952021524132034,1,,,B | 2020 | aggregate | V0V2 | E_meas | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V2,E_meas,daytime,nMAE,PV,h1,V0,lgbm,ridge,1,-0.0077273212941785414,1,,,B | 2020 | aggregate | V0V2 | E_meas | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V2,E_meas,daytime,nMAE,PV,h1,V2,lgbm,ridge,1,-0.007644124011931468,1,,,B | 2020 | aggregate | V0V2 | E_meas | daytime | nMAE,0,,not tested
+B,2020,aggregate,V0V2,E_rep,all,MASE,C,da,V0,lgbm,patchtst,4,-0.019497059698465713,2,,,B | 2020 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_rep,all,MASE,C,da,V2,patchtst,lgbm,4,-0.05462875057981123,3,,,B | 2020 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_rep,all,MASE,C,h1,V0,nhits,lgbm,4,-0.015177617606877913,3,,,B | 2020 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_rep,all,MASE,C,h1,V2,nhits,lgbm,4,-0.02589145756371644,3,,,B | 2020 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_rep,all,MASE,E,da,V0,nhits,lgbm,1,-0.028799743152768786,1,,,B | 2020 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_rep,all,MASE,E,da,V2,lgbm,nhits,1,-0.006073677022516599,1,,,B | 2020 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_rep,all,MASE,E,h1,V0,nhits,lgbm,1,-0.05601748191279099,1,,,B | 2020 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_rep,all,MASE,E,h1,V2,nhits,ridge,1,-0.09176144528535585,1,,,B | 2020 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_rep,all,MASE,H,da,V0,lgbm,ridge,2,-0.21013823202344334,2,,,B | 2020 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_rep,all,MASE,H,da,V2,lgbm,ridge,2,-0.15502226047845202,2,,,B | 2020 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_rep,all,MASE,H,h1,V0,lgbm,ridge,2,-0.013710484318758265,2,,,B | 2020 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2020,aggregate,V0V2,E_rep,all,MASE,H,h1,V2,lgbm,ridge,2,-0.014446107238487854,2,,,B | 2020 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2020,building,V0V1V2,E_all,all,MASE,C,da,V0,nhits,lgbm,89,-0.027421757141573133,62,969.0,2.353869439862935e-05,B | 2020 | building | V0V1V2 | E_all | all | MASE,18,0.0001883095551890348,lowest
+B,2020,building,V0V1V2,E_all,all,MASE,C,da,V1,nhits,lgbm,89,-0.013046664894693083,56,1422.0,0.017548571260813675,B | 2020 | building | V0V1V2 | E_all | all | MASE,18,0.08774285630406838,tied
+B,2020,building,V0V1V2,E_all,all,MASE,C,da,V2,nhits,lgbm,89,-0.01608328483654692,59,1319.0,0.005167326569410791,B | 2020 | building | V0V1V2 | E_all | all | MASE,18,0.031003959416464746,lowest
+B,2020,building,V0V1V2,E_all,all,MASE,C,h1,V0,nhits,lgbm,89,-0.020063999884383038,79,266.0,1.207000598434809e-12,B | 2020 | building | V0V1V2 | E_all | all | MASE,18,1.9312009574956945e-11,lowest
+B,2020,building,V0V1V2,E_all,all,MASE,C,h1,V1,nhits,lgbm,89,-0.015749596524897824,77,540.0,2.1832971368502147e-09,B | 2020 | building | V0V1V2 | E_all | all | MASE,18,2.401626850535236e-08,lowest
+B,2020,building,V0V1V2,E_all,all,MASE,C,h1,V2,nhits,lgbm,89,-0.015001973895955478,77,529.0,1.6543550905201542e-09,B | 2020 | building | V0V1V2 | E_all | all | MASE,18,1.985226108624185e-08,lowest
+B,2020,building,V0V1V2,E_all,all,MASE,E,da,V0,nhits,lgbm,146,-0.0021478005380558274,77,5040.0,0.524842668441619,B | 2020 | building | V0V1V2 | E_all | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_all,all,MASE,E,da,V1,nhits,patchtst,146,0.0009569988726201295,72,5186.0,0.7258343866850523,B | 2020 | building | V0V1V2 | E_all | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_all,all,MASE,E,da,V2,nhits,lgbm,146,-0.0037274283968465882,78,5011.0,0.4885901743282416,B | 2020 | building | V0V1V2 | E_all | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_all,all,MASE,E,h1,V0,nhits,lgbm,146,-0.019288469190765573,113,1637.0,3.240276980253104e-13,B | 2020 | building | V0V1V2 | E_all | all | MASE,18,5.508470866430276e-12,lowest
+B,2020,building,V0V1V2,E_all,all,MASE,E,h1,V1,nhits,lgbm,146,-0.01585989314875974,94,4365.0,0.0506324736320635,B | 2020 | building | V0V1V2 | E_all | all | MASE,18,0.202529894528254,tied
+B,2020,building,V0V1V2,E_all,all,MASE,E,h1,V2,nhits,lgbm,146,-0.022528842608023875,111,1621.0,2.56858259823493e-13,B | 2020 | building | V0V1V2 | E_all | all | MASE,18,4.623448676822874e-12,lowest
+B,2020,building,V0V1V2,E_all,all,MASE,H,da,V0,lgbm,ridge,45,-0.11386413346492341,43,47.0,1.2362306733848527e-09,B | 2020 | building | V0V1V2 | E_all | all | MASE,18,1.6070998754003085e-08,lowest
+B,2020,building,V0V1V2,E_all,all,MASE,H,da,V1,lgbm,naive_daily,45,-0.05566373633172517,36,166.0,3.019834014139633e-05,B | 2020 | building | V0V1V2 | E_all | all | MASE,18,0.0002113883809897743,lowest
+B,2020,building,V0V1V2,E_all,all,MASE,H,da,V2,lgbm,naive_daily,45,-0.051033912338454224,37,151.0,1.1848103895317763e-05,B | 2020 | building | V0V1V2 | E_all | all | MASE,18,0.00010663293505785987,lowest
+B,2020,building,V0V1V2,E_all,all,MASE,H,h1,V0,lgbm,ridge,45,-0.059443589248776296,38,136.0,4.335469782290602e-06,B | 2020 | building | V0V1V2 | E_all | all | MASE,18,4.335469782290602e-05,lowest
+B,2020,building,V0V1V2,E_all,all,MASE,H,h1,V1,lgbm,ridge,45,-0.07921912678070059,41,44.0,8.417941899097059e-10,B | 2020 | building | V0V1V2 | E_all | all | MASE,18,1.2626912848645588e-08,lowest
+B,2020,building,V0V1V2,E_all,all,MASE,H,h1,V2,lgbm,ridge,45,-0.0770097340612167,41,44.0,8.417941899097059e-10,B | 2020 | building | V0V1V2 | E_all | all | MASE,18,1.2626912848645588e-08,lowest
+B,2020,building,V0V1V2,E_all,daytime,nMAE,PV,da,V0,lgbm,naive_daily,46,-0.01282022333823079,46,0.0,2.842170943040401e-14,B | 2020 | building | V0V1V2 | E_all | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2020,building,V0V1V2,E_all,daytime,nMAE,PV,da,V1,lgbm,naive_daily,46,-0.012912729090595893,44,47.0,6.181721801112872e-10,B | 2020 | building | V0V1V2 | E_all | daytime | nMAE,6,1.0891767487919424e-09,lowest
+B,2020,building,V0V1V2,E_all,daytime,nMAE,PV,da,V2,lgbm,naive_daily,46,-0.012838079143589844,45,46.0,5.445883743959712e-10,B | 2020 | building | V0V1V2 | E_all | daytime | nMAE,6,1.0891767487919424e-09,lowest
+B,2020,building,V0V1V2,E_all,daytime,nMAE,PV,h1,V0,lgbm,ridge,46,-0.01327195724799824,46,0.0,2.842170943040401e-14,B | 2020 | building | V0V1V2 | E_all | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2020,building,V0V1V2,E_all,daytime,nMAE,PV,h1,V1,lgbm,ridge,46,-0.013381478661977045,46,0.0,2.842170943040401e-14,B | 2020 | building | V0V1V2 | E_all | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2020,building,V0V1V2,E_all,daytime,nMAE,PV,h1,V2,lgbm,ridge,46,-0.013275434217651472,46,0.0,2.842170943040401e-14,B | 2020 | building | V0V1V2 | E_all | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2020,building,V0V1V2,E_del_cell,all,MASE,C,da,V0,ridge,naive_daily,3,-0.9841963445610489,3,,,B | 2020 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2020,building,V0V1V2,E_del_cell,all,MASE,C,da,V1,lgbm,nhits,3,-0.014505698076660245,2,,,B | 2020 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2020,building,V0V1V2,E_del_cell,all,MASE,C,da,V2,nhits,lgbm,3,-0.029893994873823715,3,,,B | 2020 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2020,building,V0V1V2,E_del_cell,all,MASE,C,h1,V0,naive_daily,nhits,3,0.7024682938375104,1,,,B | 2020 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2020,building,V0V1V2,E_del_cell,all,MASE,C,h1,V1,nhits,ridge,3,-0.11620507157610593,3,,,B | 2020 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2020,building,V0V1V2,E_del_cell,all,MASE,C,h1,V2,nhits,ridge,3,-0.1369036150344276,3,,,B | 2020 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2020,building,V0V1V2,E_del_cell,all,MASE,E,da,V0,naive_weekly,ridge,2,-4.155073658889726,2,,,B | 2020 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2020,building,V0V1V2,E_del_cell,all,MASE,E,da,V1,naive_daily,nhits,2,-0.9768176796058311,2,,,B | 2020 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2020,building,V0V1V2,E_del_cell,all,MASE,E,da,V2,naive_daily,nhits,2,-1.46908124020903,2,,,B | 2020 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2020,building,V0V1V2,E_del_cell,all,MASE,E,h1,V0,naive_weekly,nhits,2,-3.9713603589637883,1,,,B | 2020 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2020,building,V0V1V2,E_del_cell,all,MASE,E,h1,V1,ridge,nhits,2,-0.3244789194727038,1,,,B | 2020 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2020,building,V0V1V2,E_del_cell,all,MASE,E,h1,V2,ridge,nhits,2,-0.267227547521795,1,,,B | 2020 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2020,building,V0V1V2,E_meas,all,MASE,C,da,V0,nhits,lgbm,89,-0.028587472791428425,62,967.0,2.2697434018151083e-05,B | 2020 | building | V0V1V2 | E_meas | all | MASE,18,0.00018157947214520866,lowest
+B,2020,building,V0V1V2,E_meas,all,MASE,C,da,V1,nhits,lgbm,89,-0.01622902419536698,60,1260.0,0.0023831135708610065,B | 2020 | building | V0V1V2 | E_meas | all | MASE,18,0.009532454283444026,lowest
+B,2020,building,V0V1V2,E_meas,all,MASE,C,da,V2,nhits,lgbm,89,-0.017001304215599033,63,1180.0,0.0007651424734341572,B | 2020 | building | V0V1V2 | E_meas | all | MASE,18,0.004590854840604943,lowest
+B,2020,building,V0V1V2,E_meas,all,MASE,C,h1,V0,nhits,lgbm,89,-0.01999236036093427,79,266.0,1.207000598434809e-12,B | 2020 | building | V0V1V2 | E_meas | all | MASE,18,1.9312009574956945e-11,lowest
+B,2020,building,V0V1V2,E_meas,all,MASE,C,h1,V1,nhits,lgbm,89,-0.016670633815453625,79,342.0,1.0934854641513234e-11,B | 2020 | building | V0V1V2 | E_meas | all | MASE,18,1.4215311033967204e-10,lowest
+B,2020,building,V0V1V2,E_meas,all,MASE,C,h1,V2,nhits,lgbm,89,-0.016515620104029627,80,338.0,9.760369344684132e-12,B | 2020 | building | V0V1V2 | E_meas | all | MASE,18,1.3664517082557785e-10,lowest
+B,2020,building,V0V1V2,E_meas,all,MASE,E,da,V0,nhits,lgbm,142,-0.0013567383109354125,73,5012.0,0.8954982875942034,B | 2020 | building | V0V1V2 | E_meas | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_meas,all,MASE,E,da,V1,lgbm,nhits,142,-0.005328694900722852,78,4619.0,0.35150710938400576,B | 2020 | building | V0V1V2 | E_meas | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_meas,all,MASE,E,da,V2,nhits,lgbm,142,-0.001327533502776479,73,4990.0,0.8601746795805616,B | 2020 | building | V0V1V2 | E_meas | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_meas,all,MASE,E,h1,V0,nhits,lgbm,142,-0.020488195335465045,111,1551.0,6.998781370517502e-13,B | 2020 | building | V0V1V2 | E_meas | all | MASE,18,1.2597806466931503e-11,lowest
+B,2020,building,V0V1V2,E_meas,all,MASE,E,h1,V1,nhits,lgbm,142,-0.02038271104919448,112,1725.0,8.785250230943356e-12,B | 2020 | building | V0V1V2 | E_meas | all | MASE,18,1.3177875346415033e-10,lowest
+B,2020,building,V0V1V2,E_meas,all,MASE,E,h1,V2,nhits,lgbm,142,-0.022652676152783602,111,1565.0,8.618008999169874e-13,B | 2020 | building | V0V1V2 | E_meas | all | MASE,18,1.4650615298588787e-11,lowest
+B,2020,building,V0V1V2,E_meas,all,MASE,H,da,V0,lgbm,naive_daily,45,-0.03161647986657923,33,244.0,0.0015952847166431638,B | 2020 | building | V0V1V2 | E_meas | all | MASE,18,0.00797642358321582,lowest
+B,2020,building,V0V1V2,E_meas,all,MASE,H,da,V1,lgbm,naive_daily,45,-0.04906461208986396,36,167.0,3.2068156144759996e-05,B | 2020 | building | V0V1V2 | E_meas | all | MASE,18,0.00022447709301331997,lowest
+B,2020,building,V0V1V2,E_meas,all,MASE,H,da,V2,lgbm,naive_daily,45,-0.05475366009163424,37,150.0,1.1105065595984343e-05,B | 2020 | building | V0V1V2 | E_meas | all | MASE,18,9.994559036385908e-05,lowest
+B,2020,building,V0V1V2,E_meas,all,MASE,H,h1,V0,lgbm,ridge,45,-0.05948817308311394,38,136.0,4.335469782290602e-06,B | 2020 | building | V0V1V2 | E_meas | all | MASE,18,4.335469782290602e-05,lowest
+B,2020,building,V0V1V2,E_meas,all,MASE,H,h1,V1,lgbm,ridge,45,-0.07924978083714818,41,44.0,8.417941899097059e-10,B | 2020 | building | V0V1V2 | E_meas | all | MASE,18,1.010153027891647e-08,lowest
+B,2020,building,V0V1V2,E_meas,all,MASE,H,h1,V2,lgbm,ridge,45,-0.07704270847549632,41,44.0,8.417941899097059e-10,B | 2020 | building | V0V1V2 | E_meas | all | MASE,18,1.010153027891647e-08,lowest
+B,2020,building,V0V1V2,E_meas,daytime,nMAE,PV,da,V0,lgbm,naive_daily,46,-0.012910805967051346,46,0.0,2.842170943040401e-14,B | 2020 | building | V0V1V2 | E_meas | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2020,building,V0V1V2,E_meas,daytime,nMAE,PV,da,V1,lgbm,naive_daily,46,-0.01305321358077384,45,46.0,5.445883743959712e-10,B | 2020 | building | V0V1V2 | E_meas | daytime | nMAE,6,1.0891767487919424e-09,lowest
+B,2020,building,V0V1V2,E_meas,daytime,nMAE,PV,da,V2,lgbm,naive_daily,46,-0.013176340649973504,45,46.0,5.445883743959712e-10,B | 2020 | building | V0V1V2 | E_meas | daytime | nMAE,6,1.0891767487919424e-09,lowest
+B,2020,building,V0V1V2,E_meas,daytime,nMAE,PV,h1,V0,lgbm,ridge,46,-0.012929630080305211,46,0.0,2.842170943040401e-14,B | 2020 | building | V0V1V2 | E_meas | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2020,building,V0V1V2,E_meas,daytime,nMAE,PV,h1,V1,lgbm,ridge,46,-0.01276507027941993,46,0.0,2.842170943040401e-14,B | 2020 | building | V0V1V2 | E_meas | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2020,building,V0V1V2,E_meas,daytime,nMAE,PV,h1,V2,lgbm,ridge,46,-0.012897885325359317,46,0.0,2.842170943040401e-14,B | 2020 | building | V0V1V2 | E_meas | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2020,building,V0V1V2,E_rep,all,MASE,C,da,V0,nhits,patchtst,14,-0.11152663133641738,8,39.0,0.42626953125,B | 2020 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_rep,all,MASE,C,da,V1,ridge,patchtst,14,-0.603259359518161,9,37.0,0.3575439453125,B | 2020 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_rep,all,MASE,C,da,V2,ridge,patchtst,14,-0.723626965385356,9,35.0,0.2957763671875,B | 2020 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_rep,all,MASE,C,h1,V0,nhits,ridge,14,0.562291963761874,4,27.0,0.118896484375,B | 2020 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_rep,all,MASE,C,h1,V1,nhits,ridge,14,-0.3135309052290727,11,26.0,0.10400390625,B | 2020 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_rep,all,MASE,C,h1,V2,nhits,ridge,14,-0.22175641868561335,10,32.0,0.216552734375,B | 2020 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_rep,all,MASE,E,da,V0,nhits,lgbm,8,-0.7052688754187248,6,8.0,0.1953125,B | 2020 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_rep,all,MASE,E,da,V1,lgbm,ridge,8,-1.5434691997139334,6,10.0,0.3125,B | 2020 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_rep,all,MASE,E,da,V2,lgbm,nhits,8,0.25287438525415734,4,18.0,1.0,B | 2020 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_rep,all,MASE,E,h1,V0,naive_weekly,lgbm,8,0.3018977321101133,2,13.0,0.546875,B | 2020 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_rep,all,MASE,E,h1,V1,nhits,ridge,8,-1.4746005002740756,7,4.0,0.0546875,B | 2020 | building | V0V1V2 | E_rep | all | MASE,18,0.984375,tied
+B,2020,building,V0V1V2,E_rep,all,MASE,E,h1,V2,ridge,nhits,8,1.3616605467232772,1,4.0,0.0546875,B | 2020 | building | V0V1V2 | E_rep | all | MASE,18,0.984375,tied
+B,2020,building,V0V1V2,E_rep,all,MASE,H,da,V0,naive_daily,lgbm,10,-0.09608911168081935,5,25.0,0.845703125,B | 2020 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_rep,all,MASE,H,da,V1,ridge,naive_daily,10,0.09897159415421741,4,26.0,0.921875,B | 2020 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_rep,all,MASE,H,da,V2,ridge,lgbm,10,0.005804554581755994,5,26.0,0.921875,B | 2020 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_rep,all,MASE,H,h1,V0,ridge,lgbm,10,-0.23346918937615513,8,11.0,0.10546875,B | 2020 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_rep,all,MASE,H,h1,V1,ridge,lgbm,10,-0.00837168587729531,5,26.0,0.921875,B | 2020 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_rep,all,MASE,H,h1,V2,ridge,lgbm,10,-0.06001108256277288,7,22.0,0.625,B | 2020 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2020,building,V0V1V2,E_rep,daytime,nMAE,PV,da,V0,naive_daily,lgbm,2,-0.07512329990382292,2,,,B | 2020 | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,2020,building,V0V1V2,E_rep,daytime,nMAE,PV,da,V1,lgbm,naive_daily,2,-0.0004207354520933265,1,,,B | 2020 | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,2020,building,V0V1V2,E_rep,daytime,nMAE,PV,da,V2,lgbm,naive_daily,2,-0.018310907384491384,1,,,B | 2020 | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,2020,building,V0V1V2,E_rep,daytime,nMAE,PV,h1,V0,lgbm,ridge,2,-0.038612252556799634,1,,,B | 2020 | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,2020,building,V0V1V2,E_rep,daytime,nMAE,PV,h1,V1,lgbm,ridge,2,-0.07503188849254568,2,,,B | 2020 | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,2020,building,V0V1V2,E_rep,daytime,nMAE,PV,h1,V2,lgbm,ridge,2,-0.07844696270981497,2,,,B | 2020 | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,all,MASE,C,da,V0,patchtst,lgbm,5,0.005622721732937042,2,,,B | 2021 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,all,MASE,C,da,V1,lgbm,patchtst,5,-0.004400108452824403,3,,,B | 2021 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,all,MASE,C,da,V2,patchtst,lgbm,5,-0.0166562497532714,3,,,B | 2021 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,all,MASE,C,h1,V0,nhits,lgbm,5,-0.032525735495346986,5,,,B | 2021 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,all,MASE,C,h1,V1,nhits,lgbm,5,-0.020391465298613576,3,,,B | 2021 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,all,MASE,C,h1,V2,nhits,lgbm,5,-0.016593420979476303,5,,,B | 2021 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,all,MASE,E,da,V0,lgbm,patchtst,3,-0.07129428073515898,3,,,B | 2021 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,all,MASE,E,da,V1,ridge,nhits,3,-0.208062630989013,2,,,B | 2021 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,all,MASE,E,da,V2,lgbm,patchtst,3,-0.07903060106619908,3,,,B | 2021 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,all,MASE,E,h1,V0,nhits,lgbm,3,-0.024487885775439255,2,,,B | 2021 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,all,MASE,E,h1,V1,ridge,nhits,3,-0.24048312382840153,3,,,B | 2021 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,all,MASE,E,h1,V2,nhits,lgbm,3,-0.014240084157530086,2,,,B | 2021 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,all,MASE,H,da,V0,lgbm,ridge,2,-0.09127591201662655,2,,,B | 2021 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,all,MASE,H,da,V1,ridge,lgbm,2,-0.002571207640872042,1,,,B | 2021 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,all,MASE,H,da,V2,lgbm,ridge,2,-0.034288874052421536,2,,,B | 2021 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,all,MASE,H,h1,V0,lgbm,ridge,2,-0.002745656965687293,2,,,B | 2021 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,all,MASE,H,h1,V1,ridge,lgbm,2,-0.017604349164116906,2,,,B | 2021 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,all,MASE,H,h1,V2,ridge,lgbm,2,-0.016536015173993668,2,,,B | 2021 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,daytime,nMAE,PV,da,V0,lgbm,ridge,1,-0.0093428225070789,1,,,B | 2021 | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,daytime,nMAE,PV,da,V1,lgbm,ridge,1,-0.004733877407954723,1,,,B | 2021 | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,daytime,nMAE,PV,da,V2,lgbm,ridge,1,-0.008858279679911221,1,,,B | 2021 | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,daytime,nMAE,PV,h1,V0,lgbm,ridge,1,-0.006725757507925166,1,,,B | 2021 | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,daytime,nMAE,PV,h1,V1,ridge,lgbm,1,-0.055627574002119595,1,,,B | 2021 | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V1V2,E_all,daytime,nMAE,PV,h1,V2,lgbm,ridge,1,-0.006444419547478271,1,,,B | 2021 | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,all,MASE,C,da,V0,patchtst,lgbm,5,0.03186242699443592,2,,,B | 2021 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,all,MASE,C,da,V1,lgbm,patchtst,5,0.007086167615940664,2,,,B | 2021 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,all,MASE,C,da,V2,patchtst,lgbm,5,0.031042975200054612,2,,,B | 2021 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,all,MASE,C,h1,V0,nhits,lgbm,5,-0.03269977466999868,5,,,B | 2021 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,all,MASE,C,h1,V1,nhits,lgbm,5,-0.021140160907061,3,,,B | 2021 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,all,MASE,C,h1,V2,nhits,lgbm,5,-0.01885574618285704,5,,,B | 2021 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,all,MASE,E,da,V0,lgbm,ridge,3,-0.055650412313533626,3,,,B | 2021 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,all,MASE,E,da,V1,lgbm,ridge,3,-0.09239602642323153,2,,,B | 2021 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,all,MASE,E,da,V2,lgbm,ridge,3,-0.060367830348988516,3,,,B | 2021 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,all,MASE,E,h1,V0,nhits,lgbm,3,-0.027163685775610014,2,,,B | 2021 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,all,MASE,E,h1,V1,nhits,lgbm,3,-0.02498172007346855,2,,,B | 2021 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,all,MASE,E,h1,V2,nhits,lgbm,3,-0.029105849583183463,2,,,B | 2021 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,all,MASE,H,da,V0,naive_daily,lgbm,2,-0.004055843170954532,2,,,B | 2021 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,all,MASE,H,da,V1,naive_daily,lgbm,2,-0.04373318684731742,2,,,B | 2021 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,all,MASE,H,da,V2,naive_daily,lgbm,2,-0.023250288965846078,2,,,B | 2021 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,all,MASE,H,h1,V0,ridge,lgbm,2,-0.007094041018814001,2,,,B | 2021 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,all,MASE,H,h1,V1,ridge,lgbm,2,-0.005781822653968843,2,,,B | 2021 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,all,MASE,H,h1,V2,ridge,lgbm,2,-0.002381371699396423,2,,,B | 2021 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,da,V0,lgbm,naive_daily,1,-0.004710107405767702,1,,,B | 2021 | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,da,V1,lgbm,ridge,1,-0.006657192268848491,1,,,B | 2021 | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,da,V2,lgbm,naive_daily,1,-0.0023489434786671606,1,,,B | 2021 | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,h1,V0,lgbm,ridge,1,-0.008573279210324011,1,,,B | 2021 | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,h1,V1,lgbm,ridge,1,-0.007185225463130277,1,,,B | 2021 | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,h1,V2,lgbm,ridge,1,-0.007509387703547855,1,,,B | 2021 | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V1V2,E_rep,all,MASE,C,da,V0,patchtst,lgbm,4,0.013528962806346273,2,,,B | 2021 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_rep,all,MASE,C,da,V1,lgbm,patchtst,4,0.016030482652158173,2,,,B | 2021 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_rep,all,MASE,C,da,V2,patchtst,nhits,4,-0.1678538626656106,4,,,B | 2021 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_rep,all,MASE,C,h1,V0,nhits,lgbm,4,-0.01800667017046506,3,,,B | 2021 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_rep,all,MASE,C,h1,V1,nhits,lgbm,4,-0.02928849957987116,3,,,B | 2021 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_rep,all,MASE,C,h1,V2,nhits,lgbm,4,-0.03022898408519327,4,,,B | 2021 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_rep,all,MASE,E,da,V0,nhits,patchtst,1,-0.03681195213413724,1,,,B | 2021 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_rep,all,MASE,E,da,V1,naive_daily,lgbm,1,-0.004668835445174824,1,,,B | 2021 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_rep,all,MASE,E,da,V2,patchtst,ridge,1,-0.0660271459114769,1,,,B | 2021 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_rep,all,MASE,E,h1,V0,naive_daily,nhits,1,-0.05468138709547832,1,,,B | 2021 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_rep,all,MASE,E,h1,V1,lgbm,nhits,1,-0.12579175565468342,1,,,B | 2021 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_rep,all,MASE,E,h1,V2,ridge,nhits,1,-0.0276805326303953,1,,,B | 2021 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_rep,all,MASE,H,da,V0,lgbm,ridge,2,-0.18074382286088408,2,,,B | 2021 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_rep,all,MASE,H,da,V1,lgbm,ridge,2,-0.12544679770686884,2,,,B | 2021 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_rep,all,MASE,H,da,V2,lgbm,ridge,2,-0.1684580733179658,2,,,B | 2021 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_rep,all,MASE,H,h1,V0,lgbm,ridge,2,-0.023604263539702824,2,,,B | 2021 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_rep,all,MASE,H,h1,V1,lgbm,ridge,2,-0.008735746100589664,2,,,B | 2021 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V1V2,E_rep,all,MASE,H,h1,V2,lgbm,ridge,2,-0.007747907579105567,2,,,B | 2021 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_all,all,MASE,C,da,V0,patchtst,lgbm,5,0.005622721732937042,2,,,B | 2021 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_all,all,MASE,C,da,V2,patchtst,lgbm,5,-0.0166562497532714,3,,,B | 2021 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_all,all,MASE,C,h1,V0,nhits,lgbm,5,-0.032525735495346986,5,,,B | 2021 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_all,all,MASE,C,h1,V2,nhits,lgbm,5,-0.016593420979476303,5,,,B | 2021 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_all,all,MASE,E,da,V0,lgbm,patchtst,5,-0.04367503832276742,5,,,B | 2021 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_all,all,MASE,E,da,V2,lgbm,patchtst,5,-0.036595650318905215,5,,,B | 2021 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_all,all,MASE,E,h1,V0,nhits,lgbm,5,-0.015060054785613008,4,,,B | 2021 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_all,all,MASE,E,h1,V2,nhits,lgbm,5,-0.012209250958690687,4,,,B | 2021 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_all,all,MASE,H,da,V0,lgbm,ridge,2,-0.09127591201662655,2,,,B | 2021 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_all,all,MASE,H,da,V2,lgbm,ridge,2,-0.034288874052421536,2,,,B | 2021 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_all,all,MASE,H,h1,V0,lgbm,ridge,2,-0.002745656965687293,2,,,B | 2021 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_all,all,MASE,H,h1,V2,ridge,lgbm,2,-0.016536015173993668,2,,,B | 2021 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_all,daytime,nMAE,PV,da,V0,lgbm,ridge,1,-0.0093428225070789,1,,,B | 2021 | aggregate | V0V2 | E_all | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V2,E_all,daytime,nMAE,PV,da,V2,lgbm,ridge,1,-0.008858279679911221,1,,,B | 2021 | aggregate | V0V2 | E_all | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V2,E_all,daytime,nMAE,PV,h1,V0,lgbm,ridge,1,-0.006725757507925166,1,,,B | 2021 | aggregate | V0V2 | E_all | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V2,E_all,daytime,nMAE,PV,h1,V2,lgbm,ridge,1,-0.006444419547478271,1,,,B | 2021 | aggregate | V0V2 | E_all | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V2,E_meas,all,MASE,C,da,V0,patchtst,lgbm,5,0.03186242699443592,2,,,B | 2021 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_meas,all,MASE,C,da,V2,patchtst,lgbm,5,0.031042975200054612,2,,,B | 2021 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_meas,all,MASE,C,h1,V0,nhits,lgbm,5,-0.03269977466999868,5,,,B | 2021 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_meas,all,MASE,C,h1,V2,nhits,lgbm,5,-0.01885574618285704,5,,,B | 2021 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_meas,all,MASE,E,da,V0,lgbm,ridge,3,-0.055650412313533626,3,,,B | 2021 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_meas,all,MASE,E,da,V2,lgbm,ridge,3,-0.060367830348988516,3,,,B | 2021 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_meas,all,MASE,E,h1,V0,nhits,lgbm,3,-0.027163685775610014,2,,,B | 2021 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_meas,all,MASE,E,h1,V2,nhits,lgbm,3,-0.029105849583183463,2,,,B | 2021 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_meas,all,MASE,H,da,V0,naive_daily,lgbm,2,-0.004055843170954532,2,,,B | 2021 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_meas,all,MASE,H,da,V2,naive_daily,lgbm,2,-0.023250288965846078,2,,,B | 2021 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_meas,all,MASE,H,h1,V0,ridge,lgbm,2,-0.007094041018814001,2,,,B | 2021 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_meas,all,MASE,H,h1,V2,ridge,lgbm,2,-0.002381371699396423,2,,,B | 2021 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_meas,daytime,nMAE,PV,da,V0,lgbm,naive_daily,1,-0.004710107405767702,1,,,B | 2021 | aggregate | V0V2 | E_meas | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V2,E_meas,daytime,nMAE,PV,da,V2,lgbm,naive_daily,1,-0.0023489434786671606,1,,,B | 2021 | aggregate | V0V2 | E_meas | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V2,E_meas,daytime,nMAE,PV,h1,V0,lgbm,ridge,1,-0.008573279210324011,1,,,B | 2021 | aggregate | V0V2 | E_meas | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V2,E_meas,daytime,nMAE,PV,h1,V2,lgbm,ridge,1,-0.007509387703547855,1,,,B | 2021 | aggregate | V0V2 | E_meas | daytime | nMAE,0,,not tested
+B,2021,aggregate,V0V2,E_rep,all,MASE,C,da,V0,patchtst,lgbm,4,0.013528962806346273,2,,,B | 2021 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_rep,all,MASE,C,da,V2,patchtst,nhits,4,-0.1678538626656106,4,,,B | 2021 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_rep,all,MASE,C,h1,V0,nhits,lgbm,4,-0.01800667017046506,3,,,B | 2021 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_rep,all,MASE,C,h1,V2,nhits,lgbm,4,-0.03022898408519327,4,,,B | 2021 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_rep,all,MASE,E,da,V0,nhits,patchtst,1,-0.03681195213413724,1,,,B | 2021 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_rep,all,MASE,E,da,V2,patchtst,ridge,1,-0.0660271459114769,1,,,B | 2021 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_rep,all,MASE,E,h1,V0,naive_daily,nhits,1,-0.05468138709547832,1,,,B | 2021 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_rep,all,MASE,E,h1,V2,ridge,nhits,1,-0.0276805326303953,1,,,B | 2021 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_rep,all,MASE,H,da,V0,lgbm,ridge,2,-0.18074382286088408,2,,,B | 2021 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_rep,all,MASE,H,da,V2,lgbm,ridge,2,-0.1684580733179658,2,,,B | 2021 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_rep,all,MASE,H,h1,V0,lgbm,ridge,2,-0.023604263539702824,2,,,B | 2021 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2021,aggregate,V0V2,E_rep,all,MASE,H,h1,V2,lgbm,ridge,2,-0.007747907579105567,2,,,B | 2021 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2021,building,V0V1V2,E_all,all,MASE,C,da,V0,nhits,lgbm,89,-0.016255514410490002,61,957.0,1.8903015753786966e-05,B | 2021 | building | V0V1V2 | E_all | all | MASE,18,0.0001701271417840827,lowest
+B,2021,building,V0V1V2,E_all,all,MASE,C,da,V1,lgbm,nhits,89,0.006882060561293424,38,1485.0,0.034238197624689805,B | 2021 | building | V0V1V2 | E_all | all | MASE,18,0.10271459287406942,tied
+B,2021,building,V0V1V2,E_all,all,MASE,C,da,V2,lgbm,nhits,89,0.006505930128040294,36,1503.0,0.04099194137296473,B | 2021 | building | V0V1V2 | E_all | all | MASE,18,0.10271459287406942,tied
+B,2021,building,V0V1V2,E_all,all,MASE,C,h1,V0,nhits,lgbm,89,-0.018502342212097705,80,225.0,3.5338823767570284e-13,B | 2021 | building | V0V1V2 | E_all | all | MASE,18,5.6542118028112454e-12,lowest
+B,2021,building,V0V1V2,E_all,all,MASE,C,h1,V1,nhits,lgbm,89,-0.014588877338978096,78,421.0,9.773501354716752e-11,B | 2021 | building | V0V1V2 | E_all | all | MASE,18,1.3682901896603452e-09,lowest
+B,2021,building,V0V1V2,E_all,all,MASE,C,h1,V2,nhits,lgbm,89,-0.01515716217539781,78,375.0,2.764216976065154e-11,B | 2021 | building | V0V1V2 | E_all | all | MASE,18,4.1463254640977313e-10,lowest
+B,2021,building,V0V1V2,E_all,all,MASE,E,da,V0,nhits,lgbm,146,0.007120126559404305,60,4579.0,0.12441330264606358,B | 2021 | building | V0V1V2 | E_all | all | MASE,18,0.12441330264606358,tied
+B,2021,building,V0V1V2,E_all,all,MASE,E,da,V1,lgbm,nhits,146,-0.028195877074460918,107,3072.0,7.443606654620031e-06,B | 2021 | building | V0V1V2 | E_all | all | MASE,18,7.44360665462003e-05,lowest
+B,2021,building,V0V1V2,E_all,all,MASE,E,da,V2,lgbm,nhits,146,-0.013376466397851838,95,3944.0,0.0054854869027793724,B | 2021 | building | V0V1V2 | E_all | all | MASE,18,0.03291292141667623,lowest
+B,2021,building,V0V1V2,E_all,all,MASE,E,h1,V0,nhits,lgbm,146,-0.02130434900648541,117,1189.0,3.3716573052191614e-16,B | 2021 | building | V0V1V2 | E_all | all | MASE,18,5.731817418872574e-15,lowest
+B,2021,building,V0V1V2,E_all,all,MASE,E,h1,V1,nhits,lgbm,146,-0.013548598637469794,96,4096.0,0.013134506044727774,B | 2021 | building | V0V1V2 | E_all | all | MASE,18,0.0561750061336852,tied
+B,2021,building,V0V1V2,E_all,all,MASE,E,h1,V2,nhits,lgbm,146,-0.02896869458162342,128,954.0,6.793906709544952e-18,B | 2021 | building | V0V1V2 | E_all | all | MASE,18,1.2229032077180914e-16,lowest
+B,2021,building,V0V1V2,E_all,all,MASE,H,da,V0,lgbm,naive_daily,45,-0.034804362420701174,29,295.0,0.01123500122673704,B | 2021 | building | V0V1V2 | E_all | all | MASE,18,0.0561750061336852,tied
+B,2021,building,V0V1V2,E_all,all,MASE,H,da,V1,lgbm,naive_daily,45,-0.04046839267417457,27,242.0,0.0014641830194932481,B | 2021 | building | V0V1V2 | E_all | all | MASE,18,0.010249281136452737,lowest
+B,2021,building,V0V1V2,E_all,all,MASE,H,da,V2,lgbm,naive_daily,45,-0.0538146424113225,31,208.0,0.00030234803955409006,B | 2021 | building | V0V1V2 | E_all | all | MASE,18,0.0024187843164327205,lowest
+B,2021,building,V0V1V2,E_all,all,MASE,H,h1,V0,lgbm,ridge,45,-0.06612005936634918,40,86.0,8.011676300156978e-08,B | 2021 | building | V0V1V2 | E_all | all | MASE,18,8.812843930172676e-07,lowest
+B,2021,building,V0V1V2,E_all,all,MASE,H,h1,V1,lgbm,ridge,45,-0.07741945223671487,40,67.0,1.233223656527116e-08,B | 2021 | building | V0V1V2 | E_all | all | MASE,18,1.4798683878325392e-07,lowest
+B,2021,building,V0V1V2,E_all,all,MASE,H,h1,V2,lgbm,ridge,45,-0.0768758743733195,41,66.0,1.1092879503848962e-08,B | 2021 | building | V0V1V2 | E_all | all | MASE,18,1.442074335500365e-07,lowest
+B,2021,building,V0V1V2,E_all,daytime,nMAE,PV,da,V0,lgbm,naive_daily,46,-0.018322846472680464,46,0.0,2.842170943040401e-14,B | 2021 | building | V0V1V2 | E_all | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2021,building,V0V1V2,E_all,daytime,nMAE,PV,da,V1,lgbm,ridge,46,-0.019086169779340578,45,45.0,4.791047558683204e-10,B | 2021 | building | V0V1V2 | E_all | daytime | nMAE,6,4.791047558683204e-10,lowest
+B,2021,building,V0V1V2,E_all,daytime,nMAE,PV,da,V2,lgbm,ridge,46,-0.01848895872502461,46,0.0,2.842170943040401e-14,B | 2021 | building | V0V1V2 | E_all | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2021,building,V0V1V2,E_all,daytime,nMAE,PV,h1,V0,lgbm,ridge,46,-0.013351326548902184,46,0.0,2.842170943040401e-14,B | 2021 | building | V0V1V2 | E_all | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2021,building,V0V1V2,E_all,daytime,nMAE,PV,h1,V1,lgbm,ridge,46,-0.013968379529965845,46,0.0,2.842170943040401e-14,B | 2021 | building | V0V1V2 | E_all | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2021,building,V0V1V2,E_all,daytime,nMAE,PV,h1,V2,lgbm,ridge,46,-0.013208137219264775,46,0.0,2.842170943040401e-14,B | 2021 | building | V0V1V2 | E_all | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2021,building,V0V1V2,E_del_cell,all,MASE,C,da,V0,ridge,naive_weekly,2,-0.33378520889531504,1,,,B | 2021 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2021,building,V0V1V2,E_del_cell,all,MASE,C,da,V1,nhits,lgbm,2,-0.5664392238919557,2,,,B | 2021 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2021,building,V0V1V2,E_del_cell,all,MASE,C,da,V2,nhits,patchtst,2,-0.557031706560694,2,,,B | 2021 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2021,building,V0V1V2,E_del_cell,all,MASE,C,h1,V0,naive_weekly,nhits,2,-0.3791996627557417,2,,,B | 2021 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2021,building,V0V1V2,E_del_cell,all,MASE,C,h1,V1,nhits,lgbm,2,-0.27489711270851563,2,,,B | 2021 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2021,building,V0V1V2,E_del_cell,all,MASE,C,h1,V2,nhits,lgbm,2,-0.2723563405402623,2,,,B | 2021 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2021,building,V0V1V2,E_del_cell,all,MASE,E,da,V0,nhits,naive_weekly,1,-2.603740907314881,1,,,B | 2021 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2021,building,V0V1V2,E_del_cell,all,MASE,E,da,V1,nhits,naive_weekly,1,-2.788674257772959,1,,,B | 2021 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2021,building,V0V1V2,E_del_cell,all,MASE,E,da,V2,nhits,naive_weekly,1,-1.5472805473417115,1,,,B | 2021 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2021,building,V0V1V2,E_del_cell,all,MASE,E,h1,V0,ridge,nhits,1,-0.07058062041377866,1,,,B | 2021 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2021,building,V0V1V2,E_del_cell,all,MASE,E,h1,V1,nhits,naive_weekly,1,-1.6531974854589684,1,,,B | 2021 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2021,building,V0V1V2,E_del_cell,all,MASE,E,h1,V2,nhits,naive_weekly,1,-1.455149712468564,1,,,B | 2021 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2021,building,V0V1V2,E_meas,all,MASE,C,da,V0,nhits,lgbm,89,-0.01622854196825546,62,935.0,1.2568942324938448e-05,B | 2021 | building | V0V1V2 | E_meas | all | MASE,18,0.00010055153859950758,lowest
+B,2021,building,V0V1V2,E_meas,all,MASE,C,da,V1,lgbm,nhits,89,0.007941214289260423,35,1368.0,0.009433282622470509,B | 2021 | building | V0V1V2 | E_meas | all | MASE,18,0.028299847867411528,tied
+B,2021,building,V0V1V2,E_meas,all,MASE,C,da,V2,lgbm,nhits,89,0.007407927586109642,35,1397.0,0.013238398061062164,B | 2021 | building | V0V1V2 | E_meas | all | MASE,18,0.028299847867411528,tied
+B,2021,building,V0V1V2,E_meas,all,MASE,C,h1,V0,nhits,lgbm,89,-0.018447491346057027,80,224.0,3.4283958432864547e-13,B | 2021 | building | V0V1V2 | E_meas | all | MASE,18,5.142593764929682e-12,lowest
+B,2021,building,V0V1V2,E_meas,all,MASE,C,h1,V1,nhits,lgbm,89,-0.015495847686479283,81,308.0,4.1278938453153106e-12,B | 2021 | building | V0V1V2 | E_meas | all | MASE,18,5.366261998909904e-11,lowest
+B,2021,building,V0V1V2,E_meas,all,MASE,C,h1,V2,nhits,lgbm,89,-0.0159012093536694,81,292.0,2.5928445449751394e-12,B | 2021 | building | V0V1V2 | E_meas | all | MASE,18,3.629982362965195e-11,lowest
+B,2021,building,V0V1V2,E_meas,all,MASE,E,da,V0,lgbm,nhits,142,-0.014285169898605204,90,3657.0,0.0038435739327266167,B | 2021 | building | V0V1V2 | E_meas | all | MASE,18,0.015374295730906467,lowest
+B,2021,building,V0V1V2,E_meas,all,MASE,E,da,V1,lgbm,nhits,142,-0.027020517317362713,109,2362.0,3.240709824037797e-08,B | 2021 | building | V0V1V2 | E_meas | all | MASE,18,3.240709824037797e-07,lowest
+B,2021,building,V0V1V2,E_meas,all,MASE,E,da,V2,lgbm,nhits,142,-0.02265375215913798,101,3006.0,2.4818597108992983e-05,B | 2021 | building | V0V1V2 | E_meas | all | MASE,18,0.00017373017976295087,lowest
+B,2021,building,V0V1V2,E_meas,all,MASE,E,h1,V0,nhits,lgbm,142,-0.021887436749854924,115,1002.0,1.063582503010459e-16,B | 2021 | building | V0V1V2 | E_meas | all | MASE,18,1.914448505418826e-15,lowest
+B,2021,building,V0V1V2,E_meas,all,MASE,E,h1,V1,nhits,lgbm,142,-0.017886648585857937,111,1423.0,1.0059164361921227e-13,B | 2021 | building | V0V1V2 | E_meas | all | MASE,18,1.6094662979073963e-12,lowest
+B,2021,building,V0V1V2,E_meas,all,MASE,E,h1,V2,nhits,lgbm,142,-0.02205678760230184,118,1016.0,1.351407149218866e-16,B | 2021 | building | V0V1V2 | E_meas | all | MASE,18,2.2973921536720722e-15,lowest
+B,2021,building,V0V1V2,E_meas,all,MASE,H,da,V0,lgbm,naive_daily,45,-0.020965685322483274,29,306.0,0.016203423953186302,B | 2021 | building | V0V1V2 | E_meas | all | MASE,18,0.028299847867411528,lowest
+B,2021,building,V0V1V2,E_meas,all,MASE,H,da,V1,lgbm,naive_daily,45,-0.04345551017823346,28,219.0,0.0005167762338942339,B | 2021 | building | V0V1V2 | E_meas | all | MASE,18,0.0025838811694711694,lowest
+B,2021,building,V0V1V2,E_meas,all,MASE,H,da,V2,lgbm,naive_daily,45,-0.0544434218404769,30,213.0,0.00038699569023492586,B | 2021 | building | V0V1V2 | E_meas | all | MASE,18,0.002321974141409555,lowest
+B,2021,building,V0V1V2,E_meas,all,MASE,H,h1,V0,lgbm,ridge,45,-0.06282601007837713,39,126.0,2.124600257502607e-06,B | 2021 | building | V0V1V2 | E_meas | all | MASE,18,1.912140231752346e-05,lowest
+B,2021,building,V0V1V2,E_meas,all,MASE,H,h1,V1,lgbm,ridge,45,-0.08458566053693933,42,16.0,9.606537787476555e-12,B | 2021 | building | V0V1V2 | E_meas | all | MASE,18,1.1527845344971865e-10,lowest
+B,2021,building,V0V1V2,E_meas,all,MASE,H,h1,V2,lgbm,ridge,45,-0.0814285781620738,42,18.0,1.4381384971784428e-11,B | 2021 | building | V0V1V2 | E_meas | all | MASE,18,1.581952346896287e-10,lowest
+B,2021,building,V0V1V2,E_meas,daytime,nMAE,PV,da,V0,lgbm,ridge,46,-0.018012210464262594,46,0.0,2.842170943040401e-14,B | 2021 | building | V0V1V2 | E_meas | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2021,building,V0V1V2,E_meas,daytime,nMAE,PV,da,V1,lgbm,ridge,46,-0.019087099963394444,46,0.0,2.842170943040401e-14,B | 2021 | building | V0V1V2 | E_meas | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2021,building,V0V1V2,E_meas,daytime,nMAE,PV,da,V2,lgbm,ridge,46,-0.01832049897930167,46,0.0,2.842170943040401e-14,B | 2021 | building | V0V1V2 | E_meas | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2021,building,V0V1V2,E_meas,daytime,nMAE,PV,h1,V0,lgbm,ridge,46,-0.012708670391604114,46,0.0,2.842170943040401e-14,B | 2021 | building | V0V1V2 | E_meas | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2021,building,V0V1V2,E_meas,daytime,nMAE,PV,h1,V1,lgbm,ridge,46,-0.01315209198512346,46,0.0,2.842170943040401e-14,B | 2021 | building | V0V1V2 | E_meas | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2021,building,V0V1V2,E_meas,daytime,nMAE,PV,h1,V2,lgbm,ridge,46,-0.01290032719287373,46,0.0,2.842170943040401e-14,B | 2021 | building | V0V1V2 | E_meas | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2021,building,V0V1V2,E_rep,all,MASE,C,da,V0,nhits,naive_weekly,12,-0.7808451126179918,8,15.0,0.06396484375,B | 2021 | building | V0V1V2 | E_rep | all | MASE,18,0.767578125,tied
+B,2021,building,V0V1V2,E_rep,all,MASE,C,da,V1,nhits,naive_weekly,12,-1.295934273216627,10,4.0,0.00341796875,B | 2021 | building | V0V1V2 | E_rep | all | MASE,18,0.0615234375,tied
+B,2021,building,V0V1V2,E_rep,all,MASE,C,da,V2,nhits,naive_weekly,12,-1.0930451596344404,11,4.0,0.00341796875,B | 2021 | building | V0V1V2 | E_rep | all | MASE,18,0.0615234375,tied
+B,2021,building,V0V1V2,E_rep,all,MASE,C,h1,V0,naive_weekly,nhits,12,-0.09375141954668553,6,31.0,0.5693359375,B | 2021 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2021,building,V0V1V2,E_rep,all,MASE,C,h1,V1,nhits,ridge,12,-0.9969313000888212,9,9.0,0.01611328125,B | 2021 | building | V0V1V2 | E_rep | all | MASE,18,0.2578125,tied
+B,2021,building,V0V1V2,E_rep,all,MASE,C,h1,V2,nhits,ridge,12,-0.9880808070334371,9,9.0,0.01611328125,B | 2021 | building | V0V1V2 | E_rep | all | MASE,18,0.2578125,tied
+B,2021,building,V0V1V2,E_rep,all,MASE,E,da,V0,nhits,lgbm,9,-1.569524432799854,7,4.0,0.02734375,B | 2021 | building | V0V1V2 | E_rep | all | MASE,18,0.3828125,tied
+B,2021,building,V0V1V2,E_rep,all,MASE,E,da,V1,lgbm,nhits,9,0.10522252119689846,4,20.0,0.8203125,B | 2021 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2021,building,V0V1V2,E_rep,all,MASE,E,da,V2,lgbm,nhits,9,1.027532142761467,4,22.0,1.0,B | 2021 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2021,building,V0V1V2,E_rep,all,MASE,E,h1,V0,ridge,nhits,9,-0.18380303529670527,6,21.0,0.91015625,B | 2021 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2021,building,V0V1V2,E_rep,all,MASE,E,h1,V1,nhits,lgbm,9,-0.35289390751147476,7,10.0,0.1640625,B | 2021 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2021,building,V0V1V2,E_rep,all,MASE,E,h1,V2,nhits,lgbm,9,-0.4389866851428812,6,12.0,0.25,B | 2021 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2021,building,V0V1V2,E_rep,all,MASE,H,da,V0,ridge,naive_weekly,11,-0.4019906070322632,7,24.0,0.46484375,B | 2021 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2021,building,V0V1V2,E_rep,all,MASE,H,da,V1,naive_daily,ridge,11,-1.067211348251064,7,26.0,0.5771484375,B | 2021 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2021,building,V0V1V2,E_rep,all,MASE,H,da,V2,naive_daily,lgbm,11,-0.0689849055795797,6,27.0,0.6376953125,B | 2021 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2021,building,V0V1V2,E_rep,all,MASE,H,h1,V0,ridge,lgbm,11,-0.5429414361269451,10,9.0,0.0322265625,B | 2021 | building | V0V1V2 | E_rep | all | MASE,18,0.4189453125,tied
+B,2021,building,V0V1V2,E_rep,all,MASE,H,h1,V1,ridge,lgbm,11,-0.1397623547461091,6,22.0,0.365234375,B | 2021 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2021,building,V0V1V2,E_rep,all,MASE,H,h1,V2,ridge,lgbm,11,0.00558495501800349,5,24.0,0.46484375,B | 2021 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2021,building,V0V1V2,E_rep,daytime,nMAE,PV,da,V0,ridge,naive_weekly,2,-0.029213714003093583,2,,,B | 2021 | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,2021,building,V0V1V2,E_rep,daytime,nMAE,PV,da,V1,ridge,lgbm,2,-0.05856980711540821,2,,,B | 2021 | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,2021,building,V0V1V2,E_rep,daytime,nMAE,PV,da,V2,ridge,lgbm,2,-0.04694958412086708,2,,,B | 2021 | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,2021,building,V0V1V2,E_rep,daytime,nMAE,PV,h1,V0,ridge,naive_weekly,2,-0.02221001927201388,2,,,B | 2021 | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,2021,building,V0V1V2,E_rep,daytime,nMAE,PV,h1,V1,ridge,lgbm,2,-0.02176562842345281,2,,,B | 2021 | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,2021,building,V0V1V2,E_rep,daytime,nMAE,PV,h1,V2,ridge,lgbm,2,-0.024204801762954364,2,,,B | 2021 | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,all,MASE,C,da,V0,lgbm,patchtst,5,-0.016647688387930792,4,,,B | 2022 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,all,MASE,C,da,V1,patchtst,naive_daily,5,-0.11325226133052951,5,,,B | 2022 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,all,MASE,C,da,V2,patchtst,naive_daily,5,-0.1335833119844081,5,,,B | 2022 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,all,MASE,C,h1,V0,nhits,lgbm,5,-0.02978068686840174,5,,,B | 2022 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,all,MASE,C,h1,V1,nhits,lgbm,5,-0.009594488758426778,4,,,B | 2022 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,all,MASE,C,h1,V2,nhits,lgbm,5,-0.006103637879736945,4,,,B | 2022 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,all,MASE,E,da,V0,lgbm,patchtst,3,-0.028225049038647865,2,,,B | 2022 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,all,MASE,E,da,V1,patchtst,ridge,3,0.1332192083075976,1,,,B | 2022 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,all,MASE,E,da,V2,lgbm,patchtst,3,-0.031405608394511675,2,,,B | 2022 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,all,MASE,E,h1,V0,nhits,lgbm,3,-0.02520000555135643,3,,,B | 2022 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,all,MASE,E,h1,V1,nhits,ridge,3,0.16182718199048507,1,,,B | 2022 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,all,MASE,E,h1,V2,nhits,lgbm,3,-0.030702519933442696,2,,,B | 2022 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,all,MASE,H,da,V0,naive_daily,lgbm,2,-0.025652653364532485,2,,,B | 2022 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,all,MASE,H,da,V1,naive_daily,lgbm,2,-0.13307374596109894,2,,,B | 2022 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,all,MASE,H,da,V2,naive_daily,lgbm,2,-0.11619051472341035,2,,,B | 2022 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,all,MASE,H,h1,V0,ridge,lgbm,2,-0.0028447787178202955,2,,,B | 2022 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,all,MASE,H,h1,V1,ridge,lgbm,2,-0.012562804607830325,2,,,B | 2022 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,all,MASE,H,h1,V2,ridge,lgbm,2,-0.01161036979031449,2,,,B | 2022 | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,daytime,nMAE,PV,da,V0,lgbm,ridge,1,-0.00851598117584075,1,,,B | 2022 | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,daytime,nMAE,PV,da,V1,ridge,lgbm,1,-0.010590185832894783,1,,,B | 2022 | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,daytime,nMAE,PV,da,V2,lgbm,ridge,1,-0.008402059222897836,1,,,B | 2022 | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,daytime,nMAE,PV,h1,V0,lgbm,ridge,1,-0.00550976264902223,1,,,B | 2022 | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,daytime,nMAE,PV,h1,V1,ridge,lgbm,1,-0.08062190195257889,1,,,B | 2022 | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V1V2,E_all,daytime,nMAE,PV,h1,V2,lgbm,ridge,1,-0.005348815964159606,1,,,B | 2022 | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,all,MASE,C,da,V0,lgbm,patchtst,5,-0.012078943488286142,4,,,B | 2022 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,all,MASE,C,da,V1,lgbm,patchtst,5,0.0062823953913441755,1,,,B | 2022 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,all,MASE,C,da,V2,patchtst,lgbm,5,0.03309076400918182,1,,,B | 2022 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,all,MASE,C,h1,V0,nhits,lgbm,5,-0.02902397301121523,5,,,B | 2022 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,all,MASE,C,h1,V1,nhits,lgbm,5,-0.008430855780691193,5,,,B | 2022 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,all,MASE,C,h1,V2,nhits,lgbm,5,-0.00505378188706504,5,,,B | 2022 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,all,MASE,E,da,V0,lgbm,patchtst,3,-0.030207820901778093,3,,,B | 2022 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,all,MASE,E,da,V1,lgbm,patchtst,3,-0.13252061683440952,3,,,B | 2022 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,all,MASE,E,da,V2,lgbm,patchtst,3,-0.02578675078820647,3,,,B | 2022 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,all,MASE,E,h1,V0,nhits,lgbm,3,-0.010085285447584913,3,,,B | 2022 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,all,MASE,E,h1,V1,lgbm,nhits,3,0.003590680446281691,1,,,B | 2022 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,all,MASE,E,h1,V2,nhits,lgbm,3,-0.010662880314139978,3,,,B | 2022 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,all,MASE,H,da,V0,lgbm,ridge,2,-0.0025807895782799517,1,,,B | 2022 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,all,MASE,H,da,V1,ridge,naive_daily,2,-0.018950127716259257,1,,,B | 2022 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,all,MASE,H,da,V2,ridge,naive_daily,2,-0.012260859624046938,1,,,B | 2022 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,all,MASE,H,h1,V0,ridge,lgbm,2,-0.009558603147492906,2,,,B | 2022 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,all,MASE,H,h1,V1,ridge,lgbm,2,-0.009238888268767953,2,,,B | 2022 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,all,MASE,H,h1,V2,ridge,lgbm,2,-0.008877958616031384,2,,,B | 2022 | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,da,V0,ridge,naive_daily,1,-7.623721670563938e-05,1,,,B | 2022 | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,da,V1,naive_daily,lgbm,1,-0.0051411698866026395,1,,,B | 2022 | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,da,V2,ridge,naive_daily,1,-6.807786945192684e-05,1,,,B | 2022 | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,h1,V0,lgbm,ridge,1,-0.001469434768082388,1,,,B | 2022 | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,h1,V1,lgbm,ridge,1,-0.0028789910890770903,1,,,B | 2022 | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,h1,V2,lgbm,ridge,1,-0.0013893277867330356,1,,,B | 2022 | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V1V2,E_rep,all,MASE,C,da,V0,patchtst,lgbm,4,0.019923432726346224,1,,,B | 2022 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_rep,all,MASE,C,da,V1,patchtst,lgbm,4,-0.02954967040195941,3,,,B | 2022 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_rep,all,MASE,C,da,V2,patchtst,lgbm,4,-0.04650330418162088,3,,,B | 2022 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_rep,all,MASE,C,h1,V0,nhits,ridge,4,-0.008000684193280455,3,,,B | 2022 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_rep,all,MASE,C,h1,V1,nhits,lgbm,4,-0.02198843983292681,4,,,B | 2022 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_rep,all,MASE,C,h1,V2,nhits,lgbm,4,-0.021609092323457646,4,,,B | 2022 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_rep,all,MASE,E,da,V0,ridge,naive_daily,3,-0.3061728428291144,3,,,B | 2022 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_rep,all,MASE,E,da,V1,ridge,nhits,3,-0.2451720353451451,3,,,B | 2022 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_rep,all,MASE,E,da,V2,ridge,nhits,3,-0.10856296546004363,3,,,B | 2022 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_rep,all,MASE,E,h1,V0,nhits,ridge,3,-0.07930063951846322,2,,,B | 2022 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_rep,all,MASE,E,h1,V1,nhits,ridge,3,-0.014208031132850962,2,,,B | 2022 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_rep,all,MASE,E,h1,V2,nhits,ridge,3,-0.03481692419551058,2,,,B | 2022 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_rep,all,MASE,H,da,V0,lgbm,ridge,2,-0.036541476154605346,2,,,B | 2022 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_rep,all,MASE,H,da,V1,lgbm,naive_daily,2,-0.02840765477543783,2,,,B | 2022 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_rep,all,MASE,H,da,V2,lgbm,ridge,2,-0.037013837154260654,2,,,B | 2022 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_rep,all,MASE,H,h1,V0,lgbm,ridge,2,-0.022415016784566977,2,,,B | 2022 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_rep,all,MASE,H,h1,V1,lgbm,ridge,2,-0.006959508001292802,2,,,B | 2022 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V1V2,E_rep,all,MASE,H,h1,V2,lgbm,ridge,2,-0.006604460933106127,2,,,B | 2022 | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_all,all,MASE,C,da,V0,lgbm,patchtst,5,-0.016647688387930792,4,,,B | 2022 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_all,all,MASE,C,da,V2,patchtst,naive_daily,5,-0.1335833119844081,5,,,B | 2022 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_all,all,MASE,C,h1,V0,nhits,lgbm,5,-0.02978068686840174,5,,,B | 2022 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_all,all,MASE,C,h1,V2,nhits,lgbm,5,-0.006103637879736945,4,,,B | 2022 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_all,all,MASE,E,da,V0,lgbm,patchtst,5,-0.03385032348052641,4,,,B | 2022 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_all,all,MASE,E,da,V2,lgbm,patchtst,5,-0.02304629908363387,4,,,B | 2022 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_all,all,MASE,E,h1,V0,nhits,lgbm,5,-0.013681666000956938,5,,,B | 2022 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_all,all,MASE,E,h1,V2,nhits,lgbm,5,-0.01817598254206304,4,,,B | 2022 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_all,all,MASE,H,da,V0,naive_daily,lgbm,2,-0.025652653364532485,2,,,B | 2022 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_all,all,MASE,H,da,V2,naive_daily,lgbm,2,-0.11619051472341035,2,,,B | 2022 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_all,all,MASE,H,h1,V0,ridge,lgbm,2,-0.0028447787178202955,2,,,B | 2022 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_all,all,MASE,H,h1,V2,ridge,lgbm,2,-0.01161036979031449,2,,,B | 2022 | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_all,daytime,nMAE,PV,da,V0,lgbm,ridge,1,-0.00851598117584075,1,,,B | 2022 | aggregate | V0V2 | E_all | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V2,E_all,daytime,nMAE,PV,da,V2,lgbm,ridge,1,-0.008402059222897836,1,,,B | 2022 | aggregate | V0V2 | E_all | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V2,E_all,daytime,nMAE,PV,h1,V0,lgbm,ridge,1,-0.00550976264902223,1,,,B | 2022 | aggregate | V0V2 | E_all | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V2,E_all,daytime,nMAE,PV,h1,V2,lgbm,ridge,1,-0.005348815964159606,1,,,B | 2022 | aggregate | V0V2 | E_all | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V2,E_meas,all,MASE,C,da,V0,lgbm,patchtst,5,-0.012078943488286142,4,,,B | 2022 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_meas,all,MASE,C,da,V2,patchtst,lgbm,5,0.03309076400918182,1,,,B | 2022 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_meas,all,MASE,C,h1,V0,nhits,lgbm,5,-0.02902397301121523,5,,,B | 2022 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_meas,all,MASE,C,h1,V2,nhits,lgbm,5,-0.00505378188706504,5,,,B | 2022 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_meas,all,MASE,E,da,V0,lgbm,patchtst,3,-0.030207820901778093,3,,,B | 2022 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_meas,all,MASE,E,da,V2,lgbm,patchtst,3,-0.02578675078820647,3,,,B | 2022 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_meas,all,MASE,E,h1,V0,nhits,lgbm,3,-0.010085285447584913,3,,,B | 2022 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_meas,all,MASE,E,h1,V2,nhits,lgbm,3,-0.010662880314139978,3,,,B | 2022 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_meas,all,MASE,H,da,V0,lgbm,ridge,2,-0.0025807895782799517,1,,,B | 2022 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_meas,all,MASE,H,da,V2,ridge,naive_daily,2,-0.012260859624046938,1,,,B | 2022 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_meas,all,MASE,H,h1,V0,ridge,lgbm,2,-0.009558603147492906,2,,,B | 2022 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_meas,all,MASE,H,h1,V2,ridge,lgbm,2,-0.008877958616031384,2,,,B | 2022 | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_meas,daytime,nMAE,PV,da,V0,ridge,naive_daily,1,-7.623721670563938e-05,1,,,B | 2022 | aggregate | V0V2 | E_meas | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V2,E_meas,daytime,nMAE,PV,da,V2,ridge,naive_daily,1,-6.807786945192684e-05,1,,,B | 2022 | aggregate | V0V2 | E_meas | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V2,E_meas,daytime,nMAE,PV,h1,V0,lgbm,ridge,1,-0.001469434768082388,1,,,B | 2022 | aggregate | V0V2 | E_meas | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V2,E_meas,daytime,nMAE,PV,h1,V2,lgbm,ridge,1,-0.0013893277867330356,1,,,B | 2022 | aggregate | V0V2 | E_meas | daytime | nMAE,0,,not tested
+B,2022,aggregate,V0V2,E_rep,all,MASE,C,da,V0,patchtst,lgbm,4,0.019923432726346224,1,,,B | 2022 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_rep,all,MASE,C,da,V2,patchtst,lgbm,4,-0.04650330418162088,3,,,B | 2022 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_rep,all,MASE,C,h1,V0,nhits,ridge,4,-0.008000684193280455,3,,,B | 2022 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_rep,all,MASE,C,h1,V2,nhits,lgbm,4,-0.021609092323457646,4,,,B | 2022 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_rep,all,MASE,E,da,V0,ridge,naive_daily,3,-0.3061728428291144,3,,,B | 2022 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_rep,all,MASE,E,da,V2,ridge,nhits,3,-0.10856296546004363,3,,,B | 2022 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_rep,all,MASE,E,h1,V0,nhits,ridge,3,-0.07930063951846322,2,,,B | 2022 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_rep,all,MASE,E,h1,V2,nhits,ridge,3,-0.03481692419551058,2,,,B | 2022 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_rep,all,MASE,H,da,V0,lgbm,ridge,2,-0.036541476154605346,2,,,B | 2022 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_rep,all,MASE,H,da,V2,lgbm,ridge,2,-0.037013837154260654,2,,,B | 2022 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_rep,all,MASE,H,h1,V0,lgbm,ridge,2,-0.022415016784566977,2,,,B | 2022 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2022,aggregate,V0V2,E_rep,all,MASE,H,h1,V2,lgbm,ridge,2,-0.006604460933106127,2,,,B | 2022 | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,2022,building,V0V1V2,E_all,all,MASE,C,da,V0,nhits,lgbm,89,-0.017220292268115334,54,1177.0,0.0007317988073663555,B | 2022 | building | V0V1V2 | E_all | all | MASE,18,0.007317988073663555,lowest
+B,2022,building,V0V1V2,E_all,all,MASE,C,da,V1,lgbm,nhits,89,0.0002897950804534033,44,1893.0,0.6541539764447968,B | 2022 | building | V0V1V2 | E_all | all | MASE,18,1.0,tied
+B,2022,building,V0V1V2,E_all,all,MASE,C,da,V2,lgbm,nhits,89,-0.0003456653217709495,45,1923.0,0.7449846880604076,B | 2022 | building | V0V1V2 | E_all | all | MASE,18,1.0,tied
+B,2022,building,V0V1V2,E_all,all,MASE,C,h1,V0,nhits,lgbm,89,-0.01719432036476304,81,91.0,5.259414523508251e-15,B | 2022 | building | V0V1V2 | E_all | all | MASE,18,9.466946142314853e-14,lowest
+B,2022,building,V0V1V2,E_all,all,MASE,C,h1,V1,nhits,lgbm,89,-0.014755445669937847,75,352.0,1.451044976875011e-11,B | 2022 | building | V0V1V2 | E_all | all | MASE,18,2.0314629676250155e-10,lowest
+B,2022,building,V0V1V2,E_all,all,MASE,C,h1,V2,nhits,lgbm,89,-0.015161174257776328,75,340.0,1.033127431152087e-11,B | 2022 | building | V0V1V2 | E_all | all | MASE,18,1.5496911467281305e-10,lowest
+B,2022,building,V0V1V2,E_all,all,MASE,E,da,V0,nhits,lgbm,146,0.006544681004331171,67,5271.0,0.8535305066162114,B | 2022 | building | V0V1V2 | E_all | all | MASE,18,1.0,tied
+B,2022,building,V0V1V2,E_all,all,MASE,E,da,V1,patchtst,nhits,146,0.0002480332308006372,72,5113.0,0.6218110744078044,B | 2022 | building | V0V1V2 | E_all | all | MASE,18,1.0,tied
+B,2022,building,V0V1V2,E_all,all,MASE,E,da,V2,nhits,lgbm,146,0.005558132514669745,69,5155.0,0.6809010973835343,B | 2022 | building | V0V1V2 | E_all | all | MASE,18,1.0,tied
+B,2022,building,V0V1V2,E_all,all,MASE,E,h1,V0,nhits,lgbm,146,-0.01990246438242342,112,1581.0,1.4310236462425219e-13,B | 2022 | building | V0V1V2 | E_all | all | MASE,18,2.432740198612287e-12,lowest
+B,2022,building,V0V1V2,E_all,all,MASE,E,h1,V1,nhits,lgbm,146,-0.012042311752422347,92,3877.0,0.003638172536291214,B | 2022 | building | V0V1V2 | E_all | all | MASE,18,0.029105380290329712,lowest
+B,2022,building,V0V1V2,E_all,all,MASE,E,h1,V2,nhits,lgbm,146,-0.02334811449319593,112,1643.0,3.534335888903362e-13,B | 2022 | building | V0V1V2 | E_all | all | MASE,18,5.654937422245379e-12,lowest
+B,2022,building,V0V1V2,E_all,all,MASE,H,da,V0,lgbm,naive_daily,45,-0.021861800269771747,27,298.0,0.012437501007923402,B | 2022 | building | V0V1V2 | E_all | all | MASE,18,0.08706250705546381,tied
+B,2022,building,V0V1V2,E_all,all,MASE,H,da,V1,lgbm,naive_daily,45,-0.03502770132902777,27,309.0,0.017849169498845185,B | 2022 | building | V0V1V2 | E_all | all | MASE,18,0.10709501699307111,tied
+B,2022,building,V0V1V2,E_all,all,MASE,H,da,V2,lgbm,naive_daily,45,-0.048930584530250565,28,254.0,0.0024226250026231355,B | 2022 | building | V0V1V2 | E_all | all | MASE,18,0.02180362502360822,lowest
+B,2022,building,V0V1V2,E_all,all,MASE,H,h1,V0,lgbm,ridge,45,-0.08073913626037987,37,113.0,7.935942676340346e-07,B | 2022 | building | V0V1V2 | E_all | all | MASE,18,8.729536943974381e-06,lowest
+B,2022,building,V0V1V2,E_all,all,MASE,H,h1,V1,lgbm,ridge,45,-0.09378889853639027,39,83.0,6.05958803134854e-08,B | 2022 | building | V0V1V2 | E_all | all | MASE,18,7.877464440753101e-07,lowest
+B,2022,building,V0V1V2,E_all,all,MASE,H,h1,V2,lgbm,ridge,45,-0.09599065710729504,37,85.0,7.304049631784437e-08,B | 2022 | building | V0V1V2 | E_all | all | MASE,18,8.764859558141325e-07,lowest
+B,2022,building,V0V1V2,E_all,daytime,nMAE,PV,da,V0,lgbm,naive_daily,46,-0.012489801296240794,42,15.0,3.893774191965349e-12,B | 2022 | building | V0V1V2 | E_all | daytime | nMAE,6,1.1681322575896047e-11,lowest
+B,2022,building,V0V1V2,E_all,daytime,nMAE,PV,da,V1,lgbm,naive_daily,46,-0.013419096022835246,40,102.0,1.64757807397109e-07,B | 2022 | building | V0V1V2 | E_all | daytime | nMAE,6,1.64757807397109e-07,lowest
+B,2022,building,V0V1V2,E_all,daytime,nMAE,PV,da,V2,lgbm,naive_daily,46,-0.013055601590338747,39,48.0,7.00822511134902e-10,B | 2022 | building | V0V1V2 | E_all | daytime | nMAE,6,1.401645022269804e-09,lowest
+B,2022,building,V0V1V2,E_all,daytime,nMAE,PV,h1,V0,lgbm,ridge,46,-0.01277658053941971,46,0.0,2.842170943040401e-14,B | 2022 | building | V0V1V2 | E_all | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2022,building,V0V1V2,E_all,daytime,nMAE,PV,h1,V1,lgbm,ridge,46,-0.012787721783309567,44,3.0,1.4210854715202004e-13,B | 2022 | building | V0V1V2 | E_all | daytime | nMAE,6,5.684341886080801e-13,lowest
+B,2022,building,V0V1V2,E_all,daytime,nMAE,PV,h1,V2,lgbm,ridge,46,-0.01268991949341176,46,0.0,2.842170943040401e-14,B | 2022 | building | V0V1V2 | E_all | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2022,building,V0V1V2,E_del_cell,all,MASE,C,da,V0,ridge,patchtst,2,-1.0077790194543255,2,,,B | 2022 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2022,building,V0V1V2,E_del_cell,all,MASE,C,da,V1,nhits,naive_weekly,2,-0.5493869628396079,2,,,B | 2022 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2022,building,V0V1V2,E_del_cell,all,MASE,C,da,V2,nhits,patchtst,2,-0.5293624168825634,2,,,B | 2022 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2022,building,V0V1V2,E_del_cell,all,MASE,C,h1,V0,naive_weekly,ridge,2,-0.039377475427794906,1,,,B | 2022 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2022,building,V0V1V2,E_del_cell,all,MASE,C,h1,V1,nhits,lgbm,2,-0.37786258934507133,2,,,B | 2022 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2022,building,V0V1V2,E_del_cell,all,MASE,C,h1,V2,nhits,lgbm,2,-0.3394743738474288,2,,,B | 2022 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2022,building,V0V1V2,E_del_cell,all,MASE,E,da,V0,naive_weekly,ridge,2,-1.1111520239310142,1,,,B | 2022 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2022,building,V0V1V2,E_del_cell,all,MASE,E,da,V1,lgbm,nhits,2,-0.21740678951381276,1,,,B | 2022 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2022,building,V0V1V2,E_del_cell,all,MASE,E,da,V2,lgbm,nhits,2,-0.03324233398400689,1,,,B | 2022 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2022,building,V0V1V2,E_del_cell,all,MASE,E,h1,V0,naive_weekly,nhits,2,-1.5935394572051687,1,,,B | 2022 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2022,building,V0V1V2,E_del_cell,all,MASE,E,h1,V1,nhits,naive_daily,2,-0.011177413829972727,1,,,B | 2022 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2022,building,V0V1V2,E_del_cell,all,MASE,E,h1,V2,nhits,naive_daily,2,-0.06553961108138773,1,,,B | 2022 | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,2022,building,V0V1V2,E_meas,all,MASE,C,da,V0,nhits,lgbm,89,-0.017266308959078158,54,1184.0,0.0008117970840801203,B | 2022 | building | V0V1V2 | E_meas | all | MASE,18,0.0073061737567210825,lowest
+B,2022,building,V0V1V2,E_meas,all,MASE,C,da,V1,lgbm,nhits,89,0.0006174626427298941,42,1714.0,0.2378633512926176,B | 2022 | building | V0V1V2 | E_meas | all | MASE,18,0.9514534051704704,tied
+B,2022,building,V0V1V2,E_meas,all,MASE,C,da,V2,lgbm,nhits,89,0.0031147633956207232,43,1726.0,0.2579505503137256,B | 2022 | building | V0V1V2 | E_meas | all | MASE,18,0.9514534051704704,tied
+B,2022,building,V0V1V2,E_meas,all,MASE,C,h1,V0,nhits,lgbm,89,-0.01713721816303314,81,91.0,5.259414523508251e-15,B | 2022 | building | V0V1V2 | E_meas | all | MASE,18,9.466946142314853e-14,lowest
+B,2022,building,V0V1V2,E_meas,all,MASE,C,h1,V1,nhits,lgbm,89,-0.016150287411107023,78,157.0,4.335218153632942e-14,B | 2022 | building | V0V1V2 | E_meas | all | MASE,18,6.936349045812707e-13,lowest
+B,2022,building,V0V1V2,E_meas,all,MASE,C,h1,V2,nhits,lgbm,89,-0.016051849631516117,78,155.0,4.071075521984613e-14,B | 2022 | building | V0V1V2 | E_meas | all | MASE,18,6.920828387373843e-13,lowest
+B,2022,building,V0V1V2,E_meas,all,MASE,E,da,V0,lgbm,nhits,146,-0.011126789986587365,82,4915.0,0.37880569926901886,B | 2022 | building | V0V1V2 | E_meas | all | MASE,18,0.9514534051704704,tied
+B,2022,building,V0V1V2,E_meas,all,MASE,E,da,V1,patchtst,nhits,146,0.0018947211902808347,70,5290.0,0.8827396188425837,B | 2022 | building | V0V1V2 | E_meas | all | MASE,18,0.9514534051704704,tied
+B,2022,building,V0V1V2,E_meas,all,MASE,E,da,V2,lgbm,nhits,146,-0.015163859318102546,85,4494.0,0.08864920687426393,B | 2022 | building | V0V1V2 | E_meas | all | MASE,18,0.44324603437131965,tied
+B,2022,building,V0V1V2,E_meas,all,MASE,E,h1,V0,nhits,lgbm,146,-0.019433759867539813,113,1632.0,3.0136947229749306e-13,B | 2022 | building | V0V1V2 | E_meas | all | MASE,18,4.2191726121649026e-12,lowest
+B,2022,building,V0V1V2,E_meas,all,MASE,E,h1,V1,nhits,lgbm,146,-0.019460168105032316,105,1821.0,4.3735662329029795e-12,B | 2022 | building | V0V1V2 | E_meas | all | MASE,18,5.685636102773873e-11,lowest
+B,2022,building,V0V1V2,E_meas,all,MASE,E,h1,V2,nhits,lgbm,146,-0.022878708101966377,110,1534.0,7.141823645227643e-14,B | 2022 | building | V0V1V2 | E_meas | all | MASE,18,1.0712735467841463e-12,lowest
+B,2022,building,V0V1V2,E_meas,all,MASE,H,da,V0,lgbm,naive_daily,45,-0.018680819920808167,26,345.0,0.051580331404181834,B | 2022 | building | V0V1V2 | E_meas | all | MASE,18,0.309481988425091,tied
+B,2022,building,V0V1V2,E_meas,all,MASE,H,da,V1,lgbm,naive_daily,45,-0.0391272533077795,28,276.0,0.005711138252422643,B | 2022 | building | V0V1V2 | E_meas | all | MASE,18,0.0399779677669585,lowest
+B,2022,building,V0V1V2,E_meas,all,MASE,H,da,V2,lgbm,naive_daily,45,-0.04390749369119096,28,260.0,0.003086260856548506,B | 2022 | building | V0V1V2 | E_meas | all | MASE,18,0.02469008685238805,lowest
+B,2022,building,V0V1V2,E_meas,all,MASE,H,h1,V0,lgbm,ridge,45,-0.08058166468901973,37,115.0,9.275996717406088e-07,B | 2022 | building | V0V1V2 | E_meas | all | MASE,18,9.275996717406088e-06,lowest
+B,2022,building,V0V1V2,E_meas,all,MASE,H,h1,V1,lgbm,ridge,45,-0.0944528855278071,40,40.0,4.943672138324473e-10,B | 2022 | building | V0V1V2 | E_meas | all | MASE,18,5.932406565989368e-09,lowest
+B,2022,building,V0V1V2,E_meas,all,MASE,H,h1,V2,lgbm,ridge,45,-0.09618121478469474,39,40.0,4.943672138324473e-10,B | 2022 | building | V0V1V2 | E_meas | all | MASE,18,5.932406565989368e-09,lowest
+B,2022,building,V0V1V2,E_meas,daytime,nMAE,PV,da,V0,lgbm,naive_daily,46,-0.01321288039539404,42,19.0,8.72546479513403e-12,B | 2022 | building | V0V1V2 | E_meas | daytime | nMAE,6,2.617639438540209e-11,lowest
+B,2022,building,V0V1V2,E_meas,daytime,nMAE,PV,da,V1,lgbm,naive_daily,46,-0.013423979921137731,39,79.0,2.078616034850711e-08,B | 2022 | building | V0V1V2 | E_meas | daytime | nMAE,6,2.078616034850711e-08,lowest
+B,2022,building,V0V1V2,E_meas,daytime,nMAE,PV,da,V2,lgbm,naive_daily,46,-0.013554874958514734,40,41.0,2.829949607985327e-10,B | 2022 | building | V0V1V2 | E_meas | daytime | nMAE,6,5.659899215970654e-10,lowest
+B,2022,building,V0V1V2,E_meas,daytime,nMAE,PV,h1,V0,lgbm,ridge,46,-0.011843640580029274,46,0.0,2.842170943040401e-14,B | 2022 | building | V0V1V2 | E_meas | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2022,building,V0V1V2,E_meas,daytime,nMAE,PV,h1,V1,lgbm,ridge,46,-0.012314372626725946,46,0.0,2.842170943040401e-14,B | 2022 | building | V0V1V2 | E_meas | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2022,building,V0V1V2,E_meas,daytime,nMAE,PV,h1,V2,lgbm,ridge,46,-0.012211927976598015,46,0.0,2.842170943040401e-14,B | 2022 | building | V0V1V2 | E_meas | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,2022,building,V0V1V2,E_rep,all,MASE,C,da,V0,nhits,naive_weekly,12,-0.16164337848620214,7,38.0,0.9697265625,B | 2022 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2022,building,V0V1V2,E_rep,all,MASE,C,da,V1,nhits,naive_weekly,12,-0.817042902442855,8,24.0,0.26611328125,B | 2022 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2022,building,V0V1V2,E_rep,all,MASE,C,da,V2,nhits,naive_weekly,12,-0.7472405638846757,8,25.0,0.30126953125,B | 2022 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2022,building,V0V1V2,E_rep,all,MASE,C,h1,V0,ridge,naive_weekly,12,0.12267291426649718,5,38.0,0.9697265625,B | 2022 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2022,building,V0V1V2,E_rep,all,MASE,C,h1,V1,nhits,lgbm,12,-0.8423639280416695,12,0.0,0.00048828125,B | 2022 | building | V0V1V2 | E_rep | all | MASE,18,0.0087890625,lowest
+B,2022,building,V0V1V2,E_rep,all,MASE,C,h1,V2,nhits,lgbm,12,-0.7849669902118324,11,5.0,0.0048828125,B | 2022 | building | V0V1V2 | E_rep | all | MASE,18,0.0732421875,tied
+B,2022,building,V0V1V2,E_rep,all,MASE,E,da,V0,nhits,naive_weekly,9,-0.905942718592117,6,6.0,0.0546875,B | 2022 | building | V0V1V2 | E_rep | all | MASE,18,0.765625,tied
+B,2022,building,V0V1V2,E_rep,all,MASE,E,da,V1,nhits,lgbm,9,0.07466760032698705,4,22.0,1.0,B | 2022 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2022,building,V0V1V2,E_rep,all,MASE,E,da,V2,nhits,lgbm,9,-0.36287646406658025,5,18.0,0.65234375,B | 2022 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2022,building,V0V1V2,E_rep,all,MASE,E,h1,V0,naive_weekly,ridge,9,1.179137366306057,2,10.0,0.1640625,B | 2022 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2022,building,V0V1V2,E_rep,all,MASE,E,h1,V1,nhits,ridge,9,-0.0507845081627174,5,21.0,0.91015625,B | 2022 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2022,building,V0V1V2,E_rep,all,MASE,E,h1,V2,ridge,nhits,9,-0.4980839078714414,6,17.0,0.5703125,B | 2022 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2022,building,V0V1V2,E_rep,all,MASE,H,da,V0,naive_daily,ridge,9,-0.26920958360461356,5,20.0,0.8203125,B | 2022 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2022,building,V0V1V2,E_rep,all,MASE,H,da,V1,naive_daily,lgbm,9,-0.41426134141746473,5,22.0,1.0,B | 2022 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2022,building,V0V1V2,E_rep,all,MASE,H,da,V2,naive_daily,lgbm,9,-0.4008703583470776,5,21.0,0.91015625,B | 2022 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2022,building,V0V1V2,E_rep,all,MASE,H,h1,V0,ridge,lgbm,9,-0.5350126053712927,9,0.0,0.00390625,B | 2022 | building | V0V1V2 | E_rep | all | MASE,18,0.06640625,tied
+B,2022,building,V0V1V2,E_rep,all,MASE,H,h1,V1,ridge,naive_daily,9,-3.1273479591752,9,0.0,0.00390625,B | 2022 | building | V0V1V2 | E_rep | all | MASE,18,0.06640625,tied
+B,2022,building,V0V1V2,E_rep,all,MASE,H,h1,V2,ridge,lgbm,9,-0.18008736067131892,7,13.0,0.30078125,B | 2022 | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,2022,building,V0V1V2,E_rep,daytime,nMAE,PV,da,V0,ridge,lgbm,1,-0.03462460288828639,1,,,B | 2022 | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,2022,building,V0V1V2,E_rep,daytime,nMAE,PV,da,V1,naive_daily,ridge,1,-0.04796033878259509,1,,,B | 2022 | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,2022,building,V0V1V2,E_rep,daytime,nMAE,PV,da,V2,ridge,lgbm,1,-0.20680366534131567,1,,,B | 2022 | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,2022,building,V0V1V2,E_rep,daytime,nMAE,PV,h1,V0,ridge,lgbm,1,-0.06803692612908074,1,,,B | 2022 | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,2022,building,V0V1V2,E_rep,daytime,nMAE,PV,h1,V1,naive_daily,lgbm,1,-0.19561317222002783,1,,,B | 2022 | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,2022,building,V0V1V2,E_rep,daytime,nMAE,PV,h1,V2,ridge,naive_daily,1,-0.052402933617027525,1,,,B | 2022 | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,all,MASE,C,da,V0,patchtst,lgbm,5,-0.0012751861130830822,3,,,B | fold | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,all,MASE,C,da,V1,patchtst,lgbm,5,-0.008439023475365404,3,,,B | fold | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,all,MASE,C,da,V2,patchtst,lgbm,5,-0.002281468211591031,3,,,B | fold | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,all,MASE,C,h1,V0,nhits,lgbm,5,-0.031598618341160345,5,,,B | fold | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,all,MASE,C,h1,V1,nhits,lgbm,5,-0.015863327864185817,3,,,B | fold | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,all,MASE,C,h1,V2,nhits,lgbm,5,-0.01806380619398812,5,,,B | fold | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,all,MASE,E,da,V0,lgbm,patchtst,3,-0.04981811778316414,2,,,B | fold | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,all,MASE,E,da,V1,ridge,patchtst,3,-0.13670786735678098,3,,,B | fold | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,all,MASE,E,da,V2,lgbm,patchtst,3,-0.057158764023434894,2,,,B | fold | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,all,MASE,E,h1,V0,nhits,lgbm,3,-0.028890995022116506,3,,,B | fold | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,all,MASE,E,h1,V1,ridge,nhits,3,-0.2717838025332562,3,,,B | fold | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,all,MASE,E,h1,V2,nhits,lgbm,3,-0.02488762128621752,2,,,B | fold | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,all,MASE,H,da,V0,lgbm,ridge,2,-0.09474955304727073,2,,,B | fold | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,all,MASE,H,da,V1,lgbm,ridge,2,-0.03574677561150175,2,,,B | fold | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,all,MASE,H,da,V2,lgbm,ridge,2,-0.06034126561880393,2,,,B | fold | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,all,MASE,H,h1,V0,lgbm,ridge,2,-0.0045774364440274995,2,,,B | fold | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,all,MASE,H,h1,V1,ridge,lgbm,2,-0.006073859137068316,2,,,B | fold | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,all,MASE,H,h1,V2,ridge,lgbm,2,-0.005489753556101956,2,,,B | fold | aggregate | V0V1V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,daytime,nMAE,PV,da,V0,lgbm,ridge,1,-0.009274042867526242,1,,,B | fold | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,daytime,nMAE,PV,da,V1,ridge,lgbm,1,-0.0005426406314190391,1,,,B | fold | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,daytime,nMAE,PV,da,V2,lgbm,ridge,1,-0.008866764374316091,1,,,B | fold | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,daytime,nMAE,PV,h1,V0,lgbm,ridge,1,-0.0065315526043210476,1,,,B | fold | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,daytime,nMAE,PV,h1,V1,ridge,lgbm,1,-0.054831472110455734,1,,,B | fold | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V1V2,E_all,daytime,nMAE,PV,h1,V2,lgbm,ridge,1,-0.006380172275955005,1,,,B | fold | aggregate | V0V1V2 | E_all | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,all,MASE,C,da,V0,patchtst,lgbm,5,0.02856574076930446,2,,,B | fold | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,all,MASE,C,da,V1,patchtst,lgbm,5,-0.008354069834973887,3,,,B | fold | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,all,MASE,C,da,V2,patchtst,lgbm,5,0.03581232141334589,2,,,B | fold | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,all,MASE,C,h1,V0,nhits,lgbm,5,-0.03165079738491455,5,,,B | fold | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,all,MASE,C,h1,V1,nhits,lgbm,5,-0.016103911837892226,4,,,B | fold | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,all,MASE,C,h1,V2,nhits,lgbm,5,-0.012010758730938445,5,,,B | fold | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,all,MASE,E,da,V0,lgbm,ridge,3,-0.09251311943625806,3,,,B | fold | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,all,MASE,E,da,V1,lgbm,patchtst,3,-0.02430400798092036,2,,,B | fold | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,all,MASE,E,da,V2,lgbm,patchtst,3,-0.05881507256148033,3,,,B | fold | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,all,MASE,E,h1,V0,nhits,lgbm,3,-0.020932958985031724,3,,,B | fold | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,all,MASE,E,h1,V1,nhits,lgbm,3,-0.015091055358858019,2,,,B | fold | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,all,MASE,E,h1,V2,nhits,lgbm,3,-0.021972203676219215,3,,,B | fold | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,all,MASE,H,da,V0,lgbm,ridge,2,-0.08926381764109068,2,,,B | fold | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,all,MASE,H,da,V1,lgbm,ridge,2,-0.07305044513873515,2,,,B | fold | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,all,MASE,H,da,V2,lgbm,ridge,2,-0.09754810712850132,2,,,B | fold | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,all,MASE,H,h1,V0,lgbm,ridge,2,-0.005441759355319237,2,,,B | fold | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,all,MASE,H,h1,V1,lgbm,ridge,2,-0.008502176723911348,2,,,B | fold | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,all,MASE,H,h1,V2,lgbm,ridge,2,-0.00912309268305092,2,,,B | fold | aggregate | V0V1V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,da,V0,lgbm,naive_daily,1,-0.00799405945189361,1,,,B | fold | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,da,V1,lgbm,ridge,1,-0.0066562316726729645,1,,,B | fold | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,da,V2,lgbm,naive_daily,1,-0.006808768062879909,1,,,B | fold | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,h1,V0,lgbm,ridge,1,-0.0075324044316658345,1,,,B | fold | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,h1,V1,lgbm,ridge,1,-0.005528758763306878,1,,,B | fold | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V1V2,E_meas,daytime,nMAE,PV,h1,V2,lgbm,ridge,1,-0.00716593441463325,1,,,B | fold | aggregate | V0V1V2 | E_meas | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V1V2,E_rep,all,MASE,C,da,V0,patchtst,lgbm,4,0.01804449025956495,2,,,B | fold | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_rep,all,MASE,C,da,V1,patchtst,lgbm,4,-0.00844631779229671,2,,,B | fold | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_rep,all,MASE,C,da,V2,patchtst,naive_daily,4,-0.15933634189807597,4,,,B | fold | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_rep,all,MASE,C,h1,V0,nhits,lgbm,4,-0.018555688195232567,4,,,B | fold | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_rep,all,MASE,C,h1,V1,nhits,lgbm,4,-0.026141100839195935,3,,,B | fold | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_rep,all,MASE,C,h1,V2,nhits,lgbm,4,-0.02203273544236814,4,,,B | fold | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_rep,all,MASE,E,da,V0,ridge,lgbm,3,-0.04753487376446275,2,,,B | fold | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_rep,all,MASE,E,da,V1,ridge,nhits,3,-0.2451720353451451,3,,,B | fold | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_rep,all,MASE,E,da,V2,ridge,nhits,3,-0.10621765848535347,2,,,B | fold | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_rep,all,MASE,E,h1,V0,nhits,lgbm,3,-0.0887088739965125,2,,,B | fold | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_rep,all,MASE,E,h1,V1,nhits,ridge,3,-0.013608866764730998,2,,,B | fold | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_rep,all,MASE,E,h1,V2,nhits,lgbm,3,-0.02719118443904972,2,,,B | fold | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_rep,all,MASE,H,da,V0,lgbm,ridge,2,-0.12264981978210421,2,,,B | fold | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_rep,all,MASE,H,da,V1,lgbm,ridge,2,-0.09450315119110753,2,,,B | fold | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_rep,all,MASE,H,da,V2,lgbm,ridge,2,-0.10750121202406576,2,,,B | fold | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_rep,all,MASE,H,h1,V0,lgbm,ridge,2,-0.021108821233604858,2,,,B | fold | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_rep,all,MASE,H,h1,V1,lgbm,ridge,2,-0.009402883164986636,2,,,B | fold | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V1V2,E_rep,all,MASE,H,h1,V2,lgbm,ridge,2,-0.00857332332690694,2,,,B | fold | aggregate | V0V1V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_all,all,MASE,C,da,V0,patchtst,lgbm,5,-0.0012751861130830822,3,,,B | fold | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_all,all,MASE,C,da,V2,patchtst,lgbm,5,-0.002281468211591031,3,,,B | fold | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_all,all,MASE,C,h1,V0,nhits,lgbm,5,-0.031598618341160345,5,,,B | fold | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_all,all,MASE,C,h1,V2,nhits,lgbm,5,-0.01806380619398812,5,,,B | fold | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_all,all,MASE,E,da,V0,lgbm,patchtst,5,-0.031451101337341636,4,,,B | fold | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_all,all,MASE,E,da,V2,lgbm,patchtst,5,-0.026941516059593607,4,,,B | fold | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_all,all,MASE,E,h1,V0,nhits,lgbm,5,-0.015985827750216175,5,,,B | fold | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_all,all,MASE,E,h1,V2,nhits,lgbm,5,-0.015525882274058322,4,,,B | fold | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_all,all,MASE,H,da,V0,lgbm,ridge,2,-0.09474955304727073,2,,,B | fold | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_all,all,MASE,H,da,V2,lgbm,ridge,2,-0.06034126561880393,2,,,B | fold | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_all,all,MASE,H,h1,V0,lgbm,ridge,2,-0.0045774364440274995,2,,,B | fold | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_all,all,MASE,H,h1,V2,ridge,lgbm,2,-0.005489753556101956,2,,,B | fold | aggregate | V0V2 | E_all | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_all,daytime,nMAE,PV,da,V0,lgbm,ridge,1,-0.009274042867526242,1,,,B | fold | aggregate | V0V2 | E_all | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V2,E_all,daytime,nMAE,PV,da,V2,lgbm,ridge,1,-0.008866764374316091,1,,,B | fold | aggregate | V0V2 | E_all | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V2,E_all,daytime,nMAE,PV,h1,V0,lgbm,ridge,1,-0.0065315526043210476,1,,,B | fold | aggregate | V0V2 | E_all | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V2,E_all,daytime,nMAE,PV,h1,V2,lgbm,ridge,1,-0.006380172275955005,1,,,B | fold | aggregate | V0V2 | E_all | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V2,E_meas,all,MASE,C,da,V0,patchtst,lgbm,5,0.02856574076930446,2,,,B | fold | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_meas,all,MASE,C,da,V2,patchtst,lgbm,5,0.03581232141334589,2,,,B | fold | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_meas,all,MASE,C,h1,V0,nhits,lgbm,5,-0.03165079738491455,5,,,B | fold | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_meas,all,MASE,C,h1,V2,nhits,lgbm,5,-0.012010758730938445,5,,,B | fold | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_meas,all,MASE,E,da,V0,lgbm,ridge,3,-0.09251311943625806,3,,,B | fold | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_meas,all,MASE,E,da,V2,lgbm,patchtst,3,-0.05881507256148033,3,,,B | fold | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_meas,all,MASE,E,h1,V0,nhits,lgbm,3,-0.020932958985031724,3,,,B | fold | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_meas,all,MASE,E,h1,V2,nhits,lgbm,3,-0.021972203676219215,3,,,B | fold | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_meas,all,MASE,H,da,V0,lgbm,ridge,2,-0.08926381764109068,2,,,B | fold | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_meas,all,MASE,H,da,V2,lgbm,ridge,2,-0.09754810712850132,2,,,B | fold | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_meas,all,MASE,H,h1,V0,lgbm,ridge,2,-0.005441759355319237,2,,,B | fold | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_meas,all,MASE,H,h1,V2,lgbm,ridge,2,-0.00912309268305092,2,,,B | fold | aggregate | V0V2 | E_meas | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_meas,daytime,nMAE,PV,da,V0,lgbm,naive_daily,1,-0.00799405945189361,1,,,B | fold | aggregate | V0V2 | E_meas | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V2,E_meas,daytime,nMAE,PV,da,V2,lgbm,naive_daily,1,-0.006808768062879909,1,,,B | fold | aggregate | V0V2 | E_meas | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V2,E_meas,daytime,nMAE,PV,h1,V0,lgbm,ridge,1,-0.0075324044316658345,1,,,B | fold | aggregate | V0V2 | E_meas | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V2,E_meas,daytime,nMAE,PV,h1,V2,lgbm,ridge,1,-0.00716593441463325,1,,,B | fold | aggregate | V0V2 | E_meas | daytime | nMAE,0,,not tested
+B,fold,aggregate,V0V2,E_rep,all,MASE,C,da,V0,patchtst,lgbm,4,0.01804449025956495,2,,,B | fold | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_rep,all,MASE,C,da,V2,patchtst,naive_daily,4,-0.15933634189807597,4,,,B | fold | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_rep,all,MASE,C,h1,V0,nhits,lgbm,4,-0.018555688195232567,4,,,B | fold | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_rep,all,MASE,C,h1,V2,nhits,lgbm,4,-0.02203273544236814,4,,,B | fold | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_rep,all,MASE,E,da,V0,ridge,lgbm,3,-0.04753487376446275,2,,,B | fold | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_rep,all,MASE,E,da,V2,ridge,nhits,3,-0.10621765848535347,2,,,B | fold | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_rep,all,MASE,E,h1,V0,nhits,lgbm,3,-0.0887088739965125,2,,,B | fold | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_rep,all,MASE,E,h1,V2,nhits,lgbm,3,-0.02719118443904972,2,,,B | fold | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_rep,all,MASE,H,da,V0,lgbm,ridge,2,-0.12264981978210421,2,,,B | fold | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_rep,all,MASE,H,da,V2,lgbm,ridge,2,-0.10750121202406576,2,,,B | fold | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_rep,all,MASE,H,h1,V0,lgbm,ridge,2,-0.021108821233604858,2,,,B | fold | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,fold,aggregate,V0V2,E_rep,all,MASE,H,h1,V2,lgbm,ridge,2,-0.00857332332690694,2,,,B | fold | aggregate | V0V2 | E_rep | all | MASE,0,,not tested
+B,fold,building,V0V1V2,E_all,all,MASE,C,da,V0,nhits,lgbm,89,-0.021707749761902373,62,857.0,2.777803509660504e-06,B | fold | building | V0V1V2 | E_all | all | MASE,18,2.777803509660504e-05,lowest
+B,fold,building,V0V1V2,E_all,all,MASE,C,da,V1,nhits,lgbm,89,-0.008449227991248087,52,1575.0,0.0802846451258186,B | fold | building | V0V1V2 | E_all | all | MASE,18,0.40142322562909294,tied
+B,fold,building,V0V1V2,E_all,all,MASE,C,da,V2,nhits,lgbm,89,-0.011245575688037635,55,1540.0,0.05845995947354496,B | fold | building | V0V1V2 | E_all | all | MASE,18,0.35075975684126975,tied
+B,fold,building,V0V1V2,E_all,all,MASE,C,h1,V0,nhits,lgbm,89,-0.020483248964369594,83,130.0,1.8451084665682446e-14,B | fold | building | V0V1V2 | E_all | all | MASE,18,2.9521735465091913e-13,lowest
+B,fold,building,V0V1V2,E_all,all,MASE,C,h1,V1,nhits,lgbm,89,-0.015553905898769094,78,434.0,1.387793435854946e-10,B | fold | building | V0V1V2 | E_all | all | MASE,18,1.9429108101969244e-09,lowest
+B,fold,building,V0V1V2,E_all,all,MASE,C,h1,V2,nhits,lgbm,89,-0.015071996102700658,79,407.0,6.679085433281034e-11,B | fold | building | V0V1V2 | E_all | all | MASE,18,1.0018628149921551e-09,lowest
+B,fold,building,V0V1V2,E_all,all,MASE,E,da,V0,nhits,lgbm,146,-0.0017461300685123748,76,5141.0,0.6609627900525661,B | fold | building | V0V1V2 | E_all | all | MASE,18,1.0,tied
+B,fold,building,V0V1V2,E_all,all,MASE,E,da,V1,lgbm,nhits,146,-0.010450202915272516,82,4991.0,0.4643974845326798,B | fold | building | V0V1V2 | E_all | all | MASE,18,1.0,tied
+B,fold,building,V0V1V2,E_all,all,MASE,E,da,V2,nhits,lgbm,146,-0.00012436034586196798,74,5244.0,0.8123752035838583,B | fold | building | V0V1V2 | E_all | all | MASE,18,1.0,tied
+B,fold,building,V0V1V2,E_all,all,MASE,E,h1,V0,nhits,lgbm,146,-0.023822919288448485,120,1208.0,4.581402806873971e-16,B | fold | building | V0V1V2 | E_all | all | MASE,18,8.246525052373146e-15,lowest
+B,fold,building,V0V1V2,E_all,all,MASE,E,h1,V1,nhits,lgbm,146,-0.009076068341348206,85,5018.0,0.497215374972648,B | fold | building | V0V1V2 | E_all | all | MASE,18,1.0,tied
+B,fold,building,V0V1V2,E_all,all,MASE,E,h1,V2,nhits,lgbm,146,-0.026208811158993123,121,1210.0,4.731299870634259e-16,B | fold | building | V0V1V2 | E_all | all | MASE,18,8.246525052373146e-15,lowest
+B,fold,building,V0V1V2,E_all,all,MASE,H,da,V0,lgbm,naive_daily,45,-0.029083395321855665,31,254.0,0.0024226250026231355,B | fold | building | V0V1V2 | E_all | all | MASE,18,0.01695837501836195,lowest
+B,fold,building,V0V1V2,E_all,all,MASE,H,da,V1,lgbm,naive_daily,45,-0.05665675158345662,33,195.0,0.00015508091047422567,B | fold | building | V0V1V2 | E_all | all | MASE,18,0.0012406472837938054,lowest
+B,fold,building,V0V1V2,E_all,all,MASE,H,da,V2,lgbm,naive_daily,45,-0.05858085253111128,36,133.0,3.5136476412844786e-06,B | fold | building | V0V1V2 | E_all | all | MASE,18,3.162282877156031e-05,lowest
+B,fold,building,V0V1V2,E_all,all,MASE,H,h1,V0,lgbm,ridge,45,-0.06775564806488898,39,81.0,5.0145445129601285e-08,B | fold | building | V0V1V2 | E_all | all | MASE,18,5.515998964256141e-07,lowest
+B,fold,building,V0V1V2,E_all,all,MASE,H,h1,V1,lgbm,ridge,45,-0.08788174187814335,40,70.0,1.6862372831383254e-08,B | fold | building | V0V1V2 | E_all | all | MASE,18,2.0234847397659905e-07,lowest
+B,fold,building,V0V1V2,E_all,all,MASE,H,h1,V2,lgbm,ridge,45,-0.08289177027000211,40,67.0,1.233223656527116e-08,B | fold | building | V0V1V2 | E_all | all | MASE,18,1.6031907534852508e-07,lowest
+B,fold,building,V0V1V2,E_all,daytime,nMAE,PV,da,V0,lgbm,naive_daily,46,-0.013490761279891645,46,0.0,2.842170943040401e-14,B | fold | building | V0V1V2 | E_all | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,fold,building,V0V1V2,E_all,daytime,nMAE,PV,da,V1,lgbm,naive_daily,46,-0.014769920321749785,44,50.0,8.973302101367153e-10,B | fold | building | V0V1V2 | E_all | daytime | nMAE,6,1.0891767487919424e-09,lowest
+B,fold,building,V0V1V2,E_all,daytime,nMAE,PV,da,V2,lgbm,naive_daily,46,-0.013607503159322663,45,46.0,5.445883743959712e-10,B | fold | building | V0V1V2 | E_all | daytime | nMAE,6,1.0891767487919424e-09,lowest
+B,fold,building,V0V1V2,E_all,daytime,nMAE,PV,h1,V0,lgbm,ridge,46,-0.013138564234620145,46,0.0,2.842170943040401e-14,B | fold | building | V0V1V2 | E_all | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,fold,building,V0V1V2,E_all,daytime,nMAE,PV,h1,V1,lgbm,ridge,46,-0.013903044494238095,46,0.0,2.842170943040401e-14,B | fold | building | V0V1V2 | E_all | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,fold,building,V0V1V2,E_all,daytime,nMAE,PV,h1,V2,lgbm,ridge,46,-0.01310404571002766,46,0.0,2.842170943040401e-14,B | fold | building | V0V1V2 | E_all | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,fold,building,V0V1V2,E_del_cell,all,MASE,C,da,V0,ridge,patchtst,3,-0.07780368357082246,2,,,B | fold | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,fold,building,V0V1V2,E_del_cell,all,MASE,C,da,V1,nhits,lgbm,3,-0.028177789032899803,2,,,B | fold | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,fold,building,V0V1V2,E_del_cell,all,MASE,C,da,V2,nhits,lgbm,3,-0.059196470492600906,3,,,B | fold | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,fold,building,V0V1V2,E_del_cell,all,MASE,C,h1,V0,nhits,naive_weekly,3,0.17366878656872942,1,,,B | fold | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,fold,building,V0V1V2,E_del_cell,all,MASE,C,h1,V1,nhits,lgbm,3,-0.2328447388675503,3,,,B | fold | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,fold,building,V0V1V2,E_del_cell,all,MASE,C,h1,V2,nhits,lgbm,3,-0.2091727194148678,3,,,B | fold | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,fold,building,V0V1V2,E_del_cell,all,MASE,E,da,V0,naive_weekly,ridge,2,-1.76094478477673,2,,,B | fold | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,fold,building,V0V1V2,E_del_cell,all,MASE,E,da,V1,nhits,lgbm,2,-0.034105891528904975,1,,,B | fold | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,fold,building,V0V1V2,E_del_cell,all,MASE,E,da,V2,nhits,lgbm,2,-0.06880323689982903,1,,,B | fold | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,fold,building,V0V1V2,E_del_cell,all,MASE,E,h1,V0,naive_weekly,nhits,2,-2.3438179431026143,1,,,B | fold | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,fold,building,V0V1V2,E_del_cell,all,MASE,E,h1,V1,nhits,naive_daily,2,-0.6134942213972647,1,,,B | fold | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,fold,building,V0V1V2,E_del_cell,all,MASE,E,h1,V2,nhits,ridge,2,-0.5950181038237439,1,,,B | fold | building | V0V1V2 | E_del_cell | all | MASE,0,,not tested
+B,fold,building,V0V1V2,E_meas,all,MASE,C,da,V0,nhits,lgbm,89,-0.021081339078534267,63,850.0,2.4142627847944047e-06,B | fold | building | V0V1V2 | E_meas | all | MASE,18,2.172836506314964e-05,lowest
+B,fold,building,V0V1V2,E_meas,all,MASE,C,da,V1,nhits,lgbm,89,-0.011931315092356731,56,1328.0,0.005787367471431911,B | fold | building | V0V1V2 | E_meas | all | MASE,18,0.027647682783171798,lowest
+B,fold,building,V0V1V2,E_meas,all,MASE,C,da,V2,nhits,lgbm,89,-0.013612876081994074,58,1310.0,0.004607947130528633,B | fold | building | V0V1V2 | E_meas | all | MASE,18,0.027647682783171798,lowest
+B,fold,building,V0V1V2,E_meas,all,MASE,C,h1,V0,nhits,lgbm,89,-0.020478001733163498,83,132.0,1.9664434740948758e-14,B | fold | building | V0V1V2 | E_meas | all | MASE,18,3.1463095585518013e-13,lowest
+B,fold,building,V0V1V2,E_meas,all,MASE,C,h1,V1,nhits,lgbm,89,-0.017953880365678687,80,267.0,1.243279030257625e-12,B | fold | building | V0V1V2 | E_meas | all | MASE,18,1.6162627393349126e-11,lowest
+B,fold,building,V0V1V2,E_meas,all,MASE,C,h1,V2,nhits,lgbm,89,-0.01712544976410399,81,245.0,6.456159861363769e-13,B | fold | building | V0V1V2 | E_meas | all | MASE,18,9.038623805909277e-12,lowest
+B,fold,building,V0V1V2,E_meas,all,MASE,E,da,V0,nhits,lgbm,146,0.002695494740334037,65,4631.0,0.15130911734094563,B | fold | building | V0V1V2 | E_meas | all | MASE,18,0.15130911734094563,tied
+B,fold,building,V0V1V2,E_meas,all,MASE,E,da,V1,lgbm,nhits,146,-0.013188339233945051,90,3945.0,0.0055185478321761764,B | fold | building | V0V1V2 | E_meas | all | MASE,18,0.027647682783171798,lowest
+B,fold,building,V0V1V2,E_meas,all,MASE,E,da,V2,lgbm,nhits,146,-0.009257956366353626,90,4119.0,0.014884860865763344,B | fold | building | V0V1V2 | E_meas | all | MASE,18,0.02976972173152669,lowest
+B,fold,building,V0V1V2,E_meas,all,MASE,E,h1,V0,nhits,lgbm,146,-0.023225251939744812,118,1358.0,4.91486997820087e-15,B | fold | building | V0V1V2 | E_meas | all | MASE,18,8.355278962941479e-14,lowest
+B,fold,building,V0V1V2,E_meas,all,MASE,E,h1,V1,nhits,lgbm,146,-0.02056855369968527,115,1631.0,2.9702827558228447e-13,B | fold | building | V0V1V2 | E_meas | all | MASE,18,4.455424133734267e-12,lowest
+B,fold,building,V0V1V2,E_meas,all,MASE,E,h1,V2,nhits,lgbm,146,-0.023582863174587576,119,1313.0,2.4334205686250647e-15,B | fold | building | V0V1V2 | E_meas | all | MASE,18,4.3801570235251166e-14,lowest
+B,fold,building,V0V1V2,E_meas,all,MASE,H,da,V0,lgbm,naive_daily,45,-0.027202437336026897,30,278.0,0.0061494065418514765,B | fold | building | V0V1V2 | E_meas | all | MASE,18,0.027647682783171798,lowest
+B,fold,building,V0V1V2,E_meas,all,MASE,H,da,V1,lgbm,naive_daily,45,-0.04797727659211737,33,210.0,0.00033393921842161944,B | fold | building | V0V1V2 | E_meas | all | MASE,18,0.002337574528951336,lowest
+B,fold,building,V0V1V2,E_meas,all,MASE,H,da,V2,lgbm,naive_daily,45,-0.047059883786733314,34,195.0,0.00015508091047422567,B | fold | building | V0V1V2 | E_meas | all | MASE,18,0.0012406472837938054,lowest
+B,fold,building,V0V1V2,E_meas,all,MASE,H,h1,V0,lgbm,ridge,45,-0.06641603695462706,38,123.0,1.702912527434819e-06,B | fold | building | V0V1V2 | E_meas | all | MASE,18,1.702912527434819e-05,lowest
+B,fold,building,V0V1V2,E_meas,all,MASE,H,h1,V1,lgbm,ridge,45,-0.08756222927584312,41,22.0,3.0468072509393096e-11,B | fold | building | V0V1V2 | E_meas | all | MASE,18,3.3514879760332406e-10,lowest
+B,fold,building,V0V1V2,E_meas,all,MASE,H,h1,V2,lgbm,ridge,45,-0.08457817831064246,41,21.0,2.5409008230781183e-11,B | fold | building | V0V1V2 | E_meas | all | MASE,18,3.049080987693742e-10,lowest
+B,fold,building,V0V1V2,E_meas,daytime,nMAE,PV,da,V0,lgbm,naive_daily,46,-0.014734533833527866,46,0.0,2.842170943040401e-14,B | fold | building | V0V1V2 | E_meas | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,fold,building,V0V1V2,E_meas,daytime,nMAE,PV,da,V1,lgbm,naive_daily,46,-0.014645466077560027,45,46.0,5.445883743959712e-10,B | fold | building | V0V1V2 | E_meas | daytime | nMAE,6,1.0891767487919424e-09,lowest
+B,fold,building,V0V1V2,E_meas,daytime,nMAE,PV,da,V2,lgbm,naive_daily,46,-0.014953095148486813,45,46.0,5.445883743959712e-10,B | fold | building | V0V1V2 | E_meas | daytime | nMAE,6,1.0891767487919424e-09,lowest
+B,fold,building,V0V1V2,E_meas,daytime,nMAE,PV,h1,V0,lgbm,ridge,46,-0.012706906133940307,46,0.0,2.842170943040401e-14,B | fold | building | V0V1V2 | E_meas | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,fold,building,V0V1V2,E_meas,daytime,nMAE,PV,h1,V1,lgbm,ridge,46,-0.013124095031041269,46,0.0,2.842170943040401e-14,B | fold | building | V0V1V2 | E_meas | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,fold,building,V0V1V2,E_meas,daytime,nMAE,PV,h1,V2,lgbm,ridge,46,-0.012750325552733716,46,0.0,2.842170943040401e-14,B | fold | building | V0V1V2 | E_meas | daytime | nMAE,6,1.7053025658242404e-13,lowest
+B,fold,building,V0V1V2,E_rep,all,MASE,C,da,V0,nhits,patchtst,18,-0.10472812848941082,11,63.0,0.34654998779296875,B | fold | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,fold,building,V0V1V2,E_rep,all,MASE,C,da,V1,nhits,patchtst,18,-0.3359978021880487,11,66.0,0.4171142578125,B | fold | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,fold,building,V0V1V2,E_rep,all,MASE,C,da,V2,nhits,naive_daily,18,-1.377327109349011,12,47.0,0.0987396240234375,B | fold | building | V0V1V2 | E_rep | all | MASE,18,0.987396240234375,tied
+B,fold,building,V0V1V2,E_rep,all,MASE,C,h1,V0,nhits,ridge,18,0.14595951632612714,6,65.0,0.39273834228515625,B | fold | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,fold,building,V0V1V2,E_rep,all,MASE,C,h1,V1,nhits,ridge,18,-0.8990565576773691,17,13.0,0.00067138671875,B | fold | building | V0V1V2 | E_rep | all | MASE,18,0.0120849609375,lowest
+B,fold,building,V0V1V2,E_rep,all,MASE,C,h1,V2,nhits,ridge,18,-0.9018005347619039,17,13.0,0.00067138671875,B | fold | building | V0V1V2 | E_rep | all | MASE,18,0.0120849609375,lowest
+B,fold,building,V0V1V2,E_rep,all,MASE,E,da,V0,lgbm,patchtst,11,-0.38633855084238533,8,14.0,0.1015625,B | fold | building | V0V1V2 | E_rep | all | MASE,18,0.987396240234375,tied
+B,fold,building,V0V1V2,E_rep,all,MASE,E,da,V1,lgbm,ridge,11,-1.1427178794707054,9,11.0,0.0537109375,B | fold | building | V0V1V2 | E_rep | all | MASE,18,0.64453125,tied
+B,fold,building,V0V1V2,E_rep,all,MASE,E,da,V2,lgbm,nhits,11,-0.1639433887694679,6,32.0,0.9658203125,B | fold | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,fold,building,V0V1V2,E_rep,all,MASE,E,h1,V0,lgbm,ridge,11,0.4767518481822073,4,21.0,0.3203125,B | fold | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,fold,building,V0V1V2,E_rep,all,MASE,E,h1,V1,nhits,ridge,11,-1.3670105374506385,9,9.0,0.0322265625,B | fold | building | V0V1V2 | E_rep | all | MASE,18,0.515625,tied
+B,fold,building,V0V1V2,E_rep,all,MASE,E,h1,V2,nhits,ridge,11,-1.2736024620537034,7,13.0,0.0830078125,B | fold | building | V0V1V2 | E_rep | all | MASE,18,0.9130859375,tied
+B,fold,building,V0V1V2,E_rep,all,MASE,H,da,V0,naive_daily,lgbm,14,-0.2509748399178009,9,37.0,0.3575439453125,B | fold | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,fold,building,V0V1V2,E_rep,all,MASE,H,da,V1,naive_daily,ridge,14,-1.318073730269945,11,29.0,0.153076171875,B | fold | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,fold,building,V0V1V2,E_rep,all,MASE,H,da,V2,naive_daily,ridge,14,-1.300722911531195,11,29.0,0.153076171875,B | fold | building | V0V1V2 | E_rep | all | MASE,18,1.0,tied
+B,fold,building,V0V1V2,E_rep,all,MASE,H,h1,V0,ridge,lgbm,14,-0.4370411495075688,12,21.0,0.0494384765625,B | fold | building | V0V1V2 | E_rep | all | MASE,18,0.6427001953125,tied
+B,fold,building,V0V1V2,E_rep,all,MASE,H,h1,V1,ridge,naive_daily,14,-2.089364979299554,10,19.0,0.0352783203125,B | fold | building | V0V1V2 | E_rep | all | MASE,18,0.5291748046875,tied
+B,fold,building,V0V1V2,E_rep,all,MASE,H,h1,V2,ridge,naive_daily,14,-2.1060588349842817,10,19.0,0.0352783203125,B | fold | building | V0V1V2 | E_rep | all | MASE,18,0.5291748046875,tied
+B,fold,building,V0V1V2,E_rep,daytime,nMAE,PV,da,V0,ridge,naive_weekly,2,-0.021680768519969196,2,,,B | fold | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,fold,building,V0V1V2,E_rep,daytime,nMAE,PV,da,V1,lgbm,ridge,2,-0.03439708520682472,1,,,B | fold | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,fold,building,V0V1V2,E_rep,daytime,nMAE,PV,da,V2,lgbm,ridge,2,-0.053993632514789,1,,,B | fold | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,fold,building,V0V1V2,E_rep,daytime,nMAE,PV,h1,V0,ridge,naive_weekly,2,-0.02174350979846268,2,,,B | fold | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,fold,building,V0V1V2,E_rep,daytime,nMAE,PV,h1,V1,lgbm,ridge,2,-0.0027546747720488263,1,,,B | fold | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested
+B,fold,building,V0V1V2,E_rep,daytime,nMAE,PV,h1,V2,ridge,lgbm,2,-0.0016368438305762179,1,,,B | fold | building | V0V1V2 | E_rep | daytime | nMAE,0,,not tested

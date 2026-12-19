@@ -1,0 +1,251 @@
+{
+ "key": "nhits_E_building_h1_V2_s1_A",
+ "settings": {
+  "design": "D59 amended",
+  "family": "nhits",
+  "variable": "E",
+  "level": "building",
+  "horizon": "h1",
+  "version": "V2",
+  "fold": "A",
+  "part": "test_fold",
+  "config": 16,
+  "cfg": {
+   "input_size": 168,
+   "learning_rate": 0.00027044380203381375,
+   "batch_size": 128,
+   "windows_batch_size": 1024,
+   "scaler_type": "identity",
+   "n_pool_kernel_size": [
+    4,
+    4,
+    4
+   ],
+   "n_freq_downsample": [
+    60,
+    8,
+    1
+   ]
+  },
+  "seed": 1,
+  "max_steps": 3000,
+  "validation": null,
+  "weights": "final",
+  "train_years": [
+   2014,
+   2017
+  ],
+  "test_years": [
+   2018,
+   2019
+  ],
+  "smoke": false,
+  "n_series_smoke": null
+ },
+ "group_file": "test_A_E_building_V2.npz",
+ "group_sha": "cc4c5fbd34efbbf05dcab4c1940a50c8bb5f24a7232b14033404c67edbf6975e",
+ "deep_sha": "828cca6236632133e5b2a17d5fb79ff2ae69a3a4c0f54f50b757b50c3480642c",
+ "backend": "gpu",
+ "gpu": "Tesla T4",
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "neuralforecast": "3.0.2",
+  "pytorch_lightning": "2.6.6",
+  "ray": "2.45.0"
+ },
+ "n_series": 143,
+ "frame_s": 3.897999704349786e-06,
+ "fit_s": 671.3356262879988,
+ "predict_s": 13.627667102999112,
+ "save_s": 0.610096890000932,
+ "steps": 3000,
+ "train_loss_blocks": [
+  [
+   100,
+   0.554362960755825
+  ],
+  [
+   200,
+   0.5070006814599037
+  ],
+  [
+   300,
+   0.4813045787811279
+  ],
+  [
+   400,
+   0.4669220086932182
+  ],
+  [
+   500,
+   0.45313181817531584
+  ],
+  [
+   600,
+   0.4379886594414711
+  ],
+  [
+   700,
+   0.4269311767816544
+  ],
+  [
+   800,
+   0.4140333676338196
+  ],
+  [
+   900,
+   0.4178935852646828
+  ],
+  [
+   1000,
+   0.40092062920331956
+  ],
+  [
+   1100,
+   0.4013985434174538
+  ],
+  [
+   1200,
+   0.3954079192876816
+  ],
+  [
+   1300,
+   0.39582010835409165
+  ],
+  [
+   1400,
+   0.38854531407356263
+  ],
+  [
+   1500,
+   0.3924262422323227
+  ],
+  [
+   1600,
+   0.39326338201761246
+  ],
+  [
+   1700,
+   0.39165329724550246
+  ],
+  [
+   1800,
+   0.38746464788913726
+  ],
+  [
+   1900,
+   0.3843011817336082
+  ],
+  [
+   2000,
+   0.38488610327243805
+  ],
+  [
+   2100,
+   0.3779990142583847
+  ],
+  [
+   2200,
+   0.3793184506893158
+  ],
+  [
+   2300,
+   0.377383725643158
+  ],
+  [
+   2400,
+   0.37915656000375747
+  ],
+  [
+   2500,
+   0.37862406820058825
+  ],
+  [
+   2600,
+   0.37777856051921843
+  ],
+  [
+   2700,
+   0.3757003033161163
+  ],
+  [
+   2800,
+   0.382035011947155
+  ],
+  [
+   2900,
+   0.37730665385723117
+  ],
+  [
+   3000,
+   0.3766723382472992
+  ]
+ ],
+ "train_traj_last": [
+  [
+   2995,
+   0.3239383101463318
+  ],
+  [
+   2996,
+   0.3876630663871765
+  ],
+  [
+   2997,
+   0.3498122990131378
+  ],
+  [
+   2998,
+   0.35455387830734253
+  ],
+  [
+   2999,
+   0.3379046320915222
+  ]
+ ],
+ "pred_finite_share": 1.0,
+ "fit_last_hour": "2017-12-31 23:00:00",
+ "test_years_predicted": [
+  2018,
+  2019
+ ],
+ "test_values_used_for_fit": false,
+ "pipeline": {
+  "model_class": "NHITS",
+  "h": 1,
+  "step_size": 1,
+  "input_size": 168,
+  "futr_exog": [
+   "hour_sin",
+   "hour_cos",
+   "wd_sin",
+   "wd_cos",
+   "month_sin",
+   "month_cos",
+   "holiday",
+   "w_Temperature",
+   "w_Dew_Point",
+   "w_Humidity",
+   "w_Wind_Speed",
+   "w_Wind_Gust",
+   "w_Pressure",
+   "w_Precip"
+  ],
+  "hist_exog": [
+   "filled"
+  ],
+  "inputs": "deep.snaive_fill(x / own) with the version's values x of the bundle file; mask channel 'filled' (N-HiTS)",
+  "calendar": "deep.calendar_features",
+  "weather": "deep.weather_apply(weather_<V>, w_mu, w_sd) (w_mu, w_sd in the .npz)",
+  "own_scale": "own in the .npz (= the bundle file's)",
+  "weights": "nhits_E_building_h1_V2_s1_A.pt",
+  "weights_sha256": "8e7051f7c74bfb1e717f2f24d0323c38f6c3630e4f217ea1064c08aecbbb614d",
+  "n_params": 3679227,
+  "series_order": "names in the .npz (sorted; neuralforecast's order)"
+ },
+ "finished": "2026-12-13 03:28:00"
+}

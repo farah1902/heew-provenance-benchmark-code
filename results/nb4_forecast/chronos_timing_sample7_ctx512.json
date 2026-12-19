@@ -1,0 +1,58 @@
+{
+ "model": "amazon/chronos-bolt-base",
+ "version": "V0",
+ "context_length": 512,
+ "batch": 256,
+ "threads": 8,
+ "issue_days": 7,
+ "horizon": "day-ahead (issued 23:00, leads 1-24)",
+ "tier_a": [
+  "E",
+  "C"
+ ],
+ "archive_sha256": "6e206eec75566888b80e29cb254fd3214ac16b8675099c2f493a2dcab9032726",
+ "python": "3.12.1",
+ "torch": "2.2.0+cpu",
+ "chronos": "1.5.3",
+ "transformers": "4.49.0",
+ "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+ "model_load_s": 1.2,
+ "per_variable": {
+  "E": {
+   "series_rows": 152,
+   "series_forecast": 144,
+   "contexts": 1008,
+   "predict_s": 28.4,
+   "ms_per_context": 28.17,
+   "finite_share": 0.9473684210526315
+  },
+  "C": {
+   "series_rows": 152,
+   "series_forecast": 90,
+   "contexts": 630,
+   "predict_s": 18.2,
+   "ms_per_context": 28.87,
+   "finite_share": 0.5921052631578947
+  }
+ },
+ "predict_s_total": 46.6,
+ "contexts_total": 1638,
+ "projection_365_days_one_version_s": 2429.9,
+ "projection_h1_one_version_s": 58316.6,
+ "projection_both_horizons_three_versions_h": 50.62,
+ "sanity_E_buildings_meas": {
+  "chronos": {
+   "series": 137,
+   "cells": 22897,
+   "MASE_series_median": 0.5684321068667912,
+   "MASE_series_mean": 0.6768556036555925
+  },
+  "seasonal_naive_daily": {
+   "series": 137,
+   "cells": 22897,
+   "MASE_series_median": 0.7931917022959721,
+   "MASE_series_mean": 0.9322835619373345
+  }
+ },
+ "runtime_s": 50.3
+}

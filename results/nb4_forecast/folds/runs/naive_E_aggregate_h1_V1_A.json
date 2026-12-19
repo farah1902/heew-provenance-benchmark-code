@@ -1,0 +1,78 @@
+{
+ "key": "naive_E_aggregate_h1_V1_A",
+ "settings": {
+  "design": "D58",
+  "family": "naive",
+  "variable": "E",
+  "level": "aggregate",
+  "horizon": "h1",
+  "version": "V1",
+  "fold": "A",
+  "eval_year": 2018,
+  "train_years": [
+   2014,
+   2017
+  ],
+  "seeds": null,
+  "archive": "6e206eec75566888",
+  "dev_settings_hash": "d314b948b0cf7733",
+  "dev_input_hash": "2036f1ef7d75731e",
+  "selected": null,
+  "rounds": null,
+  "eval_years": [
+   2018,
+   2019
+  ]
+ },
+ "settings_hash": "fed274477aebfb8e",
+ "input_hash": "c6e3a104defe4d9d",
+ "n_series": 4,
+ "names": [
+  "CN01",
+  "CN02",
+  "CN03",
+  "CN04"
+ ],
+ "own_scale": [
+  68.36943428688072,
+  109.27417726731949,
+  1629.7230940761826,
+  168.30390205416572
+ ],
+ "dropped": [],
+ "runtime_s": 0.06513629999972181,
+ "dev_reproduced": false,
+ "code": {
+  "tool": "7252e8748f9f8343",
+  "forecast": "cbc89ef930377eee",
+  "nb4_models": "0a1ae73d9ea1cc73",
+  "deep": "7d2514d8c9975a46"
+ },
+ "backend": "local CPU (Intel64 Family 6 Model 140 Stepping 1, GenuineIntel), 8 threads",
+ "versions": {
+  "python": "3.12.1",
+  "numpy": "1.26.4",
+  "pandas": "2.2.0",
+  "lightgbm": "4.6.0"
+ },
+ "test_years_used": [
+  2018,
+  2019
+ ],
+ "models": {
+  "naive_daily": {
+   "fallback_cells": 15310
+  },
+  "naive_weekly": {
+   "fallback_cells": 12369
+  }
+ },
+ "pipeline": {
+  "fallback_mean": [
+   1023.3294793500535,
+   1586.8978263354584,
+   21694.766203935396,
+   1424.6118108663395
+  ]
+ }
+}

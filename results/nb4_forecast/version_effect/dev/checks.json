@@ -1,0 +1,24 @@
+{
+ "decision": "D53, D56",
+ "fold": "dev",
+ "label": "selection year (2017 selected the configurations)",
+ "reproduced": "240 of 240",
+ "units_without_scores": [],
+ "pending_this_run": [],
+ "rows": 384,
+ "sum_check_max_abs": 1.7763568394002505e-15,
+ "naive_training_V0_inputs_max_abs": 0.0,
+ "naive_training_B_inputs_max_abs": 0.016285582370614282,
+ "naive_training_headline_max_abs": 0.008142791185307141,
+ "naive_fallback_cells_by_inputs": {
+  "V0|V0": 0,
+  "V0|V1": 49146,
+  "V0|V2": 8992,
+  "V1|V0": 0,
+  "V1|V1": 49146,
+  "V2|V0": 0,
+  "V2|V2": 8992
+ },
+ "deep_models": "development fold: not done (D56: deferred to the test folds; weights saved by the deep test-fold notebook)",
+ "runtime_s": 11592.077800800005
+}

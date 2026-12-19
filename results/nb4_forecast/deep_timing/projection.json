@@ -1,0 +1,56 @@
+{
+ "backend": "gpu",
+ "gpu": "Tesla T4",
+ "versions": {
+  "python": "3.13.16",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "neuralforecast": "3.0.2",
+  "pytorch_lightning": "2.6.6",
+  "ray": "2.45.0"
+ },
+ "smoke": false,
+ "max_steps": 1000,
+ "val_check_steps": 100,
+ "totals_h": {
+  "NHITS": {
+   "dev": 12.984944303281168,
+   "test": 10.060022244311954
+  },
+  "PatchTST": {
+   "dev": 35.332895526138614,
+   "test": 26.38049559519368
+  }
+ },
+ "by_horizon_h": {
+  "NHITS_da": {
+   "dev": 4.7672519411801915,
+   "test": 4.186357494188842
+  },
+  "NHITS_h1": {
+   "dev": 8.217692362100976,
+   "test": 5.873664750123113
+  },
+  "PatchTST_da": {
+   "dev": 11.702395295145848,
+   "test": 11.323430077042307
+  },
+  "PatchTST_h1": {
+   "dev": 23.630500230992766,
+   "test": 15.057065518151372
+  }
+ },
+ "all_models_h": {
+  "dev": 48.31783982941978,
+  "test": 36.44051783950563
+ },
+ "assumptions": [
+  "fixed 1,000 training steps, no early stopping (worst case of the step budget)",
+  "fit(n) = a + b n and predict(n) = p0 + p1 n from the subset and all-series fits",
+  "test folds: training cost a (no validation), the same steps as the development fold",
+  "aggregates and Cooling use the Electricity-building timing with their series counts",
+  "one configuration per model; other configurations of the Auto space cost more or less"
+ ]
+}

@@ -1,0 +1,470 @@
+{
+ "key": "lgbm_H_building_h1_V2",
+ "settings": {
+  "family": "lgbm",
+  "variable": "H",
+  "level": "building",
+  "horizon": "h1",
+  "version": "V2",
+  "configs": 20,
+  "rounds": 3000,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "quick": false,
+  "archive": "6e206eec75566888"
+ },
+ "settings_hash": "bbdf781c68c8f82b",
+ "input_hash": "39213ff82bbf6c95",
+ "n_series": 63,
+ "n_search": 19,
+ "names": [
+  "BN001",
+  "BN020",
+  "BN037",
+  "BN038",
+  "BN040",
+  "BN041",
+  "BN042",
+  "BN044",
+  "BN045",
+  "BN047",
+  "BN050",
+  "BN051",
+  "BN052",
+  "BN054",
+  "BN055",
+  "BN056",
+  "BN057",
+  "BN058",
+  "BN059",
+  "BN060",
+  "BN061",
+  "BN062",
+  "BN063",
+  "BN067",
+  "BN069",
+  "BN070",
+  "BN071",
+  "BN072",
+  "BN074",
+  "BN076",
+  "BN078",
+  "BN079",
+  "BN080",
+  "BN081",
+  "BN082",
+  "BN083",
+  "BN084",
+  "BN085",
+  "BN086",
+  "BN087",
+  "BN088",
+  "BN090",
+  "BN092",
+  "BN093",
+  "BN094",
+  "BN095",
+  "BN096",
+  "BN100",
+  "BN101",
+  "BN102",
+  "BN103",
+  "BN104",
+  "BN105",
+  "BN106",
+  "BN110",
+  "BN114",
+  "BN115",
+  "BN116",
+  "BN118",
+  "BN120",
+  "BN132",
+  "BN136",
+  "BN147"
+ ],
+ "search_names": [
+  "BN037",
+  "BN041",
+  "BN047",
+  "BN051",
+  "BN056",
+  "BN060",
+  "BN063",
+  "BN069",
+  "BN072",
+  "BN076",
+  "BN079",
+  "BN080",
+  "BN084",
+  "BN090",
+  "BN094",
+  "BN100",
+  "BN101",
+  "BN103",
+  "BN105"
+ ],
+ "dropped": [],
+ "runtime_s": 1650.651737399865,
+ "backend": "local CPU (Intel64 Family 6 Model 140 Stepping 1, GenuineIntel), 8 threads",
+ "versions": {
+  "python": "3.12.1",
+  "numpy": "1.26.4",
+  "pandas": "2.2.0",
+  "lightgbm": "4.6.0"
+ },
+ "test_years_used": [],
+ "configs": [
+  {
+   "learning_rate": 0.05,
+   "num_leaves": 63,
+   "min_data_in_leaf": 100,
+   "feature_fraction": 0.8,
+   "bagging_fraction": 0.8,
+   "lambda_l2": 0.1,
+   "objective": "l2"
+  },
+  {
+   "learning_rate": 0.06120558320241865,
+   "num_leaves": 63,
+   "min_data_in_leaf": 50,
+   "feature_fraction": 0.8601905832055503,
+   "bagging_fraction": 0.8173070031309302,
+   "lambda_l2": 5.37386767231271,
+   "objective": "l2"
+  },
+  {
+   "learning_rate": 0.13681077991463084,
+   "num_leaves": 31,
+   "min_data_in_leaf": 200,
+   "feature_fraction": 0.7190756418109843,
+   "bagging_fraction": 0.7422927519904002,
+   "lambda_l2": 0.003467611141994927,
+   "objective": "l2"
+  },
+  {
+   "learning_rate": 0.023692508959486512,
+   "num_leaves": 255,
+   "min_data_in_leaf": 200,
+   "feature_fraction": 0.8350934100507174,
+   "bagging_fraction": 0.6994673811537654,
+   "lambda_l2": 0.12552026943404648,
+   "objective": "l2"
+  },
+  {
+   "learning_rate": 0.050989088587950766,
+   "num_leaves": 63,
+   "min_data_in_leaf": 500,
+   "feature_fraction": 0.9164045317250571,
+   "bagging_fraction": 0.7608991696912919,
+   "lambda_l2": 0.31400416583636614,
+   "objective": "l2"
+  },
+  {
+   "learning_rate": 0.0864262953661192,
+   "num_leaves": 63,
+   "min_data_in_leaf": 20,
+   "feature_fraction": 0.5659989825606347,
+   "bagging_fraction": 0.7919335767362664,
+   "lambda_l2": 0.14417795484369803,
+   "objective": "l1"
+  },
+  {
+   "learning_rate": 0.04416493886758283,
+   "num_leaves": 127,
+   "min_data_in_leaf": 50,
+   "feature_fraction": 0.8891758144308632,
+   "bagging_fraction": 0.636801166064235,
+   "lambda_l2": 0.003201165150868945,
+   "objective": "l2"
+  },
+  {
+   "learning_rate": 0.039738911021492476,
+   "num_leaves": 63,
+   "min_data_in_leaf": 20,
+   "feature_fraction": 0.7725715344704005,
+   "bagging_fraction": 0.9585477860020954,
+   "lambda_l2": 1.8295328334780057,
+   "objective": "l1"
+  },
+  {
+   "learning_rate": 0.1860022351469325,
+   "num_leaves": 63,
+   "min_data_in_leaf": 200,
+   "feature_fraction": 0.6779604932439347,
+   "bagging_fraction": 0.752743078621692,
+   "lambda_l2": 3.5481039427298535,
+   "objective": "l1"
+  },
+  {
+   "learning_rate": 0.033668478994989856,
+   "num_leaves": 127,
+   "min_data_in_leaf": 50,
+   "feature_fraction": 0.6022667039782437,
+   "bagging_fraction": 0.8648659670877523,
+   "lambda_l2": 0.0016701009981141934,
+   "objective": "l1"
+  },
+  {
+   "learning_rate": 0.02345192514608122,
+   "num_leaves": 31,
+   "min_data_in_leaf": 100,
+   "feature_fraction": 0.5932155031741109,
+   "bagging_fraction": 0.6080192582088413,
+   "lambda_l2": 1.4345011120119018,
+   "objective": "l2"
+  },
+  {
+   "learning_rate": 0.08078483395368741,
+   "num_leaves": 127,
+   "min_data_in_leaf": 50,
+   "feature_fraction": 0.533786171341946,
+   "bagging_fraction": 0.7319296416210732,
+   "lambda_l2": 0.0013173299963513952,
+   "objective": "l2"
+  },
+  {
+   "learning_rate": 0.18502201648487476,
+   "num_leaves": 255,
+   "min_data_in_leaf": 200,
+   "feature_fraction": 0.7911165218158003,
+   "bagging_fraction": 0.6411821089006717,
+   "lambda_l2": 1.1335394756068764,
+   "objective": "l2"
+  },
+  {
+   "learning_rate": 0.0201641346627448,
+   "num_leaves": 127,
+   "min_data_in_leaf": 100,
+   "feature_fraction": 0.8049456319936443,
+   "bagging_fraction": 0.7481181450242322,
+   "lambda_l2": 0.0030368424012900083,
+   "objective": "l2"
+  },
+  {
+   "learning_rate": 0.02734509690269217,
+   "num_leaves": 31,
+   "min_data_in_leaf": 500,
+   "feature_fraction": 0.6930007700443166,
+   "bagging_fraction": 0.6586677007779123,
+   "lambda_l2": 0.06522925847276144,
+   "objective": "l2"
+  },
+  {
+   "learning_rate": 0.09973676482761931,
+   "num_leaves": 31,
+   "min_data_in_leaf": 50,
+   "feature_fraction": 0.7320518359079667,
+   "bagging_fraction": 0.6834331095323154,
+   "lambda_l2": 0.0032454894402709146,
+   "objective": "l1"
+  },
+  {
+   "learning_rate": 0.021472003377761825,
+   "num_leaves": 31,
+   "min_data_in_leaf": 200,
+   "feature_fraction": 0.9325438554554513,
+   "bagging_fraction": 0.5079594681597555,
+   "lambda_l2": 0.8326695075950138,
+   "objective": "l2"
+  },
+  {
+   "learning_rate": 0.14893819870638283,
+   "num_leaves": 63,
+   "min_data_in_leaf": 100,
+   "feature_fraction": 0.529955630197513,
+   "bagging_fraction": 0.8752973966826635,
+   "lambda_l2": 0.046038819321400706,
+   "objective": "l2"
+  },
+  {
+   "learning_rate": 0.15482099869655583,
+   "num_leaves": 63,
+   "min_data_in_leaf": 200,
+   "feature_fraction": 0.6467347828395654,
+   "bagging_fraction": 0.870764770201205,
+   "lambda_l2": 2.12594856462155,
+   "objective": "l2"
+  },
+  {
+   "learning_rate": 0.19358037122027077,
+   "num_leaves": 255,
+   "min_data_in_leaf": 20,
+   "feature_fraction": 0.6699693161580673,
+   "bagging_fraction": 0.6170832095737393,
+   "lambda_l2": 6.334867357802504,
+   "objective": "l1"
+  }
+ ],
+ "search": [
+  {
+   "config": 0,
+   "own_val_MASE": 0.2896131427532587,
+   "best_iteration": 497,
+   "runtime_s": 16.14350670017302,
+   "build_s": 1.2183021998498589
+  },
+  {
+   "config": 1,
+   "own_val_MASE": 0.2897300539368926,
+   "best_iteration": 308,
+   "runtime_s": 10.217083099996671,
+   "build_s": NaN
+  },
+  {
+   "config": 2,
+   "own_val_MASE": 0.29821984425693104,
+   "best_iteration": 319,
+   "runtime_s": 8.346690699923784,
+   "build_s": NaN
+  },
+  {
+   "config": 3,
+   "own_val_MASE": 0.2806775906664739,
+   "best_iteration": 312,
+   "runtime_s": 23.615105799864978,
+   "build_s": NaN
+  },
+  {
+   "config": 4,
+   "own_val_MASE": 0.2912136746268568,
+   "best_iteration": 278,
+   "runtime_s": 12.567235399968922,
+   "build_s": NaN
+  },
+  {
+   "config": 5,
+   "own_val_MASE": 0.25490293396995195,
+   "best_iteration": 2993,
+   "runtime_s": 94.51554740010761,
+   "build_s": NaN
+  },
+  {
+   "config": 6,
+   "own_val_MASE": 0.28381127042189663,
+   "best_iteration": 222,
+   "runtime_s": 10.945338699966669,
+   "build_s": NaN
+  },
+  {
+   "config": 7,
+   "own_val_MASE": 0.2597612326108345,
+   "best_iteration": 2834,
+   "runtime_s": 80.87955319997855,
+   "build_s": NaN
+  },
+  {
+   "config": 8,
+   "own_val_MASE": 0.25454614201222964,
+   "best_iteration": 1744,
+   "runtime_s": 49.51421070005745,
+   "build_s": NaN
+  },
+  {
+   "config": 9,
+   "own_val_MASE": 0.2507754463888662,
+   "best_iteration": 2994,
+   "runtime_s": 111.19099320005625,
+   "build_s": NaN
+  },
+  {
+   "config": 10,
+   "own_val_MASE": 0.29678071112211313,
+   "best_iteration": 1452,
+   "runtime_s": 32.348124200012535,
+   "build_s": NaN
+  },
+  {
+   "config": 11,
+   "own_val_MASE": 0.29200997758172653,
+   "best_iteration": 159,
+   "runtime_s": 8.644355099881068,
+   "build_s": NaN
+  },
+  {
+   "config": 12,
+   "own_val_MASE": 0.2904924730281292,
+   "best_iteration": 34,
+   "runtime_s": 7.8705180999822915,
+   "build_s": NaN
+  },
+  {
+   "config": 13,
+   "own_val_MASE": 0.28273933148492064,
+   "best_iteration": 491,
+   "runtime_s": 20.674492000136524,
+   "build_s": NaN
+  },
+  {
+   "config": 14,
+   "own_val_MASE": 0.29784606273957,
+   "best_iteration": 1260,
+   "runtime_s": 38.46424569981173,
+   "build_s": NaN
+  },
+  {
+   "config": 15,
+   "own_val_MASE": 0.26379818538309374,
+   "best_iteration": 2271,
+   "runtime_s": 47.03343979991041,
+   "build_s": NaN
+  },
+  {
+   "config": 16,
+   "own_val_MASE": 0.2958488938654791,
+   "best_iteration": 1019,
+   "runtime_s": 20.969270500121638,
+   "build_s": NaN
+  },
+  {
+   "config": 17,
+   "own_val_MASE": 0.2940098761513415,
+   "best_iteration": 283,
+   "runtime_s": 9.389619200024754,
+   "build_s": NaN
+  },
+  {
+   "config": 18,
+   "own_val_MASE": 0.2947144040015243,
+   "best_iteration": 64,
+   "runtime_s": 4.082606000127271,
+   "build_s": NaN
+  },
+  {
+   "config": 19,
+   "own_val_MASE": 0.26429300828677393,
+   "best_iteration": 224,
+   "runtime_s": 12.233285899972543,
+   "build_s": NaN
+  }
+ ],
+ "selected": 9,
+ "refits": [
+  {
+   "seed": 0,
+   "own_val_MASE": 0.46651814700843297,
+   "best_iteration": 2997,
+   "runtime_s": 259.44825119990855,
+   "build_s": 1.7501644000876695,
+   "at_round_cap": true
+  },
+  {
+   "seed": 1,
+   "own_val_MASE": 0.47493254163330706,
+   "best_iteration": 3000,
+   "runtime_s": 255.64991210005246,
+   "build_s": 1.7501644000876695,
+   "at_round_cap": true
+  },
+  {
+   "seed": 2,
+   "own_val_MASE": 0.46969321387353935,
+   "best_iteration": 2196,
+   "runtime_s": 194.46657739998773,
+   "build_s": 1.7501644000876695,
+   "at_round_cap": false
+  }
+ ]
+}

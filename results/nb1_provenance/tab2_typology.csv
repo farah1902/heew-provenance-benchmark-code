@@ -1,0 +1,12 @@
+code,type,family,level,unit,Electricity,PV,Cooling,Heat,weather,example
+0,unchanged,M,BN,cells,11081749.0,3601178.0,6819910.0,3430743.0,,most cells
+1,filled_from_empty,S,BN,cells,6100.0,1072.0,4795.0,3205.0,,2021-05-18 19:00 + 15 h: region Electricity 100 % synthetic; all 147 BN raw-empty in 14 of these hours
+2,filled_from_code,S,BN,cells,28734.0,13.0,32186.0,2.0,,"Electricity 28,734 cells"
+3,replaced_value,S,BN,cells,15098.0,15143.0,44087.0,54690.0,,"BN144 PV: 14,135 h replaced"
+4,deleted_to_minus1,D,BN,cells,31.0,0.0,873172.0,1971691.0,,"BN106 Cooling: 10,012 positive h, max 525.6 Ton"
+5,placeholder_empty,P,BN,cells,346303.0,351331.0,347608.0,349198.0,,17 buildings whose raw Electricity starts empty
+6,placeholder_code,P,BN,cells,118521.0,7627799.0,3474778.0,5787007.0,,"PV 7,627,799 cells"
+Z,zero_run_ge_24h,Q,BN,cells,284760.0,110535.0,521602.0,885616.0,,"BN110-BN113 Electricity, 23,289 h each"
+A,aggregate_with_curated_members,derived,"CN, Total",aggregate-hours with phi > 0 (Total + 4 CN),66005.0,15017.0,103137.0,47736.0,,CN04 PV: phi = 36.7 % of energy
+W,weather_filled,S,region,cells,,,,,1309.0,187 hours with >= 1 filled cell
+W,weather_impossible,Q,region,hours,,,,,17.0,from 2015-08-31 22:00

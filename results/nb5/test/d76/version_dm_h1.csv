@@ -1,0 +1,5 @@
+fold,set,rows,dm_series_a_better_lag0,dm_series_a_better_nw,dm_series_b_better_lag0,dm_series_b_better_nw,dm_series_tested_lag0,dm_series_tested_nw
+A,E_rep,36,284,278,2,0,310,310
+A,P99,36,242,199,285,208,1926,1926
+B,E_rep,36,330,322,0,0,340,340
+B,P99,36,373,292,256,201,1989,1989

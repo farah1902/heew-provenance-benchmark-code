@@ -1,0 +1,18 @@
+{
+ "decision": "D53, D56, D64 (predictions before D60, no score); D68 (LightGBM seeds 0)",
+ "fold": "A",
+ "eval_years": [
+  2018,
+  2019
+ ],
+ "seeds_lgbm": [
+  0
+ ],
+ "cells": "D69: files written after 2026-12-15 hold E^rep, E^del-cell and the 10 % sample only",
+ "reproduced": "192 of 192",
+ "swapped_pred_files": 263,
+ "swapped_pred_bytes": 206356551,
+ "pending_this_run": [],
+ "runtime_s_this_run": 2303.6,
+ "scored": false
+}

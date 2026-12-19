@@ -1,0 +1,12 @@
+fold,comparison,pairs,reversals,pairs_without_naives,reversals_without_naives
+A,"versions, whole fold",6828,37,2250,14
+A,"versions, 2018",6828,37,2250,15
+A,"versions, 2019",6822,36,2250,10
+A,"years, 2018 vs 2019",6822,167,2250,46
+B,"versions, whole fold",6963,110,2297,44
+B,"versions, 2020",6861,47,2261,20
+B,"versions, 2021",6857,62,2261,24
+B,"versions, 2022",6955,66,2297,23
+B,"years, 2020 vs 2021",6859,137,2261,39
+B,"years, 2020 vs 2022",6853,315,2261,87
+B,"years, 2021 vs 2022",6851,218,2261,53

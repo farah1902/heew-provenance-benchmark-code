@@ -1,0 +1,60 @@
+{
+ "hash": {
+  "reference_sha256": "6e206eec75566888b80e29cb254fd3214ac16b8675099c2f493a2dcab9032726",
+  "reproduced_sha256": "6e206eec75566888b80e29cb254fd3214ac16b8675099c2f493a2dcab9032726",
+  "reference_bytes": 244469660,
+  "reproduced_bytes": 244469660,
+  "match": true
+ },
+ "sec5_1": {
+  "rows": 4,
+  "cells_compared": 36,
+  "same_shape": true,
+  "cells_differing": 0,
+  "json_mismatches": [],
+  "match": true
+ },
+ "report_tables": {
+  "reference_tables": 82,
+  "regenerated_tables": 82,
+  "identical": 79,
+  "differing_expected": {
+   "5.8 Running the authors' code on the released raw data #0": [
+    "only columns ['seconds']"
+   ],
+   "HEEW dataset: data-quality audit #0": [
+    "Total runtime"
+   ],
+   "Scripts and outputs #0": [
+    "`a05b_run_authors_code.py`",
+    "`a10_per_building.py`",
+    "`a11_build_report.py`",
+    "`common.py`"
+   ]
+  },
+  "differing_unexpected": {},
+  "missing_or_extra": []
+ },
+ "report_text": {
+  "reference_lines": 1822,
+  "regenerated_lines": 1822,
+  "changed_lines_after_path_rename": [
+   "-| Total runtime | 28.1 min (a00 283 s, a01 0 s, a02 0 s, a03 3 s, a04 1 s, a05 14 s, a05b 1363 s, a05c 0 s, a06 9 s, a07 8 s, a08 0 s, a09 0 s, a10 2 s) |",
+   "+| Total runtime | 33.2 min (a00 297 s, a01 1 s, a02 0 s, a03 4 s, a04 2 s, a05 18 s, a05b 1644 s, a05c 0 s, a06 11 s, a07 10 s, a08 0 s, a09 0 s, a10 2 s) |",
+   "-| energy_data_cleaning.py | 0 | 1,200.7 | 152 |",
+   "-| energy_data_aggregation.py | 0 | 122.9 | 0 |",
+   "-| weather_data_cleaning.py | 0 | 1.7 | 0 |",
+   "-| weather_data_aggregation.py | 0 | 1.9 | 0 |",
+   "+| energy_data_cleaning.py | 0 | 1,460.3 | 152 |",
+   "+| energy_data_aggregation.py | 0 | 118.5 | 0 |",
+   "+| weather_data_cleaning.py | 0 | 2.7 | 0 |",
+   "+| weather_data_aggregation.py | 0 | 1.8 | 0 |",
+   "-Run from `audit/` in the order of the table with `python -E -P -X utf8 <script>` (`a05b` takes a scratch folder as argument; `common.py` is imported by the others). `audit/cache/` (about 1.2 GB) is rebuilt by `a00` and can be deleted.",
+   "+Run from the repository root in the order of the table with `python -E -P -X utf8 audit/<script>` (`a05b` takes a scratch folder as argument; `common.py` is imported by the others). `audit/cache/` (about 1.2 GB) is rebuilt by `a00` and can be deleted.",
+   "-| `a05b_run_authors_code.py` | 112 | Run the authors' GitHub cleaning code, unmodified, on the released raw data and compare its output with the released cleaned files. |",
+   "+| `a05b_run_authors_code.py` | 121 | Run the authors' GitHub cleaning code, unmodified, on the released raw data and compare its output with the released cleaned files. |",
+   "-| `common.py` | 175 | Shared paths, names and helpers for the HEEW audit. |",
+   "+| `common.py` | 179 | Shared paths, names and helpers for the HEEW audit. |"
+  ]
+ }
+}

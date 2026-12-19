@@ -1,0 +1,53 @@
+{
+ "decision": "D69 item 2",
+ "fold": "A",
+ "threads": 4,
+ "seeds_lgbm": [
+  0
+ ],
+ "files": [
+  {
+   "file": "lgbm_E_building_h1_V1_inV0_s0_A.npz",
+   "names_equal": true,
+   "exact": true,
+   "max_abs_diff": 0.0,
+   "cells": 254321,
+   "cells_all": 2505360,
+   "finite_on_cells_in_B": true,
+   "nan_outside": true
+  },
+  {
+   "file": "lgbm_E_building_h1_V2_inV0_s0_A.npz",
+   "names_equal": true,
+   "exact": true,
+   "max_abs_diff": 0.0,
+   "cells": 254321,
+   "cells_all": 2505360,
+   "finite_on_cells_in_B": true,
+   "nan_outside": true
+  },
+  {
+   "file": "lgbm_E_building_h1_V0_inV1_s0_A.npz",
+   "names_equal": true,
+   "exact": true,
+   "max_abs_diff": 0.0,
+   "cells": 254321,
+   "cells_all": 2505360,
+   "finite_on_cells_in_B": true,
+   "nan_outside": true
+  },
+  {
+   "file": "lgbm_E_building_h1_V0_inV2_s0_A.npz",
+   "names_equal": true,
+   "exact": true,
+   "max_abs_diff": 0.0,
+   "cells": 254321,
+   "cells_all": 2505360,
+   "finite_on_cells_in_B": true,
+   "nan_outside": true
+  }
+ ],
+ "runtime_s": 716.1,
+ "reproduced": "3 of 3",
+ "passed": true
+}

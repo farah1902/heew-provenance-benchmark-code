@@ -1,0 +1,281 @@
+{
+ "weather_files": {
+  "cleaned": [
+   "Total_weather.csv"
+  ],
+  "raw": [
+   "Total_weather.csv"
+  ]
+ },
+ "header_cleaned": [
+  "Year",
+  "Month",
+  "Day",
+  "Hour",
+  "DOW",
+  "Temperature",
+  "Dew Point",
+  "Humidity",
+  "Wind Speed",
+  "Wind Gust",
+  "Pressure",
+  "Precip"
+ ],
+ "header_raw": [
+  "Year",
+  "Month",
+  "Day",
+  "Hour",
+  "DOW",
+  "Temperature",
+  "Dew Point",
+  "Humidity",
+  "Wind Speed",
+  "Wind Gust",
+  "Pressure",
+  "Precip",
+  "Wind",
+  "Condition"
+ ],
+ "radiation_columns": [],
+ "scraper_url": [
+  "wunderground.com/history/daily/us/az/{str1}/KPHX/date/{str2}"
+ ],
+ "scraper_cities": [
+  "mesa",
+  "tempe",
+  "phoenix",
+  "glendale"
+ ],
+ "community_files_named_in_code": [
+  "CN02",
+  "CN03",
+  "CN01",
+  "CN04"
+ ],
+ "duplicates": 0,
+ "pressure": {
+  "median": 28.7,
+  "share_below_29": 0.97104756109928,
+  "standard_atmosphere_station_at_340m": 28.733427977028157
+ },
+ "climatology": {
+  "1": {
+   "Temperature mean [F]": 57.04,
+   "Temperature max [F]": 83.0,
+   "Humidity mean [%]": 44.59,
+   "Dew Point mean [F]": 32.02,
+   "Precip mean monthly total [in]": 0.51
+  },
+  "2": {
+   "Temperature mean [F]": 61.04,
+   "Temperature max [F]": 89.0,
+   "Humidity mean [%]": 36.96,
+   "Dew Point mean [F]": 30.25,
+   "Precip mean monthly total [in]": 0.48
+  },
+  "3": {
+   "Temperature mean [F]": 67.82,
+   "Temperature max [F]": 97.0,
+   "Humidity mean [%]": 30.65,
+   "Dew Point mean [F]": 31.1,
+   "Precip mean monthly total [in]": 0.44
+  },
+  "4": {
+   "Temperature mean [F]": 75.94,
+   "Temperature max [F]": 103.0,
+   "Humidity mean [%]": 20.16,
+   "Dew Point mean [F]": 27.79,
+   "Precip mean monthly total [in]": 0.09
+  },
+  "5": {
+   "Temperature mean [F]": 82.56,
+   "Temperature max [F]": 111.0,
+   "Humidity mean [%]": 18.66,
+   "Dew Point mean [F]": 31.54,
+   "Precip mean monthly total [in]": 0.14
+  },
+  "6": {
+   "Temperature mean [F]": 94.25,
+   "Temperature max [F]": 119.0,
+   "Humidity mean [%]": 16.15,
+   "Dew Point mean [F]": 37.45,
+   "Precip mean monthly total [in]": 0.06
+  },
+  "7": {
+   "Temperature mean [F]": 96.2,
+   "Temperature max [F]": 117.0,
+   "Humidity mean [%]": 28.84,
+   "Dew Point mean [F]": 55.04,
+   "Precip mean monthly total [in]": 0.59
+  },
+  "8": {
+   "Temperature mean [F]": 94.49,
+   "Temperature max [F]": 116.0,
+   "Humidity mean [%]": 33.09,
+   "Dew Point mean [F]": 58.12,
+   "Precip mean monthly total [in]": 0.92
+  },
+  "9": {
+   "Temperature mean [F]": 89.35,
+   "Temperature max [F]": 113.0,
+   "Humidity mean [%]": 32.38,
+   "Dew Point mean [F]": 52.75,
+   "Precip mean monthly total [in]": 0.83
+  },
+  "10": {
+   "Temperature mean [F]": 77.96,
+   "Temperature max [F]": 106.0,
+   "Humidity mean [%]": 31.93,
+   "Dew Point mean [F]": 42.0,
+   "Precip mean monthly total [in]": 0.85
+  },
+  "11": {
+   "Temperature mean [F]": 65.7,
+   "Temperature max [F]": 98.0,
+   "Humidity mean [%]": 33.98,
+   "Dew Point mean [F]": 33.47,
+   "Precip mean monthly total [in]": 0.27
+  },
+  "12": {
+   "Temperature mean [F]": 56.23,
+   "Temperature max [F]": 84.0,
+   "Humidity mean [%]": 47.95,
+   "Dew Point mean [F]": 33.53,
+   "Precip mean monthly total [in]": 0.64
+  }
+ },
+ "precip_annual": {
+  "2014": 7.3,
+  "2015": 6.15,
+  "2016": 5.65,
+  "2017": 4.35,
+  "2018": 9.05,
+  "2019": 4.8,
+  "2020": 3.95,
+  "2021": 6.0,
+  "2022": 5.25
+ },
+ "corr": {
+  "E_T": 0.6474544435323656,
+  "C_T": 0.8842726066838615,
+  "E_T_excl_T0": 0.6495230546788738,
+  "C_T_excl_T0": 0.8862378085993129
+ },
+ "binned": [
+  {
+   "bin": "[0, 5)",
+   "hours": 15,
+   "Electricity_mean": 30240.661,
+   "Cooling_mean": 8293.547533333334
+  },
+  {
+   "bin": "[30, 35)",
+   "hours": 16,
+   "Electricity_mean": 22421.3025625,
+   "Cooling_mean": 1637.3587499999999
+  },
+  {
+   "bin": "[35, 40)",
+   "hours": 244,
+   "Electricity_mean": 21768.258282786883,
+   "Cooling_mean": 1807.7797213114752
+  },
+  {
+   "bin": "[40, 45)",
+   "hours": 1021,
+   "Electricity_mean": 21708.639245837418,
+   "Cooling_mean": 1967.5192007835456
+  },
+  {
+   "bin": "[45, 50)",
+   "hours": 2808,
+   "Electricity_mean": 21515.606540242166,
+   "Cooling_mean": 2208.57980519943
+  },
+  {
+   "bin": "[50, 55)",
+   "hours": 4955,
+   "Electricity_mean": 21544.572361453076,
+   "Cooling_mean": 2530.1319334006057
+  },
+  {
+   "bin": "[55, 60)",
+   "hours": 6071,
+   "Electricity_mean": 21836.79290281667,
+   "Cooling_mean": 3109.4097023554605
+  },
+  {
+   "bin": "[60, 65)",
+   "hours": 7004,
+   "Electricity_mean": 22265.45526470588,
+   "Cooling_mean": 3802.9728329525983
+  },
+  {
+   "bin": "[65, 70)",
+   "hours": 6932,
+   "Electricity_mean": 22929.197699942295,
+   "Cooling_mean": 4685.910037218696
+  },
+  {
+   "bin": "[70, 75)",
+   "hours": 7109,
+   "Electricity_mean": 23780.370460120976,
+   "Cooling_mean": 5727.454719510481
+  },
+  {
+   "bin": "[75, 80)",
+   "hours": 6834,
+   "Electricity_mean": 25247.084416300848,
+   "Cooling_mean": 7027.117699004974
+  },
+  {
+   "bin": "[80, 85)",
+   "hours": 7325,
+   "Electricity_mean": 26794.992238498297,
+   "Cooling_mean": 8426.065059522183
+  },
+  {
+   "bin": "[85, 90)",
+   "hours": 7505,
+   "Electricity_mean": 28511.566092738172,
+   "Cooling_mean": 9809.993861958694
+  },
+  {
+   "bin": "[90, 95)",
+   "hours": 7266,
+   "Electricity_mean": 29585.26040668869,
+   "Cooling_mean": 10743.58405725296
+  },
+  {
+   "bin": "[95, 100)",
+   "hours": 5915,
+   "Electricity_mean": 30386.001599492814,
+   "Cooling_mean": 11898.82751665258
+  },
+  {
+   "bin": "[100, 105)",
+   "hours": 4529,
+   "Electricity_mean": 30746.703207551334,
+   "Cooling_mean": 13038.406616913227
+  },
+  {
+   "bin": "[105, 110)",
+   "hours": 2605,
+   "Electricity_mean": 31416.03391861804,
+   "Cooling_mean": 14015.71260383877
+  },
+  {
+   "bin": "[110, 115)",
+   "hours": 670,
+   "Electricity_mean": 31919.911889552237,
+   "Cooling_mean": 14473.172976119402
+  },
+  {
+   "bin": "[115, 120)",
+   "hours": 64,
+   "Electricity_mean": 33410.652296875,
+   "Cooling_mean": 15275.57453125
+  }
+ ]
+}

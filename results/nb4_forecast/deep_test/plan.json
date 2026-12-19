@@ -1,0 +1,100 @@
+{
+ "decision": "D59 (amended)",
+ "basis": "development-fold refits (Colab T4, 1,000 steps) x the D55 fit ratio; lower without the validation passes (timing model), upper with them and x fit-frame hours",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "validation_share_of_dev_fit": {
+  "median": 0.17051945411234523,
+  "max": 0.5959459152665115
+ },
+ "fit_ratio_3000_1000": {
+  "median": 2.9954725345737447,
+  "min": 2.850443158164261,
+  "max": 4.693288376593553,
+  "pairs": 18
+ },
+ "units": 216,
+ "gpu_h": {
+  "lo": 16.487803163254057,
+  "hi": 27.798541723279033
+ },
+ "by_fold": {
+  "A": {
+   "lo": 8.21803874866167,
+   "hi": 11.080345240358028
+  },
+  "B": {
+   "lo": 8.269764414592386,
+   "hi": 16.71819648292101
+  }
+ },
+ "by_model_horizon": {
+  "NHITS_da": {
+   "lo": 3.4626687609160243,
+   "hi": 5.4966357211912715
+  },
+  "NHITS_h1": {
+   "lo": 5.41173520283761,
+   "hi": 11.919889993913388
+  },
+  "PatchTST_da": {
+   "lo": 7.613399199500424,
+   "hi": 10.382016008174373
+  }
+ },
+ "longest_unit_min_hi": 25.227549337744755,
+ "storage_gb": {
+  "weights": 2.673432576,
+  "predictions_uncompressed": 1.187986176,
+  "bundle": 0.23292385200000001,
+  "total": 4.0943426039999995
+ },
+ "weights_mb_per_unit": {
+  "min": 2.150932,
+  "max": 19.167888
+ },
+ "torch_save_overhead_bytes": 8592.0,
+ "stop_after_h": 5.0,
+ "sessions_hi": [
+  {
+   "session": 1,
+   "units": 44,
+   "gpu_h": 5.04781429950523,
+   "folds": "A-A"
+  },
+  {
+   "session": 2,
+   "units": 45,
+   "gpu_h": 5.096199416017865,
+   "folds": "A-A"
+  },
+  {
+   "session": 3,
+   "units": 36,
+   "gpu_h": 5.024773477333756,
+   "folds": "A-B"
+  },
+  {
+   "session": 4,
+   "units": 39,
+   "gpu_h": 5.065269486903267,
+   "folds": "B-B"
+  },
+  {
+   "session": 5,
+   "units": 22,
+   "gpu_h": 5.123911100092866,
+   "folds": "B-B"
+  },
+  {
+   "session": 6,
+   "units": 30,
+   "gpu_h": 2.440573943426047,
+   "folds": "B-B"
+  }
+ ],
+ "note": "GPU time = frame + fit + prediction (as the development loop's records); connected session time adds the setup of every session and the Drive writes"
+}

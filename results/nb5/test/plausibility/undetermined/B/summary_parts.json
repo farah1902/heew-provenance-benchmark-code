@@ -1,0 +1,60 @@
+{
+ "tool": "tools/nb5_analysis.py",
+ "fold": "B",
+ "label": "test fold B",
+ "periods": [
+  "2020",
+  "2021",
+  "2022",
+  "fold"
+ ],
+ "train_years": [
+  2014,
+  2019
+ ],
+ "parts": [
+  "decomposition",
+  "peaks",
+  "versions"
+ ],
+ "boot": 1000,
+ "boot_block_h": 168,
+ "boot_seed": 64,
+ "dm_lag": "h-1",
+ "ratio_groups": "fill-method",
+ "dm_boot_check": 0.0,
+ "rep_class": "undetermined",
+ "out": "results\\nb5\\test\\plausibility\\undetermined\\B",
+ "prediction_files": 364,
+ "models": [
+  "lgbm",
+  "naive_daily",
+  "naive_weekly",
+  "nhits",
+  "patchtst",
+  "ridge"
+ ],
+ "runtime_s": 835.2,
+ "runtime_s_per_group": {
+  "E_building_h1": 108.4,
+  "E_building_da": 135.5,
+  "C_building_h1": 85.9,
+  "C_building_da": 109.9,
+  "H_building_h1": 32.7,
+  "H_building_da": 30.4,
+  "PV_building_h1": 33.1,
+  "PV_building_da": 29.5
+ },
+ "python": "3.12.1",
+ "numpy": "1.26.4",
+ "pandas": "2.2.0",
+ "unlabelled_filled_cells": {},
+ "outputs": [
+  "decomposition.csv",
+  "decomposition_scores.csv",
+  "peaks.csv",
+  "tables.md",
+  "version_tests.csv"
+ ],
+ "overlap_dev": null
+}

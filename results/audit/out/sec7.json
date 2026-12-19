@@ -1,0 +1,174 @@
+{
+ "te": [
+  {
+   "formula": "paper: E*3412/1e6 + C*3.51685*3412/1e6 + H",
+   "factor_E": 0.003412,
+   "factor_C": 0.011999492199999998,
+   "max_abs_resid": 0.03456864000000337,
+   "mean_abs_resid": 0.0005420795896876962,
+   "share_cells_gt_0p001": 0.09347498252926563,
+   "files_all_within_0p001": 57,
+   "mean_rel_resid_pct": 0.2064497725980482
+  },
+  {
+   "formula": "code: E*3.41/1000 + C*3.41/0.284/1000 + H",
+   "factor_E": 0.0034100000000000003,
+   "factor_C": 0.012007042253521128,
+   "max_abs_resid": 0.0005000000000023874,
+   "mean_abs_resid": 0.00023288840443400934,
+   "share_cells_gt_0p001": 0.0,
+   "files_all_within_0p001": 147,
+   "mean_rel_resid_pct": 0.19640884611542928
+  },
+  {
+   "formula": "glossary: 1 kWh = 3.4 kBtu, 1 Ton-h = 11.972 kBtu",
+   "factor_E": 0.0034,
+   "factor_C": 0.011972,
+   "max_abs_resid": 0.17215200000000408,
+   "mean_abs_resid": 0.003532175525678055,
+   "share_cells_gt_0p001": 0.5137072829334554,
+   "files_all_within_0p001": 16,
+   "mean_rel_resid_pct": 0.387191054231055
+  }
+ ],
+ "te_agg": [
+  {
+   "file": "Total",
+   "max_abs_resid_code_formula": 0.015578738028125372,
+   "mean_abs_resid": 0.0027071544222241244,
+   "share_gt_0p01": 0.003460602372984484
+  },
+  {
+   "file": "CN01",
+   "max_abs_resid_code_formula": 0.004114064788732108,
+   "mean_abs_resid": 0.0007443967649339953,
+   "share_gt_0p01": 0.0
+  },
+  {
+   "file": "CN02",
+   "max_abs_resid_code_formula": 0.006143405633802779,
+   "mean_abs_resid": 0.0011321969788868366,
+   "share_gt_0p01": 0.0
+  },
+  {
+   "file": "CN03",
+   "max_abs_resid_code_formula": 0.012900088732351378,
+   "mean_abs_resid": 0.002237539057840172,
+   "share_gt_0p01": 0.0006718385559273907
+  },
+  {
+   "file": "CN04",
+   "max_abs_resid_code_formula": 0.006080497183084788,
+   "mean_abs_resid": 0.000743317511278253,
+   "share_gt_0p01": 0.0
+  }
+ ],
+ "raw_te_fit": {
+  "n": 5323410,
+  "coef_E": 0.0034124443529725125,
+  "coef_C": 0.012000109730144566,
+  "coef_H": 0.9996091636147888,
+  "resid_abs_p50": 0.0025809057373112343,
+  "resid_abs_p99": 0.00856665688069177
+ },
+ "ghg": {
+  "factor_t_per_MWh": 0.5427608975696492,
+  "table": [
+   {
+    "formula": "own-building PV (code)",
+    "max_abs_resid": 0.0005794727934265165,
+    "mean_abs_resid": 0.00023761128944888466,
+    "share_cells_gt_0p001": 0.0,
+    "files_all_within_0p001": 147
+   },
+   {
+    "formula": "region PV shared by consumption (paper text)",
+    "max_abs_resid": 0.9767686613833004,
+    "mean_abs_resid": 0.008137538968696402,
+    "share_cells_gt_0p001": 0.34024850179398397,
+    "files_all_within_0p001": 3
+   }
+  ]
+ },
+ "ghg_region": {
+  "max_abs": 0.015355434858953743,
+  "mean_abs": 0.002777947957891522,
+  "rel_mean_pct": 0.009865021266954974
+ },
+ "ghg_corr": {
+  "n": 147,
+  "TE_min": -0.05999259804679444,
+  "TE_median": 0.9998385074778615,
+  "TE_n_gt_0p999": 88,
+  "PV_n": 46,
+  "PV_min": -0.998536377377526,
+  "PV_median": 0.13916113497494348,
+  "PV_max": 0.4734912514236796
+ },
+ "ghg_ratio": [
+  {
+   "year": 2014,
+   "region_GHG_over_TE": 0.15446081446283458,
+   "noPV_buildings_GHG_over_TE": 0.15916682157078949,
+   "raw_source_GHG_over_TE_median": 0.18269230769230768,
+   "raw_source_GHG_over_TE_pooled": 0.1827369051337866
+  },
+  {
+   "year": 2015,
+   "region_GHG_over_TE": 0.1542420413285429,
+   "noPV_buildings_GHG_over_TE": 0.15916907706602873,
+   "raw_source_GHG_over_TE_median": 0.1827205467682223,
+   "raw_source_GHG_over_TE_pooled": 0.18275723103224042
+  },
+  {
+   "year": 2016,
+   "region_GHG_over_TE": 0.1543799519390437,
+   "noPV_buildings_GHG_over_TE": 0.15917140243900005,
+   "raw_source_GHG_over_TE_median": 0.18270489715330102,
+   "raw_source_GHG_over_TE_pooled": 0.1827604411972866
+  },
+  {
+   "year": 2017,
+   "region_GHG_over_TE": 0.1545239330159955,
+   "noPV_buildings_GHG_over_TE": 0.15916747179714652,
+   "raw_source_GHG_over_TE_median": 0.1826683291770574,
+   "raw_source_GHG_over_TE_pooled": 0.18273431880652202
+  },
+  {
+   "year": 2018,
+   "region_GHG_over_TE": 0.15521573581729645,
+   "noPV_buildings_GHG_over_TE": 0.15916299149886656,
+   "raw_source_GHG_over_TE_median": 0.18272425249169438,
+   "raw_source_GHG_over_TE_pooled": 0.18276899164609337
+  },
+  {
+   "year": 2019,
+   "region_GHG_over_TE": 0.15492433295900992,
+   "noPV_buildings_GHG_over_TE": 0.15916221299854383,
+   "raw_source_GHG_over_TE_median": 0.18276762402088775,
+   "raw_source_GHG_over_TE_pooled": 0.18280289392557594
+  },
+  {
+   "year": 2020,
+   "region_GHG_over_TE": 0.1544488294701267,
+   "noPV_buildings_GHG_over_TE": 0.15916786358151774,
+   "raw_source_GHG_over_TE_median": 0.18269230769230768,
+   "raw_source_GHG_over_TE_pooled": 0.18277258289482792
+  },
+  {
+   "year": 2021,
+   "region_GHG_over_TE": 0.1549234185420065,
+   "noPV_buildings_GHG_over_TE": 0.15916527522502516,
+   "raw_source_GHG_over_TE_median": 0.18269230769230768,
+   "raw_source_GHG_over_TE_pooled": 0.18275786334087343
+  },
+  {
+   "year": 2022,
+   "region_GHG_over_TE": 0.15504541229592267,
+   "noPV_buildings_GHG_over_TE": 0.15916662230801917,
+   "raw_source_GHG_over_TE_median": 0.18264840182648404,
+   "raw_source_GHG_over_TE_pooled": 0.18272785208814177
+  }
+ ],
+ "const_ratio_expected": 0.15916741864212586
+}

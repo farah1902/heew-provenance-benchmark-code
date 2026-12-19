@@ -1,0 +1,6 @@
+SPDX-License-Identifier: GPL-3.0-only
+SPDX-FileComment: src/cbdg2.py re-implements in Python the S-H-ESD functions of the R package AnomalyDetection
+ (Twitter; hrbrmstr fork 2.0.1, commit 27bd9d0), which is licensed GPL-3; the file is therefore distributed under the
+ GNU General Public License, version 3 (LICENSES/GPL-3.0.txt). Decided by the author (D76, 2026-12-17). This sidecar
+ file (REUSE convention) carries the notice so that src/cbdg2.py, whose hash is recorded in the stored run manifests,
+ is unchanged.

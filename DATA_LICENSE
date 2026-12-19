@@ -1,0 +1,35 @@
+# Licence of the data and results
+
+The derived data and results of this repository (HEEW-R in `data/heew_r/`, the provenance masks and flags in
+`data/masks/`, and `results/`, including the figure and table files the notebooks write) are licensed under the
+**Creative Commons Attribution 4.0 International licence (CC BY 4.0)**: https://creativecommons.org/licenses/by/4.0/
+
+They are derived from two datasets, both released under CC BY 4.0. When you use them, cite this release and the
+original datasets:
+
+- **HEEW**: Dong H. et al., "A hierarchical dataset on multiple energy consumption and PV generation with emissions
+  and weather information", *Scientific Data* 12:1727 (2025), doi:10.1038/s41597-025-06010-8; data: "HEEW, a
+  Hierarchical Dataset on Multiple Energy Consumption, PV Generation, Emissions, and Weather Information", figshare,
+  doi:10.6084/m9.figshare.28425647.v1 (file `HEEW-20250912.zip`). Licence: CC BY 4.0.
+- **BDG2**: Miller C. et al., "The Building Data Genome Project 2, energy meter data from the ASHRAE Great Energy
+  Predictor III competition", *Scientific Data* 7:368 (2020), doi:10.1038/s41597-020-00712-x; data: Zenodo v1.0,
+  doi:10.5281/zenodo.3887306.
+  Licence: CC BY 4.0 (the Zenodo record).
+
+## Changes made to the original data (CC BY 4.0, section 3(a)(1)(B))
+
+- **HEEW-R** (the "V2" version): built from HEEW's raw files, not from its cleaned files. Readings that are missing,
+  coded as errors or negative are set to missing; gross outliers (a value above ten times the series' measured 99.9th
+  percentile, or a sentinel) are removed; gaps of up to 3 h are filled by linear interpolation and flagged; zero runs of
+  at least 24 h are kept and flagged; community and campus totals are recomputed from their buildings with a
+  completeness share. Every cell carries a status (present, missing, not installed, filled by us). Weather: impossible
+  values set to missing, gaps of up to 3 h filled linearly. The full rule set (R1–R8) is in `src/versions.py`.
+- **Provenance masks**: for every building cell, a code that compares the raw and the cleaned (published) HEEW files:
+  measured and unchanged, filled, a valid reading replaced, a reading deleted, a placeholder; the fill method of each
+  filled cell; questionable-data flags (long zero runs, campus-wide gap hours and their neighbours, campus-wide dips).
+  Codebook in `data/README.md`.
+- **Results**: forecasting scores, test statistics and summaries computed from HEEW and BDG2 (no raw meter file is
+  redistributed). BDG2-derived results come from the Zenodo v1.0 files only.
+
+The original HEEW and BDG2 files are not redistributed here; `tools/get_data.py` downloads them from figshare and
+Zenodo and checks their SHA-256. The licensors do not endorse this work.

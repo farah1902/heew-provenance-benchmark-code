@@ -1,0 +1,31 @@
+{
+ "rule": "tools/nb4_fold_run.py::unit_data: keep = isfinite(own weekly scale) & any valid training target; forecast.weekly_scale is NaN when the mean |y_t - y_{t-168}| over training pairs is 0 or has no pair",
+ "series": {
+  "C": [
+   "BN105",
+   "BN110"
+  ],
+  "H": [
+   "BN055",
+   "BN082",
+   "BN087",
+   "BN093",
+   "BN105"
+  ]
+ },
+ "reasons": [
+  {
+   "variable": "C",
+   "reason": "scale 0 after C-BDG2",
+   "units": 6
+  },
+  {
+   "variable": "H",
+   "reason": "scale 0 after C-BDG2",
+   "units": 15
+  }
+ ],
+ "collapse_all": true,
+ "scored": false,
+ "note": "V1 and V2 also drop Cooling BN055 in every fold, before any cleaning: its training years hold one positive reading (37.78 Ton) and every weekly pair it could enter is 0-0 or incomplete, so its V1/V2 scale is 0; not a V3 effect, not listed above"
+}

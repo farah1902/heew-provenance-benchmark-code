@@ -1,0 +1,401 @@
+{
+ "reversals_h1": {
+  "A V0/E_all -> V0/E_meas": [
+   2,
+   1,
+   2840
+  ],
+  "A V0/E_all -> V1/E_meas": [
+   12,
+   7,
+   2840
+  ],
+  "A V0/E_all -> V2/E_meas": [
+   11,
+   7,
+   2840
+  ],
+  "A V0/E_meas -> V1/E_meas": [
+   12,
+   6,
+   2840
+  ],
+  "A V0/E_meas -> V2/E_meas": [
+   11,
+   6,
+   2840
+  ],
+  "A V0/E_rep -> V1/E_rep": [
+   34,
+   16,
+   378
+  ],
+  "B V0/E_all -> V0/E_meas": [
+   22,
+   15,
+   2896
+  ],
+  "B V0/E_all -> V1/E_meas": [
+   37,
+   25,
+   2896
+  ],
+  "B V0/E_all -> V2/E_meas": [
+   34,
+   24,
+   2896
+  ],
+  "B V0/E_meas -> V1/E_meas": [
+   19,
+   14,
+   2896
+  ],
+  "B V0/E_meas -> V2/E_meas": [
+   16,
+   13,
+   2896
+  ],
+  "B V0/E_rep -> V1/E_rep": [
+   46,
+   34,
+   386
+  ]
+ },
+ "reversals_h1_all_pairs": {
+  "A": [
+   82,
+   43,
+   14578
+  ],
+  "B": [
+   174,
+   125,
+   14866
+  ]
+ },
+ "reversals_years_h1": {
+  "A lag0 versions, whole fold": [
+   12,
+   2839,
+   0.42
+  ],
+  "A lag0 versions, within a year": [
+   36,
+   5675,
+   0.63
+  ],
+  "A lag0 years, version fixed": [
+   92,
+   2836,
+   3.24
+  ],
+  "A nw versions, whole fold": [
+   7,
+   2839,
+   0.25
+  ],
+  "A nw versions, within a year": [
+   19,
+   5675,
+   0.33
+  ],
+  "A nw years, version fixed": [
+   68,
+   2836,
+   2.4
+  ],
+  "B lag0 versions, whole fold": [
+   37,
+   2894,
+   1.28
+  ],
+  "B lag0 versions, within a year": [
+   75,
+   8593,
+   0.87
+  ],
+  "B lag0 years, version fixed": [
+   332,
+   8549,
+   3.88
+  ],
+  "B nw versions, whole fold": [
+   25,
+   2894,
+   0.86
+  ],
+  "B nw versions, within a year": [
+   47,
+   8593,
+   0.55
+  ],
+  "B nw years, version fixed": [
+   257,
+   8549,
+   3.01
+  ]
+ },
+ "d75_reference_reproduced": true,
+ "dm_significant_share_h1": {
+  "A lag0": 0.9602,
+  "A nw": 0.9406,
+  "B lag0": 0.9641,
+  "B nw": 0.9457
+ },
+ "wilcoxon_unchanged_A": true,
+ "wilcoxon_unchanged_B": true,
+ "version_dm_h1": [
+  {
+   "fold": "A",
+   "set": "E_rep",
+   "rows": 36,
+   "dm_series_a_better_lag0": 284,
+   "dm_series_a_better_nw": 278,
+   "dm_series_b_better_lag0": 2,
+   "dm_series_b_better_nw": 0,
+   "dm_series_tested_lag0": 310,
+   "dm_series_tested_nw": 310
+  },
+  {
+   "fold": "A",
+   "set": "P99",
+   "rows": 36,
+   "dm_series_a_better_lag0": 242,
+   "dm_series_a_better_nw": 199,
+   "dm_series_b_better_lag0": 285,
+   "dm_series_b_better_nw": 208,
+   "dm_series_tested_lag0": 1926,
+   "dm_series_tested_nw": 1926
+  },
+  {
+   "fold": "B",
+   "set": "E_rep",
+   "rows": 36,
+   "dm_series_a_better_lag0": 330,
+   "dm_series_a_better_nw": 322,
+   "dm_series_b_better_lag0": 0,
+   "dm_series_b_better_nw": 0,
+   "dm_series_tested_lag0": 340,
+   "dm_series_tested_nw": 340
+  },
+  {
+   "fold": "B",
+   "set": "P99",
+   "rows": 36,
+   "dm_series_a_better_lag0": 373,
+   "dm_series_a_better_nw": 292,
+   "dm_series_b_better_lag0": 256,
+   "dm_series_b_better_nw": 201,
+   "dm_series_tested_lag0": 1989,
+   "dm_series_tested_nw": 1989
+  }
+ ],
+ "boot_check": {
+  "tests": 488,
+  "nw_lag_median": 12.0,
+  "sig_lag0": 0.9816,
+  "sig_nw": 0.9693,
+  "sig_boot": 0.9672,
+  "agree_boot_lag0": 0.9857,
+  "agree_boot_nw": 0.9939,
+  "lag0_sig_boot_not": 7,
+  "nw_sig_boot_not": 2,
+  "boot_sig_nw_not": 1,
+  "variance_ratio_median": 5.433
+ },
+ "split_cells_add_up": true,
+ "R_by_code": {
+  "A V0 all_filled gap": [
+   1.74,
+   38,
+   12,
+   3
+  ],
+  "A V0 all_filled replaced": [
+   1.36,
+   38,
+   25,
+   6
+  ],
+  "A V0 interp_1h gap": [
+   2.42,
+   38,
+   22,
+   2
+  ],
+  "A V0 interp_1h replaced": [
+   1.36,
+   38,
+   23,
+   4
+  ],
+  "A V0 interp_24_168_720 gap": [
+   1.39,
+   38,
+   17,
+   3
+  ],
+  "A V0 interp_24_168_720 replaced": [
+   1.37,
+   38,
+   25,
+   7
+  ],
+  "A V0 random_draw gap": [
+   5.24,
+   22,
+   20,
+   0
+  ],
+  "A V0 random_draw replaced": [
+   1.47,
+   38,
+   22,
+   6
+  ],
+  "A V2 all_filled gap": [
+   2.92,
+   38,
+   21,
+   0
+  ],
+  "A V2 all_filled replaced": [
+   3.38,
+   38,
+   37,
+   0
+  ],
+  "A V2 interp_1h gap": [
+   3.7,
+   38,
+   26,
+   4
+  ],
+  "A V2 interp_1h replaced": [
+   2.55,
+   38,
+   34,
+   0
+  ],
+  "A V2 interp_24_168_720 gap": [
+   2.63,
+   38,
+   29,
+   0
+  ],
+  "A V2 interp_24_168_720 replaced": [
+   3.23,
+   38,
+   37,
+   0
+  ],
+  "A V2 random_draw gap": [
+   7.74,
+   22,
+   21,
+   0
+  ],
+  "A V2 random_draw replaced": [
+   3.66,
+   38,
+   37,
+   0
+  ],
+  "B V0 all_filled gap": [
+   2.04,
+   38,
+   20,
+   0
+  ],
+  "B V0 all_filled replaced": [
+   2.3,
+   38,
+   38,
+   0
+  ],
+  "B V0 interp_1h gap": [
+   3.04,
+   38,
+   30,
+   0
+  ],
+  "B V0 interp_1h replaced": [
+   2.0,
+   38,
+   38,
+   0
+  ],
+  "B V0 interp_24_168_720 gap": [
+   1.07,
+   38,
+   14,
+   6
+  ],
+  "B V0 interp_24_168_720 replaced": [
+   1.98,
+   38,
+   38,
+   0
+  ],
+  "B V0 random_draw gap": [
+   8.7,
+   30,
+   30,
+   0
+  ],
+  "B V0 random_draw replaced": [
+   3.21,
+   38,
+   36,
+   0
+  ],
+  "B V2 all_filled gap": [
+   2.79,
+   38,
+   23,
+   0
+  ],
+  "B V2 all_filled replaced": [
+   7.59,
+   38,
+   38,
+   0
+  ],
+  "B V2 interp_1h gap": [
+   3.05,
+   38,
+   32,
+   0
+  ],
+  "B V2 interp_1h replaced": [
+   3.8,
+   38,
+   38,
+   0
+  ],
+  "B V2 interp_24_168_720 gap": [
+   1.85,
+   38,
+   23,
+   7
+  ],
+  "B V2 interp_24_168_720 replaced": [
+   6.22,
+   38,
+   38,
+   0
+  ],
+  "B V2 random_draw gap": [
+   13.44,
+   30,
+   30,
+   0
+  ],
+  "B V2 random_draw replaced": [
+   14.2,
+   38,
+   38,
+   0
+  ]
+ }
+}

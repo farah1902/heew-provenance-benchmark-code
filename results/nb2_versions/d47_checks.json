@@ -1,0 +1,32 @@
+{
+ "tool": "tools/d47_compare.py",
+ "checks": {
+  "flags_hourly_identical": true,
+  "flags_E_identical": true,
+  "V0_E_identical": true,
+  "V1_E_changed_building_cells_all_code4": true,
+  "V2_E_r5_outlier_identical": true,
+  "V3_E_shesd_removals_identical": true,
+  "V3_E_changed_building_cells_all_code4": true,
+  "flags_PV_identical": true,
+  "V0_PV_identical": true,
+  "V1_PV_changed_building_cells_all_code4": true,
+  "V2_PV_r5_outlier_identical": true,
+  "V3_PV_shesd_removals_identical": true,
+  "V3_PV_changed_building_cells_all_code4": true,
+  "flags_C_identical": true,
+  "V0_C_identical": true,
+  "V1_C_changed_building_cells_all_code4": true,
+  "V2_C_r5_outlier_identical": true,
+  "V3_C_shesd_removals_identical": true,
+  "V3_C_changed_building_cells_all_code4": true,
+  "flags_H_identical": true,
+  "V0_H_identical": true,
+  "V1_H_changed_building_cells_all_code4": true,
+  "V2_H_r5_outlier_identical": true,
+  "V3_H_shesd_removals_identical": true,
+  "V3_H_changed_building_cells_all_code4": true,
+  "NB3_inputs_unchanged": true,
+  "F29_V3_inputs_unchanged": true
+ }
+}

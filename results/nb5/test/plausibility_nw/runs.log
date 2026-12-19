@@ -1,0 +1,55 @@
+10:57:51 start plausible A
+10:57:53 fold A: 364 prediction files; models ['lgbm', 'naive_daily', 'naive_weekly', 'nhits', 'patchtst', 'ridge']
+10:59:24 E building h1: 25 prediction files, 91.8 s
+11:00:39 C building h1: 25 prediction files, 74.5 s
+11:01:07 H building h1: 16 prediction files, 27.9 s
+11:01:34 PV building h1: 16 prediction files, 27.5 s
+11:01:38 NB5 A: done in 225.1 s; outputs in results/nb5/test/plausibility_nw/plausible/A/
+{}
+11:01:38 end plausible A exit 0
+11:01:38 start plausible B
+11:01:41 fold B: 364 prediction files; models ['lgbm', 'naive_daily', 'naive_weekly', 'nhits', 'patchtst', 'ridge']
+11:03:46 E building h1: 25 prediction files, 124.7 s
+11:05:44 C building h1: 25 prediction files, 118.1 s
+11:06:32 H building h1: 16 prediction files, 48.4 s
+11:07:17 PV building h1: 16 prediction files, 45.0 s
+11:07:23 NB5 B: done in 342.2 s; outputs in results/nb5/test/plausibility_nw/plausible/B/
+{}
+11:07:23 end plausible B exit 0
+11:07:24 start implausible A
+11:07:26 fold A: 364 prediction files; models ['lgbm', 'naive_daily', 'naive_weekly', 'nhits', 'patchtst', 'ridge']
+11:08:53 E building h1: 25 prediction files, 86.6 s
+11:10:11 C building h1: 25 prediction files, 78.5 s
+11:10:37 H building h1: 16 prediction files, 26.1 s
+11:11:04 PV building h1: 16 prediction files, 26.4 s
+11:11:07 NB5 A: done in 221.3 s; outputs in results/nb5/test/plausibility_nw/implausible/A/
+{}
+11:11:08 end implausible A exit 0
+11:11:08 start implausible B
+11:11:09 fold B: 364 prediction files; models ['lgbm', 'naive_daily', 'naive_weekly', 'nhits', 'patchtst', 'ridge']
+11:13:29 E building h1: 25 prediction files, 139.8 s
+11:15:40 C building h1: 25 prediction files, 131.3 s
+11:16:24 H building h1: 16 prediction files, 44.0 s
+11:17:07 PV building h1: 16 prediction files, 42.8 s
+11:17:13 NB5 B: done in 363.7 s; outputs in results/nb5/test/plausibility_nw/implausible/B/
+{}
+11:17:13 end implausible B exit 0
+11:17:13 start undetermined A
+11:17:15 fold A: 364 prediction files; models ['lgbm', 'naive_daily', 'naive_weekly', 'nhits', 'patchtst', 'ridge']
+11:18:46 E building h1: 25 prediction files, 90.9 s
+11:19:56 C building h1: 25 prediction files, 69.6 s
+11:20:20 H building h1: 16 prediction files, 24.3 s
+11:20:44 PV building h1: 16 prediction files, 23.8 s
+11:20:47 NB5 A: done in 212.2 s; outputs in results/nb5/test/plausibility_nw/undetermined/A/
+{}
+11:20:48 end undetermined A exit 0
+11:20:48 start undetermined B
+11:20:49 fold B: 364 prediction files; models ['lgbm', 'naive_daily', 'naive_weekly', 'nhits', 'patchtst', 'ridge']
+11:22:50 E building h1: 25 prediction files, 120.6 s
+11:24:37 C building h1: 25 prediction files, 107.1 s
+11:25:18 H building h1: 16 prediction files, 40.7 s
+11:25:58 PV building h1: 16 prediction files, 40.3 s
+11:26:05 NB5 B: done in 315.5 s; outputs in results/nb5/test/plausibility_nw/undetermined/B/
+{}
+11:26:05 end undetermined B exit 0
+11:26:05 all done

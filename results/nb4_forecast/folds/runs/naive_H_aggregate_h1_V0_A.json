@@ -1,0 +1,72 @@
+{
+ "key": "naive_H_aggregate_h1_V0_A",
+ "settings": {
+  "design": "D58",
+  "family": "naive",
+  "variable": "H",
+  "level": "aggregate",
+  "horizon": "h1",
+  "version": "V0",
+  "fold": "A",
+  "eval_year": 2018,
+  "train_years": [
+   2014,
+   2017
+  ],
+  "seeds": null,
+  "archive": "6e206eec75566888",
+  "dev_settings_hash": "4302559a916a9191",
+  "dev_input_hash": "9f4d20fe0b04b03b",
+  "selected": null,
+  "rounds": null,
+  "eval_years": [
+   2018,
+   2019
+  ]
+ },
+ "settings_hash": "7c1cbf0bbfd5ace1",
+ "input_hash": "495158b402bcd429",
+ "n_series": 2,
+ "names": [
+  "CN03",
+  "Total"
+ ],
+ "own_scale": [
+  0.6484532897753323,
+  0.6577145804676753
+ ],
+ "dropped": [],
+ "runtime_s": 0.05719580000004498,
+ "dev_reproduced": false,
+ "code": {
+  "tool": "7252e8748f9f8343",
+  "forecast": "cbc89ef930377eee",
+  "nb4_models": "0a1ae73d9ea1cc73",
+  "deep": "7d2514d8c9975a46"
+ },
+ "backend": "local CPU (Intel64 Family 6 Model 140 Stepping 1, GenuineIntel), 8 threads",
+ "versions": {
+  "python": "3.12.1",
+  "numpy": "1.26.4",
+  "pandas": "2.2.0",
+  "lightgbm": "4.6.0"
+ },
+ "test_years_used": [
+  2018,
+  2019
+ ],
+ "models": {
+  "naive_daily": {
+   "fallback_cells": 0
+  },
+  "naive_weekly": {
+   "fallback_cells": 0
+  }
+ },
+ "pipeline": {
+  "fallback_mean": [
+   5.920120237280402,
+   5.975025781428244
+  ]
+ }
+}

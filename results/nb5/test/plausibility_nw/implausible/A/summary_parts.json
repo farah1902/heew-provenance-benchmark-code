@@ -1,0 +1,50 @@
+{
+ "tool": "tools/nb5_analysis.py",
+ "fold": "A",
+ "label": "test fold A",
+ "periods": [
+  "2018",
+  "2019",
+  "fold"
+ ],
+ "train_years": [
+  2014,
+  2017
+ ],
+ "parts": [
+  "versions"
+ ],
+ "boot": 1000,
+ "boot_block_h": 168,
+ "boot_seed": 64,
+ "dm_lag": "nw",
+ "ratio_groups": "fill-method",
+ "dm_boot_check": 0.0,
+ "rep_class": "implausible",
+ "out": "results\\nb5\\test\\plausibility_nw\\implausible\\A",
+ "prediction_files": 364,
+ "models": [
+  "lgbm",
+  "naive_daily",
+  "naive_weekly",
+  "nhits",
+  "patchtst",
+  "ridge"
+ ],
+ "runtime_s": 221.3,
+ "runtime_s_per_group": {
+  "E_building_h1": 86.6,
+  "C_building_h1": 78.5,
+  "H_building_h1": 26.1,
+  "PV_building_h1": 26.4
+ },
+ "python": "3.12.1",
+ "numpy": "1.26.4",
+ "pandas": "2.2.0",
+ "unlabelled_filled_cells": {},
+ "outputs": [
+  "tables.md",
+  "version_tests.csv"
+ ],
+ "overlap_dev": null
+}

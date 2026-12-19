@@ -1,0 +1,101 @@
+{
+ "key": "ridge_E_aggregate_da_V2_dev",
+ "settings": {
+  "design": "D51",
+  "family": "ridge",
+  "variable": "E",
+  "level": "aggregate",
+  "horizon": "da",
+  "version": "V2",
+  "fold": "dev",
+  "eval_year": 2017,
+  "train_years": [
+   2014,
+   2016
+  ],
+  "seeds": null,
+  "archive": "6e206eec75566888",
+  "dev_settings_hash": "72419d085afbc5c2",
+  "dev_input_hash": "164a91f430ec33eb",
+  "selected": 13,
+  "rounds": null,
+  "ridge_alphas": "D52: logspace(-5, 5, 20)"
+ },
+ "settings_hash": "55d08f9a0dbf3859",
+ "input_hash": "0de65043c5c0a918",
+ "n_series": 5,
+ "names": [
+  "CN01",
+  "CN02",
+  "CN03",
+  "CN04",
+  "Total"
+ ],
+ "own_scale": [
+  68.37423527609711,
+  108.01146588037068,
+  1711.6431728830003,
+  169.7737906869878,
+  1834.6559898904804
+ ],
+ "dropped": [],
+ "runtime_s": 7.779044700000668,
+ "dev_reproduced": true,
+ "code": {
+  "tool": "6c1ac53c29ad0771",
+  "forecast": "cbc89ef930377eee",
+  "nb4_models": "0a1ae73d9ea1cc73",
+  "deep": "7d2514d8c9975a46"
+ },
+ "backend": "local CPU (Intel64 Family 6 Model 140 Stepping 1, GenuineIntel), 8 threads",
+ "versions": {
+  "python": "3.12.1",
+  "numpy": "1.26.4",
+  "pandas": "2.2.0"
+ },
+ "test_years_used": [],
+ "alphas": [
+  1e-05,
+  3.359818286283781e-05,
+  0.00011288378916846884,
+  0.000379269019073225,
+  0.0012742749857031334,
+  0.004281332398719391,
+  0.01438449888287663,
+  0.04832930238571752,
+  0.1623776739188721,
+  0.5455594781168515,
+  1.8329807108324339,
+  6.1584821106602545,
+  20.6913808111479,
+  69.51927961775606,
+  233.57214690901213,
+  784.7599703514607,
+  2636.6508987303555,
+  8858.667904100832,
+  29763.51441631313,
+  100000.0
+ ],
+ "selected": 13,
+ "selected_alpha": 69.51927961775606,
+ "fit_s": 7.292494199999055,
+ "n_columns": 336,
+ "n_train_rows": [
+  26269,
+  26269,
+  26269,
+  26269,
+  26269
+ ],
+ "model_file": "ridge_E_aggregate_da_V2_dev.npz",
+ "model_sha": "8f66fd6f2acb016c",
+ "pipeline": {
+  "temp_mu": 76.93215860705597,
+  "temp_sd": 16.458074505202234,
+  "temperature": "weather column 0, gaps interpolated (ends: nearest), z-scored on the fold's training years",
+  "columns": "Tao terms (forecast.tao_terms; + lead one-hot for da), lags and rolling means (forecast.design, first 10 columns) on the seasonal-naive-filled inputs, their missing-value flags",
+  "standardise": "per series on its training rows (nb4_models)",
+  "own_scale_rule": "mean |y_t - y_{t-168}| over the version's target pairs in the fold's training years",
+  "prediction": "nb4_models.ridge_predict, all alphas, column 'selected'"
+ }
+}

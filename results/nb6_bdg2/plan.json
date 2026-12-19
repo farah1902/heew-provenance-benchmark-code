@@ -1,0 +1,79 @@
+{
+ "bdg2_inventory": {
+  "buildings": 1636,
+  "sites": 19,
+  "meters_per_type": {
+   "electricity": 1578,
+   "chilledwater": 555,
+   "steam": 370,
+   "hotwater": 185,
+   "gas": 177,
+   "water": 146,
+   "irrigation": 37,
+   "solar": 5
+  },
+  "meters": 3053
+ },
+ "decision": "D62 (PROPOSED)",
+ "rule": {
+  "coverage": 0.9,
+  "min_meters_per_type": 10
+ },
+ "qualifying_meters": {
+  "electricity": 1285,
+  "chilledwater": 388
+ },
+ "meters_total": {
+  "electricity": 1578,
+  "chilledwater": 555
+ },
+ "selected_sites_both_types": [
+  "Bull",
+  "Eagle",
+  "Fox",
+  "Hog",
+  "Moose"
+ ],
+ "selected_meters": {
+  "electricity": 514,
+  "chilledwater": 369
+ },
+ "timezones": {
+  "Bull": "US/Central",
+  "Eagle": "US/Eastern",
+  "Fox": "US/Mountain",
+  "Hog": "US/Central",
+  "Moose": "US/Eastern"
+ },
+ "wider_alternative": {
+  "electricity_sites": [
+   "Bear",
+   "Bull",
+   "Eagle",
+   "Fox",
+   "Gator",
+   "Hog",
+   "Lamb",
+   "Moose",
+   "Panther",
+   "Peacock",
+   "Rat",
+   "Robin",
+   "Wolf"
+  ],
+  "meters": {
+   "electricity": 1267,
+   "chilledwater": 379
+  }
+ },
+ "forecasting_cpu_h": {
+  "selected": 10.7,
+  "wider": 20.1,
+  "basis": "HEEW fold A V2 building LightGBM: fit s per training row (3,000 rounds) and prediction + saving s per predicted row, x 3 versions x 2 horizons x 2 seeds"
+ },
+ "injection_cpu_h_range": [
+  0.5,
+  2.0
+ ],
+ "injection_basis": "NB3 test run 9,880 s for 10 seeds x 4 variables x 3 rates on HEEW; BDG2 has 2 meter types and fewer cell-hours (assumed proportional; not timed)"
+}

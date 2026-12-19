@@ -1,0 +1,12 @@
+{
+ "definition": "D43: buildings with a positive valid raw reading in the fold's training years; same for every version; comparisons use the series present in all compared versions; D47: EX buildings present in V1-V3 (code 4 readings kept), absent from V0",
+ "aggregate_rule": "V1 and V3: the D20 fold rule (>= 50 % of training hours present); V0 and V2: any",
+ "eval_scale_rule": "D48: the MASE scale from the fold's training years (M = 1 pairs; EX: valid raw pairs, D47 e; aggregates: Magg = 1 pairs); a series with scale 0 or no pair is left out of MASE and counted (eval_scale_status.csv)",
+ "checks": {
+  "ex_absent_from_V0": true,
+  "ex_in_universe_present_in_V1_V2_V3": true,
+  "universe_contains_present": true,
+  "del_col_zero_plus_positive_equals_cells": true,
+  "ex_positive_hours_add_up": true
+ }
+}

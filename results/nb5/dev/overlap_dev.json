@@ -1,0 +1,41 @@
+{
+ "scores_seed": {
+  "rows_old": 3972,
+  "rows_new_V0V1V2_scopes": 3972,
+  "rows_matched": 3972,
+  "max_abs_diff": {
+   "median": 3.552713678800501e-15,
+   "mean": 7.105427357601002e-15,
+   "pooled": 2.842170943040401e-14
+  },
+  "series_equal": true,
+  "cells_equal": true,
+  "status_equal": true
+ },
+ "lowest_test": {
+  "rows_old": 192,
+  "rows_matched": 192,
+  "same_lowest": 192,
+  "same_next": 192,
+  "same_label": 192,
+  "max_abs_diff_W": 0.0,
+  "max_abs_diff_p": 8.326672684688674e-17,
+  "same_family_size": 192,
+  "max_abs_diff_p_holm": 7.936359902593892e-17
+ },
+ "coverage_E_del_col": {
+  "rows": 16,
+  "rows_matched": 16,
+  "counts_equal": true
+ },
+ "decomposition": {
+  "rows_old": 384,
+  "rows_matched": 384,
+  "max_abs_diff": {
+   "total": 3.552713678800501e-15,
+   "training": 2.6922908347160046e-15,
+   "input": 2.6645352591003757e-15,
+   "interaction": 3.9968028886505635e-15
+  }
+ }
+}

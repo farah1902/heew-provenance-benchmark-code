@@ -1,0 +1,80 @@
+{
+ "tool": "tools/nb5_analysis.py",
+ "fold": "dev",
+ "label": "selection year: 2017 selected the configurations, not out-of-sample",
+ "periods": [
+  "2017"
+ ],
+ "train_years": [
+  2014,
+  2016
+ ],
+ "parts": [
+  "decomposition"
+ ],
+ "boot": 1000,
+ "boot_block_h": 168,
+ "boot_seed": 64,
+ "prediction_files": 484,
+ "models": [
+  "lgbm",
+  "naive_daily",
+  "naive_weekly",
+  "nhits",
+  "patchtst",
+  "ridge"
+ ],
+ "runtime_s": 400.5,
+ "runtime_s_per_group": {
+  "E_building_h1": 38.8,
+  "E_building_da": 50.2,
+  "E_aggregate_h1": 3.3,
+  "E_aggregate_da": 1.3,
+  "C_building_h1": 38.1,
+  "C_building_da": 50.2,
+  "C_aggregate_h1": 3.3,
+  "C_aggregate_da": 1.4,
+  "H_building_h1": 13.1,
+  "H_building_da": 12.2,
+  "H_aggregate_h1": 2.4,
+  "H_aggregate_da": 0.3,
+  "PV_building_h1": 14.7,
+  "PV_building_da": 12.4,
+  "PV_aggregate_h1": 2.1,
+  "PV_aggregate_da": 0.3
+ },
+ "python": "3.12.1",
+ "numpy": "1.26.4",
+ "pandas": "2.2.0",
+ "unlabelled_filled_cells": {},
+ "outputs": [
+  "d69_dev_check.json",
+  "decomposition.csv",
+  "decomposition_scores.csv",
+  "sample",
+  "tables.md"
+ ],
+ "overlap_dev": {
+  "d69_dev_check": {
+   "rows_full": 384,
+   "rows_sample": 384,
+   "rows_matched": 384,
+   "sum_check_max_abs": 1.3877787807814457e-17,
+   "E_rep_equal": true,
+   "E_all_total_abs_diff_median": 0.003885720184875349,
+   "E_all_total_abs_diff_max": 0.0404131277755078,
+   "E_all_training_abs_diff_median": 4.0042296897354534e-05,
+   "E_all_training_abs_diff_max": 0.0175236620045263,
+   "E_all_input_abs_diff_median": 0.003670944490395652,
+   "E_all_input_abs_diff_max": 0.0487312290856376,
+   "E_all_total_sign_agree": "105 of 128",
+   "E_meas_total_abs_diff_median": 0.0023382475529911454,
+   "E_meas_total_abs_diff_max": 0.038274008433506,
+   "E_meas_training_abs_diff_median": 3.587933772985279e-05,
+   "E_meas_training_abs_diff_max": 0.018771438637124715,
+   "E_meas_input_abs_diff_median": 0.0017713669029368502,
+   "E_meas_input_abs_diff_max": 0.0351262948863199,
+   "E_meas_total_sign_agree": "103 of 128"
+  }
+ }
+}

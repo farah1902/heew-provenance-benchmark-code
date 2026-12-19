@@ -1,0 +1,27 @@
+fold,horizon,condition,kind,cells,ranking,naive_daily,naive_weekly,ridge,lgbm,nhits,tau_b,patchtst
+A,h1,V0/E_all,ranking,,nhits < lgbm < ridge < naive_daily < naive_weekly,0.7999927034311217,0.9912160294355192,0.2625720563636485,0.2511480363559241,0.2339551910030588,,
+A,h1,V0/E_meas,ranking,,nhits < lgbm < ridge < naive_daily < naive_weekly,0.8231815686612751,0.9706674959755532,0.2522311071970425,0.2358449359186075,0.2230051032728442,,
+A,h1,V2/E_all,ranking,,nhits < lgbm < ridge < naive_daily < naive_weekly,0.8047855330312519,0.9909481950946408,0.2653094701906512,0.2580343772533895,0.2420222942446614,,
+A,h1,V2/E_meas,ranking,,nhits < lgbm < ridge < naive_daily < naive_weekly,0.8245764022741613,0.97319419776257,0.248229390458501,0.2357720440086305,0.2243771195213876,,
+A,h1,V0/E_all -> V0/E_meas,tau_b (post hoc),,,,,,,,1.0,
+A,h1,V0/E_all -> V2/E_all,tau_b (post hoc),,,,,,,,1.0,
+A,h1,V0/E_all -> V2/E_meas,tau_b (post hoc),,,,,,,,1.0,
+A,h1,V0/E_meas -> V2/E_all,tau_b (post hoc),,,,,,,,1.0,
+A,h1,V0/E_meas -> V2/E_meas,tau_b (post hoc),,,,,,,,1.0,
+A,h1,V2/E_all -> V2/E_meas,tau_b (post hoc),,,,,,,,1.0,
+A,da,V0/E_all,ranking,,lgbm < ridge < patchtst < nhits < naive_daily < naive_weekly,0.7999927034311217,0.9912160294355192,0.5015868155021672,0.4490525555534667,0.6092389229656109,,0.5266903414782522
+A,da,V0/E_meas,ranking,,lgbm < ridge < patchtst < nhits < naive_daily < naive_weekly,0.8231815686612751,0.9706674959755532,0.4593057648685134,0.4021199373719496,0.5440653219457934,,0.5047518719850181
+A,da,V2/E_all,ranking,,lgbm < ridge < patchtst < nhits < naive_daily < naive_weekly,0.8047855330312519,0.9909481950946408,0.5041506537983242,0.454582565461356,0.6127029925147284,,0.5359665648313087
+A,da,V2/E_meas,ranking,,lgbm < ridge < patchtst < nhits < naive_daily < naive_weekly,0.8245764022741613,0.97319419776257,0.4465120562924884,0.4026387425532673,0.5447723626475335,,0.5198853797612658
+A,da,V0/E_all -> V0/E_meas,tau_b (post hoc),,,,,,,,1.0,
+A,da,V0/E_all -> V2/E_all,tau_b (post hoc),,,,,,,,1.0,
+A,da,V0/E_all -> V2/E_meas,tau_b (post hoc),,,,,,,,1.0,
+A,da,V0/E_meas -> V2/E_all,tau_b (post hoc),,,,,,,,1.0,
+A,da,V0/E_meas -> V2/E_meas,tau_b (post hoc),,,,,,,,1.0,
+A,da,V2/E_all -> V2/E_meas,tau_b (post hoc),,,,,,,,1.0,
+B,h1,V0/E_all,ranking,,nhits < lgbm < ridge < naive_daily < naive_weekly,0.7978118271225896,1.0036242861447962,0.3319023749215144,0.3101077791015955,0.2958038314189304,,
+B,h1,V2/E_all,ranking,,nhits < lgbm < ridge < naive_daily < naive_weekly,0.82172256654976,1.0134269753280376,0.4074769054939677,0.3984076089213818,0.3863338873264544,,
+B,h1,V0/E_all -> V2/E_all,tau_b (post hoc),,,,,,,,1.0,
+B,da,V0/E_all,ranking,,lgbm < patchtst < ridge < nhits < naive_daily < naive_weekly,0.7978118271225896,1.0036242861447962,0.5893899779818915,0.5244620754917433,0.6294967087384012,,0.5508470446439331
+B,da,V2/E_all,ranking,,lgbm < patchtst < ridge < nhits < naive_daily < naive_weekly,0.82172256654976,1.0134269753280376,0.6390459715166357,0.5842331510434546,0.6788733555089208,,0.6066354464822437
+B,da,V0/E_all -> V2/E_all,tau_b (post hoc),,,,,,,,1.0,

@@ -1,0 +1,111 @@
+{
+ "key": "ridge_E_aggregate_h1_V2_B",
+ "settings": {
+  "design": "D58",
+  "family": "ridge",
+  "variable": "E",
+  "level": "aggregate",
+  "horizon": "h1",
+  "version": "V2",
+  "fold": "B",
+  "eval_year": 2020,
+  "train_years": [
+   2014,
+   2019
+  ],
+  "seeds": null,
+  "archive": "6e206eec75566888",
+  "dev_settings_hash": "a4297d4c147bfb54",
+  "dev_input_hash": "164a91f430ec33eb",
+  "selected": 12,
+  "rounds": null,
+  "eval_years": [
+   2020,
+   2021,
+   2022
+  ],
+  "ridge_alphas": "D52: logspace(-5, 5, 20)"
+ },
+ "settings_hash": "e1b38ebadc5b48e8",
+ "input_hash": "e13abf28961c6d0c",
+ "n_series": 5,
+ "names": [
+  "CN01",
+  "CN02",
+  "CN03",
+  "CN04",
+  "Total"
+ ],
+ "own_scale": [
+  70.42809278350515,
+  120.12891771668576,
+  1717.0491599529084,
+  168.96185185185186,
+  1845.9276849942726
+ ],
+ "dropped": [],
+ "runtime_s": 17.09656000000541,
+ "dev_reproduced": false,
+ "code": {
+  "tool": "7252e8748f9f8343",
+  "forecast": "cbc89ef930377eee",
+  "nb4_models": "0a1ae73d9ea1cc73",
+  "deep": "7d2514d8c9975a46"
+ },
+ "backend": "local CPU (Intel64 Family 6 Model 140 Stepping 1, GenuineIntel), 8 threads",
+ "versions": {
+  "python": "3.12.1",
+  "numpy": "1.26.4",
+  "pandas": "2.2.0",
+  "lightgbm": "4.6.0"
+ },
+ "test_years_used": [
+  2020,
+  2021,
+  2022
+ ],
+ "alphas": [
+  1e-05,
+  3.359818286283781e-05,
+  0.00011288378916846884,
+  0.000379269019073225,
+  0.0012742749857031334,
+  0.004281332398719391,
+  0.01438449888287663,
+  0.04832930238571752,
+  0.1623776739188721,
+  0.5455594781168515,
+  1.8329807108324339,
+  6.1584821106602545,
+  20.6913808111479,
+  69.51927961775606,
+  233.57214690901213,
+  784.7599703514607,
+  2636.6508987303555,
+  8858.667904100832,
+  29763.51441631313,
+  100000.0
+ ],
+ "selected": 12,
+ "selected_alpha": 20.6913808111479,
+ "fit_s": 15.958454099993105,
+ "n_columns": 312,
+ "n_train_rows": [
+  52565,
+  52565,
+  52565,
+  52565,
+  52565
+ ],
+ "model_file": "ridge_E_aggregate_h1_V2_B.npz",
+ "model_sha": "5c0c9a0e60fb531f",
+ "pipeline": {
+  "temp_mu": 76.62383044272022,
+  "temp_sd": 16.798991201051095,
+  "temperature": "weather column 0, gaps interpolated (ends: nearest), z-scored on the fold's training years",
+  "columns": "Tao terms (forecast.tao_terms; + lead one-hot for da), lags and rolling means (forecast.design, first 10 columns) on the seasonal-naive-filled inputs, their missing-value flags",
+  "standardise": "per series on its training rows (nb4_models)",
+  "own_scale_rule": "mean |y_t - y_{t-168}| over the version's target pairs in the fold's training years",
+  "prediction": "nb4_models.ridge_predict, all alphas, column 'selected'"
+ }
+}

@@ -1,0 +1,9 @@
+cls,fold,rows,tested_original,reference_better_original,published_better_original,tested_main,reference_better_main,published_better_main
+all,A,76,664,547,2,664,541,0
+all,B,76,732,644,1,732,636,1
+plausible,A,38,16,16,0,16,16,0
+plausible,B,76,62,53,0,62,53,0
+implausible,A,76,88,72,1,88,72,1
+implausible,B,76,76,67,0,76,65,0
+undetermined,A,76,664,544,6,664,538,4
+undetermined,B,76,704,617,1,704,605,1

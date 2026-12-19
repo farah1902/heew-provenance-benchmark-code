@@ -1,0 +1,72 @@
+{
+ "tool": "tools/nb5_analysis.py",
+ "fold": "B",
+ "label": "test fold B",
+ "periods": [
+  "2020",
+  "2021",
+  "2022",
+  "fold"
+ ],
+ "train_years": [
+  2014,
+  2019
+ ],
+ "parts": [
+  "ratio"
+ ],
+ "boot": 1000,
+ "boot_block_h": 168,
+ "boot_seed": 64,
+ "dm_lag": "h-1",
+ "ratio_groups": "fill-method-by-code",
+ "dm_boot_check": 0.0,
+ "rep_class": null,
+ "out": "results\\nb5\\test\\R_by_code\\B",
+ "prediction_files": 364,
+ "models": [
+  "lgbm",
+  "naive_daily",
+  "naive_weekly",
+  "nhits",
+  "patchtst",
+  "ridge"
+ ],
+ "runtime_s": 1792.6,
+ "runtime_s_per_group": {
+  "E_building_h1": 391.3,
+  "E_building_da": 446.1,
+  "C_building_h1": 265.3,
+  "C_building_da": 322.6,
+  "H_building_h1": 110.6,
+  "H_building_da": 97.0,
+  "PV_building_h1": 66.0,
+  "PV_building_da": 67.7
+ },
+ "python": "3.12.1",
+ "numpy": "1.26.4",
+ "pandas": "2.2.0",
+ "unlabelled_filled_cells": {
+  "E_(2020,)": 0,
+  "E_(2021,)": 0,
+  "E_(2022,)": 0,
+  "E_(2020, 2021, 2022)": 0,
+  "C_(2020,)": 0,
+  "C_(2021,)": 0,
+  "C_(2022,)": 0,
+  "C_(2020, 2021, 2022)": 0,
+  "H_(2020,)": 0,
+  "H_(2021,)": 0,
+  "H_(2022,)": 0,
+  "H_(2020, 2021, 2022)": 0,
+  "PV_(2020,)": 0,
+  "PV_(2021,)": 0,
+  "PV_(2022,)": 0,
+  "PV_(2020, 2021, 2022)": 0
+ },
+ "outputs": [
+  "matched_ratio.csv",
+  "tables.md"
+ ],
+ "overlap_dev": null
+}

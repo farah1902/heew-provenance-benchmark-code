@@ -1,0 +1,261 @@
+{
+ "decision": "D62 (ii), D63 (four sites), D64 (predictions before D60, no score)",
+ "sites": [
+  "Bull",
+  "Fox",
+  "Hog",
+  "Moose"
+ ],
+ "types": [
+  "electricity",
+  "chilledwater"
+ ],
+ "horizons": [
+  "h1",
+  "da"
+ ],
+ "versions": [
+  "B-raw",
+  "B-HEEW",
+  "B-rel"
+ ],
+ "seeds": [
+  0,
+  1
+ ],
+ "scored": false,
+ "units": {
+  "electricity_h1_B-raw": {
+   "meters": 414,
+   "dropped": [],
+   "rounds": {
+    "0": 2995,
+    "1": 3000
+   }
+  },
+  "electricity_h1_B-HEEW": {
+   "meters": 413,
+   "dropped": [
+    "Hog_parking_Joan"
+   ],
+   "rounds": {
+    "0": 3000,
+    "1": 3000
+   }
+  },
+  "electricity_h1_B-rel": {
+   "meters": 413,
+   "dropped": [
+    "Hog_parking_Joan"
+   ],
+   "rounds": {
+    "0": 3000,
+    "1": 3000
+   }
+  },
+  "electricity_da_B-raw": {
+   "meters": 414,
+   "dropped": [],
+   "rounds": {
+    "0": 2279,
+    "1": 2565
+   }
+  },
+  "electricity_da_B-HEEW": {
+   "meters": 413,
+   "dropped": [
+    "Hog_parking_Joan"
+   ],
+   "rounds": {
+    "0": 2595,
+    "1": 2920
+   }
+  },
+  "electricity_da_B-rel": {
+   "meters": 413,
+   "dropped": [
+    "Hog_parking_Joan"
+   ],
+   "rounds": {
+    "0": 2703,
+    "1": 3000
+   }
+  },
+  "chilledwater_h1_B-raw": {
+   "meters": 290,
+   "dropped": [],
+   "rounds": {
+    "0": 2093,
+    "1": 1761
+   }
+  },
+  "chilledwater_h1_B-HEEW": {
+   "meters": 287,
+   "dropped": [
+    "Hog_office_Marlena",
+    "Hog_office_Cordelia",
+    "Hog_office_Vera"
+   ],
+   "rounds": {
+    "0": 3000,
+    "1": 2386
+   }
+  },
+  "chilledwater_h1_B-rel": {
+   "meters": 290,
+   "dropped": [],
+   "rounds": {
+    "0": 2543,
+    "1": 2965
+   }
+  },
+  "chilledwater_da_B-raw": {
+   "meters": 290,
+   "dropped": [],
+   "rounds": {
+    "0": 1532,
+    "1": 2201
+   }
+  },
+  "chilledwater_da_B-HEEW": {
+   "meters": 287,
+   "dropped": [
+    "Hog_office_Marlena",
+    "Hog_office_Cordelia",
+    "Hog_office_Vera"
+   ],
+   "rounds": {
+    "0": 2034,
+    "1": 211
+   }
+  },
+  "chilledwater_da_B-rel": {
+   "meters": 290,
+   "dropped": [],
+   "rounds": {
+    "0": 573,
+    "1": 1399
+   }
+  }
+ },
+ "checks": {
+  "electricity": {
+   "cleaned_value_changed": 0,
+   "cleaned_value_added": 0,
+   "meters": 414,
+   "per_site": {
+    "Bull": 123,
+    "Fox": 135,
+    "Hog": 144,
+    "Moose": 12
+   },
+   "weather_missing_share": {
+    "Bull": [
+     0.0028,
+     0.0083,
+     1.0,
+     0.0142,
+     1.0,
+     0.0299,
+     0.0021
+    ],
+    "Fox": [
+     0.0002,
+     0.0002,
+     1.0,
+     0.0009,
+     1.0,
+     0.0032,
+     0.0042
+    ],
+    "Hog": [
+     0.0003,
+     0.0003,
+     1.0,
+     0.0003,
+     1.0,
+     0.0117,
+     0.0031
+    ],
+    "Moose": [
+     0.0391,
+     0.0417,
+     1.0,
+     0.0391,
+     1.0,
+     0.041,
+     0.9038
+    ]
+   },
+   "version_cells": {
+    "B-raw": 7202681,
+    "B-HEEW": 7245672,
+    "B-rel": 7148288
+   },
+   "setup_s": 11.0
+  },
+  "chilledwater": {
+   "cleaned_value_changed": 0,
+   "cleaned_value_added": 0,
+   "meters": 290,
+   "per_site": {
+    "Bull": 95,
+    "Fox": 97,
+    "Hog": 83,
+    "Moose": 15
+   },
+   "weather_missing_share": {
+    "Bull": [
+     0.0028,
+     0.0083,
+     1.0,
+     0.0142,
+     1.0,
+     0.0299,
+     0.0021
+    ],
+    "Fox": [
+     0.0002,
+     0.0002,
+     1.0,
+     0.0009,
+     1.0,
+     0.0032,
+     0.0042
+    ],
+    "Hog": [
+     0.0003,
+     0.0003,
+     1.0,
+     0.0003,
+     1.0,
+     0.0117,
+     0.0031
+    ],
+    "Moose": [
+     0.0391,
+     0.0417,
+     1.0,
+     0.0391,
+     1.0,
+     0.041,
+     0.9038
+    ]
+   },
+   "version_cells": {
+    "B-raw": 5082822,
+    "B-HEEW": 5035128,
+    "B-rel": 5039866
+   },
+   "setup_s": 32.2
+  }
+ },
+ "storage_bytes": {
+  "pred": 259658819,
+  "models": 284475172,
+  "sets": 429725
+ },
+ "n_pred_files": 24,
+ "complete": true,
+ "runtime_s_this_session": 106708.1
+}

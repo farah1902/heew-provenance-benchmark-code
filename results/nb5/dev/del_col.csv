@@ -1,0 +1,93 @@
+fold,eval_year,variable,version,status,buildings,cells,cells_zero,buildings_positive,cells_positive,buildings_with_series_in_version,part,model,horizon,period,series,median,mean
+dev,2017.0,E,V0,no E_del_col cells,0.0,0,0.0,0.0,0.0,0.0,coverage,,,,,,
+dev,2017.0,E,V1,no E_del_col cells,0.0,0,0.0,0.0,0.0,0.0,coverage,,,,,,
+dev,2017.0,E,V2,no E_del_col cells,0.0,0,0.0,0.0,0.0,0.0,coverage,,,,,,
+dev,2017.0,E,V3,no E_del_col cells,0.0,0,0.0,0.0,0.0,0.0,coverage,,,,,,
+dev,2017.0,C,V0,"no series, not forecastable",11.0,96360,96360.0,0.0,0.0,0.0,coverage,,,,,,
+dev,2017.0,C,V1,series present; accuracy on raw > 0 cells,11.0,96360,96360.0,0.0,0.0,11.0,coverage,,,,,,
+dev,2017.0,C,V2,series present; accuracy on raw > 0 cells,11.0,96360,96360.0,0.0,0.0,11.0,coverage,,,,,,
+dev,2017.0,C,V3,series present; accuracy on raw > 0 cells,11.0,96360,96360.0,0.0,0.0,11.0,coverage,,,,,,
+dev,2017.0,H,V0,"no series, not forecastable",19.0,166426,144743.0,9.0,21683.0,0.0,coverage,,,,,,
+dev,2017.0,H,V1,series present; accuracy on raw > 0 cells,19.0,166426,144743.0,9.0,21683.0,19.0,coverage,,,,,,
+dev,2017.0,H,V2,series present; accuracy on raw > 0 cells,19.0,166426,144743.0,9.0,21683.0,19.0,coverage,,,,,,
+dev,2017.0,H,V3,series present; accuracy on raw > 0 cells,19.0,166426,144743.0,9.0,21683.0,19.0,coverage,,,,,,
+dev,2017.0,PV,V0,no E_del_col cells,0.0,0,0.0,0.0,0.0,0.0,coverage,,,,,,
+dev,2017.0,PV,V1,no E_del_col cells,0.0,0,0.0,0.0,0.0,0.0,coverage,,,,,,
+dev,2017.0,PV,V2,no E_del_col cells,0.0,0,0.0,0.0,0.0,0.0,coverage,,,,,,
+dev,2017.0,PV,V3,no E_del_col cells,0.0,0,0.0,0.0,0.0,0.0,coverage,,,,,,
+,,C,V1,no positive cells,,0,,,,,"accuracy, raw > 0 cells",lgbm,da,2017,0.0,,
+,,C,V2,no positive cells,,0,,,,,"accuracy, raw > 0 cells",lgbm,da,2017,0.0,,
+,,C,V1,no positive cells,,0,,,,,"accuracy, raw > 0 cells",lgbm,h1,2017,0.0,,
+,,C,V2,no positive cells,,0,,,,,"accuracy, raw > 0 cells",lgbm,h1,2017,0.0,,
+,,E,V1,no cells,,0,,,,,"accuracy, raw > 0 cells",lgbm,da,2017,0.0,,
+,,E,V2,no cells,,0,,,,,"accuracy, raw > 0 cells",lgbm,da,2017,0.0,,
+,,E,V1,no cells,,0,,,,,"accuracy, raw > 0 cells",lgbm,h1,2017,0.0,,
+,,E,V2,no cells,,0,,,,,"accuracy, raw > 0 cells",lgbm,h1,2017,0.0,,
+,,H,V1,scored,,21683,,,,,"accuracy, raw > 0 cells",lgbm,da,2017,9.0,1.9302427847700951,7.3712754046992215
+,,H,V2,scored,,21683,,,,,"accuracy, raw > 0 cells",lgbm,da,2017,9.0,1.9294084271192895,7.375261330961152
+,,H,V1,scored,,21683,,,,,"accuracy, raw > 0 cells",lgbm,h1,2017,9.0,0.9222543611978988,5.997982784156211
+,,H,V2,scored,,21683,,,,,"accuracy, raw > 0 cells",lgbm,h1,2017,9.0,0.9168757317635979,6.05855082702277
+,,PV,V1,no cells,,0,,,,,"accuracy, raw > 0 cells",lgbm,da,2017,0.0,,
+,,PV,V2,no cells,,0,,,,,"accuracy, raw > 0 cells",lgbm,da,2017,0.0,,
+,,PV,V1,no cells,,0,,,,,"accuracy, raw > 0 cells",lgbm,h1,2017,0.0,,
+,,PV,V2,no cells,,0,,,,,"accuracy, raw > 0 cells",lgbm,h1,2017,0.0,,
+,,C,V1,no positive cells,,0,,,,,"accuracy, raw > 0 cells",naive_daily,da,2017,0.0,,
+,,C,V2,no positive cells,,0,,,,,"accuracy, raw > 0 cells",naive_daily,da,2017,0.0,,
+,,C,V1,no positive cells,,0,,,,,"accuracy, raw > 0 cells",naive_daily,h1,2017,0.0,,
+,,C,V2,no positive cells,,0,,,,,"accuracy, raw > 0 cells",naive_daily,h1,2017,0.0,,
+,,E,V1,no cells,,0,,,,,"accuracy, raw > 0 cells",naive_daily,da,2017,0.0,,
+,,E,V2,no cells,,0,,,,,"accuracy, raw > 0 cells",naive_daily,da,2017,0.0,,
+,,E,V1,no cells,,0,,,,,"accuracy, raw > 0 cells",naive_daily,h1,2017,0.0,,
+,,E,V2,no cells,,0,,,,,"accuracy, raw > 0 cells",naive_daily,h1,2017,0.0,,
+,,H,V1,scored,,21683,,,,,"accuracy, raw > 0 cells",naive_daily,da,2017,9.0,1.7132566610214846,6.347120242503731
+,,H,V2,scored,,21683,,,,,"accuracy, raw > 0 cells",naive_daily,da,2017,9.0,1.7132566610214846,6.347120242503731
+,,H,V1,scored,,21683,,,,,"accuracy, raw > 0 cells",naive_daily,h1,2017,9.0,1.7132566610214846,6.347120242503731
+,,H,V2,scored,,21683,,,,,"accuracy, raw > 0 cells",naive_daily,h1,2017,9.0,1.7132566610214846,6.347120242503731
+,,PV,V1,no cells,,0,,,,,"accuracy, raw > 0 cells",naive_daily,da,2017,0.0,,
+,,PV,V2,no cells,,0,,,,,"accuracy, raw > 0 cells",naive_daily,da,2017,0.0,,
+,,PV,V1,no cells,,0,,,,,"accuracy, raw > 0 cells",naive_daily,h1,2017,0.0,,
+,,PV,V2,no cells,,0,,,,,"accuracy, raw > 0 cells",naive_daily,h1,2017,0.0,,
+,,C,V1,no positive cells,,0,,,,,"accuracy, raw > 0 cells",naive_weekly,da,2017,0.0,,
+,,C,V2,no positive cells,,0,,,,,"accuracy, raw > 0 cells",naive_weekly,da,2017,0.0,,
+,,C,V1,no positive cells,,0,,,,,"accuracy, raw > 0 cells",naive_weekly,h1,2017,0.0,,
+,,C,V2,no positive cells,,0,,,,,"accuracy, raw > 0 cells",naive_weekly,h1,2017,0.0,,
+,,E,V1,no cells,,0,,,,,"accuracy, raw > 0 cells",naive_weekly,da,2017,0.0,,
+,,E,V2,no cells,,0,,,,,"accuracy, raw > 0 cells",naive_weekly,da,2017,0.0,,
+,,E,V1,no cells,,0,,,,,"accuracy, raw > 0 cells",naive_weekly,h1,2017,0.0,,
+,,E,V2,no cells,,0,,,,,"accuracy, raw > 0 cells",naive_weekly,h1,2017,0.0,,
+,,H,V1,scored,,21683,,,,,"accuracy, raw > 0 cells",naive_weekly,da,2017,9.0,2.8083807636313294,8.547869473118885
+,,H,V2,scored,,21683,,,,,"accuracy, raw > 0 cells",naive_weekly,da,2017,9.0,2.8083807636313294,8.547869473118885
+,,H,V1,scored,,21683,,,,,"accuracy, raw > 0 cells",naive_weekly,h1,2017,9.0,2.8083807636313294,8.547869473118885
+,,H,V2,scored,,21683,,,,,"accuracy, raw > 0 cells",naive_weekly,h1,2017,9.0,2.8083807636313294,8.547869473118885
+,,PV,V1,no cells,,0,,,,,"accuracy, raw > 0 cells",naive_weekly,da,2017,0.0,,
+,,PV,V2,no cells,,0,,,,,"accuracy, raw > 0 cells",naive_weekly,da,2017,0.0,,
+,,PV,V1,no cells,,0,,,,,"accuracy, raw > 0 cells",naive_weekly,h1,2017,0.0,,
+,,PV,V2,no cells,,0,,,,,"accuracy, raw > 0 cells",naive_weekly,h1,2017,0.0,,
+,,C,V1,no positive cells,,0,,,,,"accuracy, raw > 0 cells",nhits,da,2017,0.0,,
+,,C,V2,no positive cells,,0,,,,,"accuracy, raw > 0 cells",nhits,da,2017,0.0,,
+,,C,V1,no positive cells,,0,,,,,"accuracy, raw > 0 cells",nhits,h1,2017,0.0,,
+,,C,V2,no positive cells,,0,,,,,"accuracy, raw > 0 cells",nhits,h1,2017,0.0,,
+,,E,V1,no cells,,0,,,,,"accuracy, raw > 0 cells",nhits,da,2017,0.0,,
+,,E,V2,no cells,,0,,,,,"accuracy, raw > 0 cells",nhits,da,2017,0.0,,
+,,E,V1,no cells,,0,,,,,"accuracy, raw > 0 cells",nhits,h1,2017,0.0,,
+,,E,V2,no cells,,0,,,,,"accuracy, raw > 0 cells",nhits,h1,2017,0.0,,
+,,C,V1,no positive cells,,0,,,,,"accuracy, raw > 0 cells",patchtst,da,2017,0.0,,
+,,C,V2,no positive cells,,0,,,,,"accuracy, raw > 0 cells",patchtst,da,2017,0.0,,
+,,E,V1,no cells,,0,,,,,"accuracy, raw > 0 cells",patchtst,da,2017,0.0,,
+,,E,V2,no cells,,0,,,,,"accuracy, raw > 0 cells",patchtst,da,2017,0.0,,
+,,C,V1,no positive cells,,0,,,,,"accuracy, raw > 0 cells",ridge,da,2017,0.0,,
+,,C,V2,no positive cells,,0,,,,,"accuracy, raw > 0 cells",ridge,da,2017,0.0,,
+,,C,V1,no positive cells,,0,,,,,"accuracy, raw > 0 cells",ridge,h1,2017,0.0,,
+,,C,V2,no positive cells,,0,,,,,"accuracy, raw > 0 cells",ridge,h1,2017,0.0,,
+,,E,V1,no cells,,0,,,,,"accuracy, raw > 0 cells",ridge,da,2017,0.0,,
+,,E,V2,no cells,,0,,,,,"accuracy, raw > 0 cells",ridge,da,2017,0.0,,
+,,E,V1,no cells,,0,,,,,"accuracy, raw > 0 cells",ridge,h1,2017,0.0,,
+,,E,V2,no cells,,0,,,,,"accuracy, raw > 0 cells",ridge,h1,2017,0.0,,
+,,H,V1,scored,,21683,,,,,"accuracy, raw > 0 cells",ridge,da,2017,9.0,2.057034696858866,6.120609393415055
+,,H,V2,scored,,21683,,,,,"accuracy, raw > 0 cells",ridge,da,2017,9.0,2.0516066633113654,6.119416899023254
+,,H,V1,scored,,21683,,,,,"accuracy, raw > 0 cells",ridge,h1,2017,9.0,1.3693911384294484,4.259613081631618
+,,H,V2,scored,,21683,,,,,"accuracy, raw > 0 cells",ridge,h1,2017,9.0,1.3872857764322455,4.262568139045318
+,,PV,V1,no cells,,0,,,,,"accuracy, raw > 0 cells",ridge,da,2017,0.0,,
+,,PV,V2,no cells,,0,,,,,"accuracy, raw > 0 cells",ridge,da,2017,0.0,,
+,,PV,V1,no cells,,0,,,,,"accuracy, raw > 0 cells",ridge,h1,2017,0.0,,
+,,PV,V2,no cells,,0,,,,,"accuracy, raw > 0 cells",ridge,h1,2017,0.0,,

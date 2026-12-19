@@ -1,0 +1,186 @@
+{
+ "C_A_s0_C0": {
+  "file": "C_A_s0_C0.npz",
+  "threads": 4,
+  "eligible_cells": 874744,
+  "pred_cells": 148086,
+  "injected_cells": 67500,
+  "sampled_eligible_cells": 87299,
+  "cleaner_s": 0.2,
+  "horizons": {
+   "h1": {
+    "models": {
+     "naive_daily": {
+      "exact": true,
+      "max_abs_diff": 0.0,
+      "finite_on_cells": true,
+      "nan_outside": true
+     },
+     "naive_weekly": {
+      "exact": true,
+      "max_abs_diff": 0.0,
+      "finite_on_cells": true,
+      "nan_outside": true
+     },
+     "ridge": {
+      "exact": true,
+      "max_abs_diff": 0.0,
+      "finite_on_cells": true,
+      "nan_outside": true
+     },
+     "lgbm_s0": {
+      "exact": true,
+      "max_abs_diff": 0.0,
+      "finite_on_cells": true,
+      "nan_outside": true
+     }
+    },
+    "times_subset": {
+     "naives_s": 0.47647600003983825,
+     "ridge_s": 14.491489199979696,
+     "lgbm_s": 41.76891099999193,
+     "lgbm_rows": 148086
+    },
+    "times_full_row": {
+     "naives_s": 0.5470983000122942,
+     "ridge_s": 14.390238800027873,
+     "lgbm_s": 269.7574857000145
+    }
+   },
+   "da": {
+    "models": {
+     "naive_daily": {
+      "exact": true,
+      "max_abs_diff": 0.0,
+      "finite_on_cells": true,
+      "nan_outside": true
+     },
+     "naive_weekly": {
+      "exact": true,
+      "max_abs_diff": 0.0,
+      "finite_on_cells": true,
+      "nan_outside": true
+     },
+     "ridge": {
+      "exact": true,
+      "max_abs_diff": 0.0,
+      "finite_on_cells": true,
+      "nan_outside": true
+     },
+     "lgbm_s0": {
+      "exact": true,
+      "max_abs_diff": 0.0,
+      "finite_on_cells": true,
+      "nan_outside": true
+     }
+    },
+    "times_subset": {
+     "naives_s": 0.4338319000089541,
+     "ridge_s": 15.79141730000265,
+     "lgbm_s": 47.80890030000592,
+     "lgbm_rows": 148086
+    },
+    "times_full_row": {
+     "naives_s": 0.49881729995831847,
+     "ridge_s": 15.40228290000232,
+     "lgbm_s": 328.90009739995
+    }
+   }
+  },
+  "subset_s": 120.8,
+  "full_row_s": 629.5,
+  "passed": true
+ },
+ "C_B_s0_C0": {
+  "file": "C_B_s0_C0.npz",
+  "threads": 4,
+  "eligible_cells": 1889660,
+  "pred_cells": 361294,
+  "injected_cells": 191456,
+  "sampled_eligible_cells": 188858,
+  "cleaner_s": 0.1,
+  "horizons": {
+   "h1": {
+    "models": {
+     "naive_daily": {
+      "exact": true,
+      "max_abs_diff": 0.0,
+      "finite_on_cells": true,
+      "nan_outside": true
+     },
+     "naive_weekly": {
+      "exact": true,
+      "max_abs_diff": 0.0,
+      "finite_on_cells": true,
+      "nan_outside": true
+     },
+     "ridge": {
+      "exact": true,
+      "max_abs_diff": 0.0,
+      "finite_on_cells": true,
+      "nan_outside": true
+     },
+     "lgbm_s0": {
+      "exact": true,
+      "max_abs_diff": 0.0,
+      "finite_on_cells": true,
+      "nan_outside": true
+     }
+    },
+    "times_subset": {
+     "naives_s": 0.6430542000452988,
+     "ridge_s": 23.666387500008568,
+     "lgbm_s": 95.54664490005234,
+     "lgbm_rows": 361294
+    },
+    "times_full_row": {
+     "naives_s": 0.6892143000150099,
+     "ridge_s": 27.27284829999553,
+     "lgbm_s": 619.6006541000097
+    }
+   },
+   "da": {
+    "models": {
+     "naive_daily": {
+      "exact": true,
+      "max_abs_diff": 0.0,
+      "finite_on_cells": true,
+      "nan_outside": true
+     },
+     "naive_weekly": {
+      "exact": true,
+      "max_abs_diff": 0.0,
+      "finite_on_cells": true,
+      "nan_outside": true
+     },
+     "ridge": {
+      "exact": true,
+      "max_abs_diff": 0.0,
+      "finite_on_cells": true,
+      "nan_outside": true
+     },
+     "lgbm_s0": {
+      "exact": true,
+      "max_abs_diff": 0.0,
+      "finite_on_cells": true,
+      "nan_outside": true
+     }
+    },
+    "times_subset": {
+     "naives_s": 0.9069216000498272,
+     "ridge_s": 23.44796660001157,
+     "lgbm_s": 103.62998739996692,
+     "lgbm_rows": 361294
+    },
+    "times_full_row": {
+     "naives_s": 0.763052600028459,
+     "ridge_s": 22.24178949999623,
+     "lgbm_s": 679.3427207000786
+    }
+   }
+  },
+  "subset_s": 247.8,
+  "full_row_s": 1349.9,
+  "passed": true
+ }
+}

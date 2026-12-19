@@ -1,0 +1,88 @@
+{
+ "decision": "D69",
+ "seed": 38,
+ "share": 0.1,
+ "order": "folds A, B; variables E, C, H, PV; levels building, aggregate; series sorted; years ascending; one default_rng(38)",
+ "files": {
+  "sample_dev_E_building.npz": {
+   "fold": "dev",
+   "variable": "E",
+   "level": "building",
+   "series": 139,
+   "hours": 8760,
+   "cells": 121764,
+   "share": 0.1,
+   "sha256": "05695344f1fac60b331eba0391518c97056929dde0e7a3663eb6c554e3254f74"
+  },
+  "sample_dev_E_aggregate.npz": {
+   "fold": "dev",
+   "variable": "E",
+   "level": "aggregate",
+   "series": 5,
+   "hours": 8760,
+   "cells": 4380,
+   "share": 0.1,
+   "sha256": "df0d97823c42aad37ca0e53d11f2a6b58ead36da783a07a793578fb9608ca45d"
+  },
+  "sample_dev_C_building.npz": {
+   "fold": "dev",
+   "variable": "C",
+   "level": "building",
+   "series": 96,
+   "hours": 8760,
+   "cells": 84096,
+   "share": 0.1,
+   "sha256": "ec45ab75139d0245ce368a10c62a7f1d36960a67d648f5a2323fea618e4371a3"
+  },
+  "sample_dev_C_aggregate.npz": {
+   "fold": "dev",
+   "variable": "C",
+   "level": "aggregate",
+   "series": 5,
+   "hours": 8760,
+   "cells": 4380,
+   "share": 0.1,
+   "sha256": "4d3ed20e0a38993520aea5797b5c79ea78c77e7a56c03b270dd30e5c959c33ca"
+  },
+  "sample_dev_H_building.npz": {
+   "fold": "dev",
+   "variable": "H",
+   "level": "building",
+   "series": 63,
+   "hours": 8760,
+   "cells": 55188,
+   "share": 0.1,
+   "sha256": "f1074dc69d1712aa211511494d01a2de905cea6c5f536b1a63a283d77ea8adcc"
+  },
+  "sample_dev_H_aggregate.npz": {
+   "fold": "dev",
+   "variable": "H",
+   "level": "aggregate",
+   "series": 2,
+   "hours": 8760,
+   "cells": 1752,
+   "share": 0.1,
+   "sha256": "5e507f1e89a67b1354efb58d9e9e657f493178f1982392d236ee385d1a21f808"
+  },
+  "sample_dev_PV_building.npz": {
+   "fold": "dev",
+   "variable": "PV",
+   "level": "building",
+   "series": 46,
+   "hours": 8760,
+   "cells": 40296,
+   "share": 0.1,
+   "sha256": "4c7a63fe19c7a31aa32942965333b5a8c3d954cbed8a65147d8d306694508590"
+  },
+  "sample_dev_PV_aggregate.npz": {
+   "fold": "dev",
+   "variable": "PV",
+   "level": "aggregate",
+   "series": 1,
+   "hours": 8760,
+   "cells": 876,
+   "share": 0.1,
+   "sha256": "971110d3655da689c9a3bd8418fbffba64fa1fded59aa5102f0074aedf2e5600"
+  }
+ }
+}

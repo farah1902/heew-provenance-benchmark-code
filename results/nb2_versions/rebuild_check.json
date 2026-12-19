@@ -1,0 +1,11 @@
+{
+ "archive": "HEEW-20250912.zip",
+ "archive_sha256_ok": true,
+ "csv_files_checked": 306,
+ "csv_files_not_matching_archive": [],
+ "manifest_archive_sha256_ok": true,
+ "arrays_compared": 102,
+ "arrays_differing": [],
+ "runtime_s": 309.1,
+ "rebuild_identical": true
+}

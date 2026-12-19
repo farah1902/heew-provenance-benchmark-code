@@ -1,0 +1,216 @@
+{
+ "notebook": "NB4_smoke (development fold)",
+ "python": "3.12.1",
+ "numpy": "1.26.4",
+ "pandas": "2.2.0",
+ "lightgbm": "4.6.0",
+ "archive_sha256": "6e206eec75566888b80e29cb254fd3214ac16b8675099c2f493a2dcab9032726",
+ "threads": 8,
+ "runtime_s": 23525.3,
+ "variable": "E",
+ "level": "building",
+ "horizon": "h1",
+ "versions": [
+  "V0",
+  "V1"
+ ],
+ "train_years": [
+  2014,
+  2016
+ ],
+ "validation_year": 2017,
+ "test_folds_used": [],
+ "buildings_scored": 139,
+ "buildings_out_of_scope": [
+  "BN018",
+  "BN043",
+  "BN068",
+  "BN075",
+  "BN122",
+  "BN123",
+  "BN124",
+  "BN142"
+ ],
+ "selected": {
+  "V0": 9,
+  "V1": 9
+ },
+ "dataset_build_s": {
+  "V0": 1.4,
+  "V1": 1.2
+ },
+ "runtime_per_fit": [
+  {
+   "version": "V0",
+   "seed": 0,
+   "config": 9,
+   "best_iteration": 2999,
+   "runtime_s": 496.3
+  },
+  {
+   "version": "V0",
+   "seed": 1,
+   "config": 9,
+   "best_iteration": 3000,
+   "runtime_s": 486.7
+  },
+  {
+   "version": "V0",
+   "seed": 2,
+   "config": 9,
+   "best_iteration": 3000,
+   "runtime_s": 492.9
+  },
+  {
+   "version": "V0",
+   "seed": 3,
+   "config": 9,
+   "best_iteration": 3000,
+   "runtime_s": 480.3
+  },
+  {
+   "version": "V0",
+   "seed": 4,
+   "config": 9,
+   "best_iteration": 3000,
+   "runtime_s": 494.0
+  },
+  {
+   "version": "V1",
+   "seed": 0,
+   "config": 9,
+   "best_iteration": 3000,
+   "runtime_s": 504.1
+  },
+  {
+   "version": "V1",
+   "seed": 1,
+   "config": 9,
+   "best_iteration": 3000,
+   "runtime_s": 484.1
+  },
+  {
+   "version": "V1",
+   "seed": 2,
+   "config": 9,
+   "best_iteration": 3000,
+   "runtime_s": 489.0
+  },
+  {
+   "version": "V1",
+   "seed": 3,
+   "config": 9,
+   "best_iteration": 3000,
+   "runtime_s": 481.4
+  },
+  {
+   "version": "V1",
+   "seed": 4,
+   "config": 9,
+   "best_iteration": 3000,
+   "runtime_s": 482.1
+  }
+ ],
+ "search_runtime_s": {
+  "V0": 6562.4,
+  "V1": 6818.4
+ },
+ "checks": {
+  "meas_truth_equals_published": true,
+  "scope_rows_have_scoring_scale": true,
+  "V0_no_feature_or_target_from_test_years": true,
+  "V1_no_feature_or_target_from_test_years": true,
+  "predictions_cover_2017_scope": true,
+  "no_prediction_outside_2017": true
+ },
+ "scores": [
+  {
+   "version": "V0",
+   "set": "E_all",
+   "series": 139,
+   "cells": 1217640,
+   "MASE_mean": 0.41239013637206084,
+   "MASE_sd": 0.0007489041725744154,
+   "MASE_median_mean": 0.3931884843275224,
+   "pooled_mean": 0.4123901363720609,
+   "pooled_sd": 0.0007489041725743758
+  },
+  {
+   "version": "V0",
+   "set": "E_del",
+   "series": 0,
+   "cells": 0,
+   "MASE_mean": NaN,
+   "MASE_sd": NaN,
+   "MASE_median_mean": NaN,
+   "pooled_mean": NaN,
+   "pooled_sd": NaN
+  },
+  {
+   "version": "V0",
+   "set": "E_meas",
+   "series": 139,
+   "cells": 1209881,
+   "MASE_mean": 0.40843770750128694,
+   "MASE_sd": 0.0007761429091983261,
+   "MASE_median_mean": 0.3909867357675795,
+   "pooled_mean": 0.40746400204573463,
+   "pooled_sd": 0.0007879853525396164
+  },
+  {
+   "version": "V0",
+   "set": "E_rep",
+   "series": 7,
+   "cells": 1572,
+   "MASE_mean": 71.23960874594925,
+   "MASE_sd": 0.18829051852639636,
+   "MASE_median_mean": 20.32632170760832,
+   "pooled_mean": 167.56108202048728,
+   "pooled_sd": 0.03763286045090336
+  },
+  {
+   "version": "V1",
+   "set": "E_all",
+   "series": 139,
+   "cells": 1217640,
+   "MASE_mean": 0.618561325783639,
+   "MASE_sd": 0.0005559404528256254,
+   "MASE_median_mean": 0.39369695037939845,
+   "pooled_mean": 0.618561325783639,
+   "pooled_sd": 0.0005559404528256683
+  },
+  {
+   "version": "V1",
+   "set": "E_del",
+   "series": 0,
+   "cells": 0,
+   "MASE_mean": NaN,
+   "MASE_sd": NaN,
+   "MASE_median_mean": NaN,
+   "pooled_mean": NaN,
+   "pooled_sd": NaN
+  },
+  {
+   "version": "V1",
+   "set": "E_meas",
+   "series": 139,
+   "cells": 1209881,
+   "MASE_mean": 0.41875210240680544,
+   "MASE_sd": 0.00019967884531863799,
+   "MASE_median_mean": 0.3873833833474986,
+   "pooled_mean": 0.4167657728107154,
+   "pooled_sd": 0.00020343087777784045
+  },
+  {
+   "version": "V1",
+   "set": "E_rep",
+   "series": 7,
+   "cells": 1572,
+   "MASE_mean": 22.65161998977087,
+   "MASE_sd": 0.21262858461344353,
+   "MASE_median_mean": 7.562074985745096,
+   "pooled_mean": 44.10118186605369,
+   "pooled_sd": 0.4183250112191943
+  }
+ ]
+}

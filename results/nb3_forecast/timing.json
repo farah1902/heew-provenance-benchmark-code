@@ -1,0 +1,118 @@
+{
+ "decision": "D61",
+ "measured": {
+  "unit": "seed 0, C-lin, E, fold A, h1, LightGBM seed 0",
+  "threads": 8,
+  "mask_s": 1.2,
+  "unit_setup_s": 1.2,
+  "cleaner_s": 0.3,
+  "v2_reproduced": true,
+  "v2": {
+   "build_s": 2.7771205000171904,
+   "predict_s": 189.42286829999648,
+   "rows": 1147348,
+   "rows_all": 2505360,
+   "rounds": 3000
+  },
+  "cleaner_input": {
+   "build_s": 2.1005876999988686,
+   "predict_s": 164.29684719999204,
+   "rows": 1147348,
+   "rows_all": 2505360,
+   "rounds": 3000
+  },
+  "predict_s_per_row": 0.00014319704849792046,
+  "build_s_per_row": 8.384374700637308e-07
+ },
+ "projection": {
+  "units": [
+   {
+    "variable": "E",
+    "fold": "A",
+    "horizon": "h1",
+    "series": 143,
+    "rows_all": 2505360,
+    "eligible_rows": 1147348,
+    "rounds": 3000,
+    "s_per_input": 166.3974348999909
+   },
+   {
+    "variable": "E",
+    "fold": "A",
+    "horizon": "da",
+    "series": 143,
+    "rows_all": 2505360,
+    "eligible_rows": 1147348,
+    "rounds": 3000,
+    "s_per_input": 166.3974348999909
+   },
+   {
+    "variable": "E",
+    "fold": "B",
+    "horizon": "h1",
+    "series": 146,
+    "rows_all": 3840384,
+    "eligible_rows": 359581,
+    "rounds": 3000,
+    "s_per_input": 54.71085974096397
+   },
+   {
+    "variable": "E",
+    "fold": "B",
+    "horizon": "da",
+    "series": 146,
+    "rows_all": 3840384,
+    "eligible_rows": 359581,
+    "rounds": 3000,
+    "s_per_input": 54.71085974096397
+   },
+   {
+    "variable": "C",
+    "fold": "A",
+    "horizon": "h1",
+    "series": 99,
+    "rows_all": 1734480,
+    "eligible_rows": 874744,
+    "rounds": 3000,
+    "s_per_input": 126.71501201434107
+   },
+   {
+    "variable": "C",
+    "fold": "A",
+    "horizon": "da",
+    "series": 99,
+    "rows_all": 1734480,
+    "eligible_rows": 874744,
+    "rounds": 3000,
+    "s_per_input": 126.71501201434107
+   },
+   {
+    "variable": "C",
+    "fold": "B",
+    "horizon": "h1",
+    "series": 101,
+    "rows_all": 2656704,
+    "eligible_rows": 1889660,
+    "rounds": 3000,
+    "s_per_input": 272.8212148450486
+   },
+   {
+    "variable": "C",
+    "fold": "B",
+    "horizon": "da",
+    "series": 101,
+    "rows_all": 2656704,
+    "eligible_rows": 1889660,
+    "rounds": 3000,
+    "s_per_input": 272.8212148450486
+   }
+  ],
+  "inputs_per_unit": 52,
+  "lightgbm_cpu_h": 17.93,
+  "basis": "measured per-row build and prediction times of the timed unit; prediction time scaled by each unit's eligible rows and its round count; 10 seeds x 5 cleaners + the no-injection reference + the V2 reproduction"
+ },
+ "machine": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+ "python": "3.12.1",
+ "runtime_s": 370.7,
+ "scored": false
+}

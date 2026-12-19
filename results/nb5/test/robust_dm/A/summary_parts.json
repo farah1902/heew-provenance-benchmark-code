@@ -1,0 +1,61 @@
+{
+ "tool": "tools/nb5_analysis.py",
+ "fold": "A",
+ "label": "test fold A",
+ "periods": [
+  "2018",
+  "2019",
+  "fold"
+ ],
+ "train_years": [
+  2014,
+  2017
+ ],
+ "parts": [
+  "dm",
+  "tau",
+  "versions"
+ ],
+ "boot": 1000,
+ "boot_block_h": 168,
+ "boot_seed": 64,
+ "dm_lag": "nw",
+ "ratio_groups": "fill-method",
+ "dm_boot_check": 0.02,
+ "out": "results\\nb5\\test\\robust_dm\\A",
+ "prediction_files": 364,
+ "models": [
+  "lgbm",
+  "naive_daily",
+  "naive_weekly",
+  "nhits",
+  "patchtst",
+  "ridge"
+ ],
+ "runtime_s": 276.1,
+ "runtime_s_per_group": {
+  "E_building_h1": 106.1,
+  "E_aggregate_h1": 4.6,
+  "C_building_h1": 90.7,
+  "C_aggregate_h1": 4.5,
+  "H_building_h1": 28.8,
+  "H_aggregate_h1": 2.8,
+  "PV_building_h1": 28.2,
+  "PV_aggregate_h1": 2.3
+ },
+ "python": "3.12.1",
+ "numpy": "1.26.4",
+ "pandas": "2.2.0",
+ "unlabelled_filled_cells": {},
+ "outputs": [
+  "dm.csv.gz",
+  "dm_boot_check.csv",
+  "dm_summary.csv",
+  "tables.md",
+  "tau.csv",
+  "tau_series.csv.gz",
+  "version_tests.csv",
+  "wilcoxon_pairs.csv"
+ ],
+ "overlap_dev": null
+}

@@ -1,0 +1,5 @@
+variable,filled_cells,filled_by_neighbour_pair,filled_by_random_draw,random_draw_pct_of_filled,theta0_columns_with_positive_raw,deleted_cells,deleted_positive_cells,deleted_positive_by_zero_column_rule,deleted_positive_by_random_draw_of_minus1,random_draws_that_wrote_minus1,columns_with_random_minus1,deleted_files
+Electricity,49932,26017,23915,47.89513738684611,0,31,31,0,31,777,4,2
+PV,16228,10245,5983,36.86837564702982,0,0,0,0,0,0,0,0
+Cooling,81068,51067,30001,37.00720382888439,13,873172,142974,137341,5633,5874,8,17
+Heat,57897,36828,21069,36.39048655370745,20,1971691,151738,151738,0,0,0,25

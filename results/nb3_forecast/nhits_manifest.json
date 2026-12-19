@@ -1,0 +1,3756 @@
+{
+ "decision": "D61 item 4 (N-HiTS seed 0), D64: predictions before D60, no score",
+ "scored": false,
+ "files_found": 152,
+ "files_expected": 208,
+ "complete": false,
+ "gates": {
+  "E_A_h1": {
+   "exact": true,
+   "max_abs_over_own": 0.0,
+   "max_rel": 0.0,
+   "same_nan": true,
+   "passed": true
+  },
+  "E_A_da": {
+   "exact": true,
+   "max_abs_over_own": 0.0,
+   "max_rel": 0.0,
+   "same_nan": true,
+   "passed": true
+  },
+  "E_B_h1": {
+   "exact": true,
+   "max_abs_over_own": 0.0,
+   "max_rel": 0.0,
+   "same_nan": true,
+   "passed": true
+  },
+  "E_B_da": {
+   "exact": true,
+   "max_abs_over_own": 0.0,
+   "max_rel": 0.0,
+   "same_nan": true,
+   "passed": true
+  },
+  "C_A_h1": {
+   "exact": true,
+   "max_abs_over_own": 0.0,
+   "max_rel": 0.0,
+   "same_nan": true,
+   "passed": true
+  },
+  "C_A_da": {
+   "exact": true,
+   "max_abs_over_own": 0.0,
+   "max_rel": 0.0,
+   "same_nan": true,
+   "passed": true
+  }
+ },
+ "gates_passed": true,
+ "gates_exact": true,
+ "d61_cpu_input_hash": {
+  "matched": 84,
+  "pending": 68
+ },
+ "gpu_h": 0.8999557329555563,
+ "storage_bytes": 852483270,
+ "layout": "data/interim/nb3_forecast/pred_nhits/<k>_<fold>_<input>.npz: h1__nhits_s0, da__nhits_s0, float32 kW at the unit's eligible test-year cells (the order of data/interim/nb3_forecast/cells/<k>_<fold>.npz)",
+ "files": {
+  "E_A_V2": {
+   "input_hash": "850fcda8b2ff1018",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7998315,
+   "sha256": "7f945203ba7e5b34188fe699d4ec2162ef25a8e65653644ff1ed14c26ff1ceea",
+   "input_s": 0.25605258500002037,
+   "times": {
+    "h1": {
+     "frame_s": 3.390954813999997,
+     "predict_s": 18.00826903199993
+    },
+    "da": {
+     "frame_s": 0.26689791199987667,
+     "predict_s": 3.169080464999979
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 19:55:01",
+   "gate": {
+    "h1": {
+     "exact": true,
+     "max_abs_over_own": 0.0,
+     "max_rel": 0.0,
+     "same_nan": true,
+     "passed": true
+    },
+    "da": {
+     "exact": true,
+     "max_abs_over_own": 0.0,
+     "max_rel": 0.0,
+     "same_nan": true,
+     "passed": true
+    }
+   }
+  },
+  "E_B_V2": {
+   "input_hash": "a503fcdd631de0f2",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527563,
+   "sha256": "fe8aba48a9d90117e845e24a5922a92f0bc01e2629fef41e077917264b4cf5ab",
+   "input_s": 0.40292603700072505,
+   "times": {
+    "h1": {
+     "frame_s": 4.502161772999898,
+     "predict_s": 22.13532263199886
+    },
+    "da": {
+     "frame_s": 0.7714790419995552,
+     "predict_s": 4.655092020000666
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 23:25:29",
+   "gate": {
+    "h1": {
+     "exact": true,
+     "max_abs_over_own": 0.0,
+     "max_rel": 0.0,
+     "same_nan": true,
+     "passed": true
+    },
+    "da": {
+     "exact": true,
+     "max_abs_over_own": 0.0,
+     "max_rel": 0.0,
+     "same_nan": true,
+     "passed": true
+    }
+   }
+  },
+  "E_A_ref": {
+   "input_hash": "b5a2176d48c19e03",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7998334,
+   "sha256": "92c6605eb36e55300863d9dd645b8591a517f0eb43c26c5197925594f8b93ba6",
+   "input_s": 0.7870617739999943,
+   "times": {
+    "h1": {
+     "frame_s": 0.2969168960000843,
+     "predict_s": 12.792930869999964
+    },
+    "da": {
+     "frame_s": 0.2518948409999666,
+     "predict_s": 3.2413884009999947
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 19:55:19",
+   "gate": null
+  },
+  "E_B_ref": {
+   "input_hash": "2d703b7f858cff6c",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527563,
+   "sha256": "fe8aba48a9d90117e845e24a5922a92f0bc01e2629fef41e077917264b4cf5ab",
+   "input_s": 0.7952493989996583,
+   "times": {
+    "h1": {
+     "frame_s": 0.4795712929990259,
+     "predict_s": 19.343251430000237
+    },
+    "da": {
+     "frame_s": 0.744171139998798,
+     "predict_s": 7.264219846998458
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 23:25:58",
+   "gate": null
+  },
+  "E_A_s0_C0": {
+   "input_hash": "b7b693a56b294b38",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8008513,
+   "sha256": "39ef2ef13212da22ab9af991d866ebae97c826698c07c0f13f69101383beb145",
+   "input_s": 0.3775606029998926,
+   "times": {
+    "h1": {
+     "frame_s": 0.3412485060000563,
+     "predict_s": 13.45709068699989
+    },
+    "da": {
+     "frame_s": 0.3588969309998902,
+     "predict_s": 4.117516329999944
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 19:55:39",
+   "gate": null
+  },
+  "E_B_s0_C0": {
+   "input_hash": "0e22916ef775ea28",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528790,
+   "sha256": "fae0f4b093db43b719df680425f313278fa34ded396844b8de0f17c6337b170f",
+   "input_s": 0.4872986939990369,
+   "times": {
+    "h1": {
+     "frame_s": 0.5479247430012038,
+     "predict_s": 20.026938027000142
+    },
+    "da": {
+     "frame_s": 0.6177442170010181,
+     "predict_s": 6.7768140680000215
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 23:26:26",
+   "gate": null
+  },
+  "E_A_s0_C-lin": {
+   "input_hash": "3b6b5e6fbabb9f55",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8006948,
+   "sha256": "a94592e821ea663f3aed642fbf51751e07130f2cd95187d3f278e90fb78481a2",
+   "input_s": 0.5381303059998572,
+   "times": {
+    "h1": {
+     "frame_s": 0.5686288200001854,
+     "predict_s": 13.421704442000191
+    },
+    "da": {
+     "frame_s": 0.5709244559998297,
+     "predict_s": 3.979460085000028
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 19:55:58",
+   "gate": null
+  },
+  "E_B_s0_C-lin": {
+   "input_hash": "8ffb6bf55e2124e4",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528789,
+   "sha256": "11e64dd96145691ca56601a2b0827dfe29bf340751b8b02568b45390701c2ff8",
+   "input_s": 0.45059378299993114,
+   "times": {
+    "h1": {
+     "frame_s": 0.5353906300006201,
+     "predict_s": 19.377906769999754
+    },
+    "da": {
+     "frame_s": 0.5728626319996692,
+     "predict_s": 4.986543068000174
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 23:26:53",
+   "gate": null
+  },
+  "E_A_s0_C-snaive": {
+   "input_hash": "3d7f5366cce5fc1b",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7998689,
+   "sha256": "ee53196c66d352846edcf949c809273ed1687697f701e135c778a0b333fdbc95",
+   "input_s": 0.3500242430000071,
+   "times": {
+    "h1": {
+     "frame_s": 0.08485873400013588,
+     "predict_s": 13.048072120999905
+    },
+    "da": {
+     "frame_s": 0.08939425099993059,
+     "predict_s": 3.2312388160000864
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 19:56:15",
+   "gate": null
+  },
+  "E_B_s0_C-snaive": {
+   "input_hash": "9533feb0a14a47de",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528125,
+   "sha256": "90541fa66799d065bdd1b34e6c8a945e45f0f97ed3dd00f67f7928ca63f0d7cd",
+   "input_s": 0.6934247469998809,
+   "times": {
+    "h1": {
+     "frame_s": 0.18901792100041348,
+     "predict_s": 20.081890690000364
+    },
+    "da": {
+     "frame_s": 0.16977247599970724,
+     "predict_s": 4.585446740000407
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 23:27:19",
+   "gate": null
+  },
+  "E_A_s0_C-HEEW": {
+   "input_hash": "1a08b03d4549e8a8",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7995236,
+   "sha256": "6197adbb3977badc27145d94f85bcab119171269732ef836a81d473a9763b177",
+   "input_s": 0.4269072590000178,
+   "times": {
+    "h1": {
+     "frame_s": 0.2679854380000961,
+     "predict_s": 13.178216598000063
+    },
+    "da": {
+     "frame_s": 0.26755897399993955,
+     "predict_s": 3.571028942000112
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 19:56:34",
+   "gate": null
+  },
+  "E_B_s0_C-HEEW": {
+   "input_hash": "5e96b834e2ca6fd6",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527006,
+   "sha256": "03cacf7dce13f5f5742667263efe8d6a79b1ba71b3293e735474e74022e875f0",
+   "input_s": 0.7369778539996332,
+   "times": {
+    "h1": {
+     "frame_s": 0.6776751830002468,
+     "predict_s": 22.218069528998967
+    },
+    "da": {
+     "frame_s": 0.3987313260004157,
+     "predict_s": 5.254773603001013
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 23:27:48",
+   "gate": null
+  },
+  "E_A_s0_C-BDG2": {
+   "input_hash": "ab9b690abd03e1eb",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8007968,
+   "sha256": "686edf30a70c7ced02b78554d6072856ade0d436d8ac111062e1625fbd48a3f8",
+   "input_s": 0.34798846199987565,
+   "times": {
+    "h1": {
+     "frame_s": 0.35670732099993074,
+     "predict_s": 14.036661887000037
+    },
+    "da": {
+     "frame_s": 0.35072227000000566,
+     "predict_s": 3.7057614049999756
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 19:56:53",
+   "gate": null
+  },
+  "E_B_s0_C-BDG2": {
+   "input_hash": "0d3f5157b2604613",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528563,
+   "sha256": "03cc788c4d0cc066d5c51d7edb9b9e93de01a5a6bee502fcd15e56d5f0573ac2",
+   "input_s": 0.8290614930001539,
+   "times": {
+    "h1": {
+     "frame_s": 2.5125349169998117,
+     "predict_s": 22.201680798000325
+    },
+    "da": {
+     "frame_s": 0.6620942609997655,
+     "predict_s": 4.856345895999766
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 00:25:24",
+   "gate": null
+  },
+  "E_A_s1_C0": {
+   "input_hash": "9cbf39d73e667b09",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8010008,
+   "sha256": "c63717d9d6ef01452379d446f762bea65644cb5e12af0651f21e2ff8b12990aa",
+   "input_s": 0.457985989000008,
+   "times": {
+    "h1": {
+     "frame_s": 0.33933335599999737,
+     "predict_s": 13.079297092999923
+    },
+    "da": {
+     "frame_s": 0.5902739820000988,
+     "predict_s": 2.9544909389999248
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 19:57:11",
+   "gate": null
+  },
+  "E_B_s1_C0": {
+   "input_hash": "e3df97047424bad1",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528660,
+   "sha256": "31aeffde81af0c4c48fdd5bc173b6d5950666147541eaa97a94c2de4ab734ca3",
+   "input_s": 0.4693646829996396,
+   "times": {
+    "h1": {
+     "frame_s": 0.8728577319998294,
+     "predict_s": 21.972752998000033
+    },
+    "da": {
+     "frame_s": 0.5507684670001254,
+     "predict_s": 5.010059803999866
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 00:25:53",
+   "gate": null
+  },
+  "E_A_s1_C-lin": {
+   "input_hash": "6cb9d4d93036d8ec",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8003902,
+   "sha256": "34f394c35fde2268cc3a131337b5b639c70ebee2e09410601557edba7ee8b454",
+   "input_s": 0.3261883579998539,
+   "times": {
+    "h1": {
+     "frame_s": 0.35541167800010953,
+     "predict_s": 13.253754868999977
+    },
+    "da": {
+     "frame_s": 0.3317149030001474,
+     "predict_s": 2.699019003000103
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 19:57:28",
+   "gate": null
+  },
+  "E_B_s1_C-lin": {
+   "input_hash": "edf9dd4457b265ba",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528573,
+   "sha256": "b0a8ecaf090111c8ae694269522d9403fa8faf78692fa77aa481741fca203cc2",
+   "input_s": 0.47137137400022766,
+   "times": {
+    "h1": {
+     "frame_s": 0.6161307669999587,
+     "predict_s": 22.574226740000086
+    },
+    "da": {
+     "frame_s": 0.5458179560000644,
+     "predict_s": 4.93315639299999
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 00:26:22",
+   "gate": null
+  },
+  "E_A_s1_C-snaive": {
+   "input_hash": "ea19f1b75aaa1acc",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7998180,
+   "sha256": "407a526779373282fa3ee970ae6bf37707b4779d2da3c3ae1cd9972bf64135a1",
+   "input_s": 0.38687304499990205,
+   "times": {
+    "h1": {
+     "frame_s": 0.08889925200014659,
+     "predict_s": 13.329142854999873
+    },
+    "da": {
+     "frame_s": 0.07814782300010847,
+     "predict_s": 2.730373818000089
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 19:57:46",
+   "gate": null
+  },
+  "E_B_s1_C-snaive": {
+   "input_hash": "5398af414354a365",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527638,
+   "sha256": "e4b7ce3a33423d9c9ec9d23920b2f02e5f72fd3a156d9111bd63520bc0a66e8c",
+   "input_s": 0.4680216209999344,
+   "times": {
+    "h1": {
+     "frame_s": 0.1727472200000193,
+     "predict_s": 23.00951702300017
+    },
+    "da": {
+     "frame_s": 0.16937009299999772,
+     "predict_s": 5.019217346999994
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 00:26:51",
+   "gate": null
+  },
+  "E_A_s1_C-HEEW": {
+   "input_hash": "cc92066722a2fcf3",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7996006,
+   "sha256": "934a1ee644ce29e208e3ad052745df08143b52b60c957700ec72fc7afdb8b9bf",
+   "input_s": 0.35662592199992105,
+   "times": {
+    "h1": {
+     "frame_s": 0.24602841399996578,
+     "predict_s": 13.783604335000064
+    },
+    "da": {
+     "frame_s": 0.2391817190000438,
+     "predict_s": 3.269037901000047
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 19:58:04",
+   "gate": null
+  },
+  "E_B_s1_C-HEEW": {
+   "input_hash": "4ceab7f45f4da2df",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527101,
+   "sha256": "1d7709fd41a7a3cca771f596802d254aa1401b6599bd2c8423080c6734b48f9b",
+   "input_s": 0.5020294079999985,
+   "times": {
+    "h1": {
+     "frame_s": 0.4244505940000636,
+     "predict_s": 23.879935088000366
+    },
+    "da": {
+     "frame_s": 0.41601689599974634,
+     "predict_s": 5.860114975000215
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 00:27:22",
+   "gate": null
+  },
+  "E_A_s1_C-BDG2": {
+   "input_hash": "5b7a7ac5ec1fac76",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8009560,
+   "sha256": "552684eb3be003e5ad73aa4358c16a38d05157cc235140ae0952cbdc23664eba",
+   "input_s": 0.5292565350000586,
+   "times": {
+    "h1": {
+     "frame_s": 0.5785766159999639,
+     "predict_s": 14.092635667999957
+    },
+    "da": {
+     "frame_s": 0.7245539709999775,
+     "predict_s": 3.7757361510000464
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 19:58:24",
+   "gate": null
+  },
+  "E_B_s1_C-BDG2": {
+   "input_hash": "66e9fe9956306cbf",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528329,
+   "sha256": "6f6c68b21594ac501972c2008d7f622beadc3658d9a5e596d31ae644489b3178",
+   "input_s": 1.8815066590000242,
+   "times": {
+    "h1": {
+     "frame_s": 6.0364425550001215,
+     "predict_s": 23.249371292999967
+    },
+    "da": {
+     "frame_s": 0.5873123670003224,
+     "predict_s": 4.21052384099994
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 00:29:09",
+   "gate": null
+  },
+  "E_A_s2_C0": {
+   "input_hash": "6222377b9a50e383",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8007256,
+   "sha256": "9255db44409950ee172e37cd909ec96268cdd6047fa1a2d4e30415dd9c8a786a",
+   "input_s": 0.4548435199999403,
+   "times": {
+    "h1": {
+     "frame_s": 0.3297650500001055,
+     "predict_s": 13.80452474699996
+    },
+    "da": {
+     "frame_s": 0.3834118719998969,
+     "predict_s": 4.514143390000072
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 19:58:44",
+   "gate": null
+  },
+  "E_B_s2_C0": {
+   "input_hash": "09ab1384ec39557f",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528621,
+   "sha256": "2067a7d6c5547dda1b8de28c60bd4202df8989dc0ad5f2f0185220cc6823eba5",
+   "input_s": 0.6600986210000883,
+   "times": {
+    "h1": {
+     "frame_s": 0.8804067729997769,
+     "predict_s": 23.258198126000025
+    },
+    "da": {
+     "frame_s": 0.5775567290002073,
+     "predict_s": 5.234068964000016
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 00:29:40",
+   "gate": null
+  },
+  "E_A_s2_C-lin": {
+   "input_hash": "8c7d1d5cd9779e14",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8005279,
+   "sha256": "8af0517851b3d2e4bf8d83671e5dfbec51e9d043ed3cda8d79d395a93880a03a",
+   "input_s": 0.7660553979999349,
+   "times": {
+    "h1": {
+     "frame_s": 1.6506026900001416,
+     "predict_s": 17.283950755999967
+    },
+    "da": {
+     "frame_s": 0.357878835000065,
+     "predict_s": 3.134740748000013
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:00:28",
+   "gate": null
+  },
+  "E_B_s2_C-lin": {
+   "input_hash": "aad1085f7dfe5a31",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528817,
+   "sha256": "8f905f87179e30e22cd93d9052eb841105a11070b539544879682473fdcc05a2",
+   "input_s": 1.446661640000002,
+   "times": {
+    "h1": {
+     "frame_s": 0.9347592829999485,
+     "predict_s": 23.06404252199991
+    },
+    "da": {
+     "frame_s": 0.5932040500001676,
+     "predict_s": 6.266624857000352
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 00:30:13",
+   "gate": null
+  },
+  "E_A_s2_C-snaive": {
+   "input_hash": "cc86e75109dad8d7",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7998131,
+   "sha256": "63974b77bedb5a2c01afae8d18566fbb92774c23d92db6b59476848f53f932d7",
+   "input_s": 0.53949693200002,
+   "times": {
+    "h1": {
+     "frame_s": 0.09296326499998031,
+     "predict_s": 13.875372526999854
+    },
+    "da": {
+     "frame_s": 0.08399644399992212,
+     "predict_s": 3.800973910000039
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:00:47",
+   "gate": null
+  },
+  "E_B_s2_C-snaive": {
+   "input_hash": "23653f76870c28d9",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528015,
+   "sha256": "a3fada044cebf7ab108421dbdd23c5b9ccfa1cfd1f0a1b0c476368dd3f60caa7",
+   "input_s": 0.5445362000000387,
+   "times": {
+    "h1": {
+     "frame_s": 0.1947068589997798,
+     "predict_s": 22.67855538699996
+    },
+    "da": {
+     "frame_s": 0.16268587500007925,
+     "predict_s": 6.824627687999964
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 00:30:43",
+   "gate": null
+  },
+  "E_A_s2_C-HEEW": {
+   "input_hash": "52f16a3180da4518",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7994083,
+   "sha256": "e51c434d27a42790e007069a87c92224768523be7521a21870927eab48a15b55",
+   "input_s": 0.3308924020000177,
+   "times": {
+    "h1": {
+     "frame_s": 0.2517419900000277,
+     "predict_s": 13.477787526999919
+    },
+    "da": {
+     "frame_s": 0.25195059899988337,
+     "predict_s": 3.072433741000168
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:01:05",
+   "gate": null
+  },
+  "E_B_s2_C-HEEW": {
+   "input_hash": "e2052ca330c2d6a9",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527529,
+   "sha256": "dbcf7676c166b91ff7dc242c81dc03456564a7abd8e767df1d883765960e21f7",
+   "input_s": 0.4867657899999358,
+   "times": {
+    "h1": {
+     "frame_s": 0.4056628439998349,
+     "predict_s": 21.924020800000108
+    },
+    "da": {
+     "frame_s": 0.6258709019998605,
+     "predict_s": 5.699284601999807
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 00:31:13",
+   "gate": null
+  },
+  "E_A_s2_C-BDG2": {
+   "input_hash": "c6b3cf179a51130a",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8007126,
+   "sha256": "e8f8340d2db87b723ff79481f61cd64b925f1c7aae2e14b43708a481d37c8ee8",
+   "input_s": 0.3643132979998427,
+   "times": {
+    "h1": {
+     "frame_s": 0.3462595789999341,
+     "predict_s": 13.343531544000143
+    },
+    "da": {
+     "frame_s": 0.33891954099999566,
+     "predict_s": 2.7433583540000654
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:01:22",
+   "gate": null
+  },
+  "E_B_s2_C-BDG2": {
+   "input_hash": "c4e7b94486679a31",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528321,
+   "sha256": "39e8bb56e771b791c18532e8f56b81943bced4e4829c83cf39019073a89dd35d",
+   "input_s": 0.4551110690003952,
+   "times": {
+    "h1": {
+     "frame_s": 0.6040269420000186,
+     "predict_s": 22.163381425999887
+    },
+    "da": {
+     "frame_s": 0.9106986290003078,
+     "predict_s": 6.248278302000017
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 00:31:43",
+   "gate": null
+  },
+  "E_A_s3_C0": {
+   "input_hash": "9f4fd4155e5d0f3b",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8004990,
+   "sha256": "2f8e73a62b1063f32e09b6bb8ceb9db33c1fdf9309fbd08e723bd42afaf4df30",
+   "input_s": 0.32988287900002433,
+   "times": {
+    "h1": {
+     "frame_s": 0.35058105899997827,
+     "predict_s": 13.460260908999999
+    },
+    "da": {
+     "frame_s": 0.3529428609999741,
+     "predict_s": 3.1100419730000795
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:01:40",
+   "gate": null
+  },
+  "E_B_s3_C0": {
+   "input_hash": "4e57f79752cb0a96",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528838,
+   "sha256": "8ac28add62741bf7a342a268cec84be77f16275e4fbd10c2f3ed0bd40b6623a1",
+   "input_s": 0.4446103319996837,
+   "times": {
+    "h1": {
+     "frame_s": 1.161949008999727,
+     "predict_s": 22.9213098109999
+    },
+    "da": {
+     "frame_s": 0.8983927230001427,
+     "predict_s": 5.570501482000054
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 00:32:14",
+   "gate": null
+  },
+  "E_A_s3_C-lin": {
+   "input_hash": "c2ed6eb51e72940c",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8002552,
+   "sha256": "246f26efad007f10748a4fdf6d023079a2c93312e454ef9be7144ac13d010bae",
+   "input_s": 0.503038695999976,
+   "times": {
+    "h1": {
+     "frame_s": 0.5865160360001482,
+     "predict_s": 14.322796701000016
+    },
+    "da": {
+     "frame_s": 0.5815744680000989,
+     "predict_s": 4.145810940000047
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:02:01",
+   "gate": null
+  },
+  "E_B_s3_C-lin": {
+   "input_hash": "3553557968ed1ccc",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528785,
+   "sha256": "fceb77097228adfba4aacb07ea6e48778969ff639b538ab7d88287eb77102c81",
+   "input_s": 1.6905579179997403,
+   "times": {
+    "h1": {
+     "frame_s": 6.9822075130000485,
+     "predict_s": 22.455325925000125
+    },
+    "da": {
+     "frame_s": 0.545037203999982,
+     "predict_s": 4.210679163999885
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 00:35:48",
+   "gate": null
+  },
+  "E_A_s3_C-snaive": {
+   "input_hash": "fef88c289ba9fc14",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7997733,
+   "sha256": "d72fac4fe1e20e8143246eea31b406719b5825babba084d682769a6af760870d",
+   "input_s": 0.35882394700001896,
+   "times": {
+    "h1": {
+     "frame_s": 0.09133613499989224,
+     "predict_s": 13.557474876000015
+    },
+    "da": {
+     "frame_s": 0.0845178780000424,
+     "predict_s": 3.240938030000052
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:02:19",
+   "gate": null
+  },
+  "E_B_s3_C-snaive": {
+   "input_hash": "e6d9f40bb187de3b",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528291,
+   "sha256": "bd1cfcdb55e4d7e387325622501cbc664a1e70eaaffbd3b85c6330dbe3c075a5",
+   "input_s": 0.7334620090000499,
+   "times": {
+    "h1": {
+     "frame_s": 0.17760322899994208,
+     "predict_s": 22.04317982800012
+    },
+    "da": {
+     "frame_s": 0.16568408800003454,
+     "predict_s": 4.994569734999914
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 00:36:16",
+   "gate": null
+  },
+  "E_A_s3_C-HEEW": {
+   "input_hash": "b746a22e5ddb3c39",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7996443,
+   "sha256": "02f53069f27923067ab230b2e608dc2cbb5305d8bb9865367f30a1e8804e6795",
+   "input_s": 0.3756585169999198,
+   "times": {
+    "h1": {
+     "frame_s": 0.2774820340000588,
+     "predict_s": 13.688760172000002
+    },
+    "da": {
+     "frame_s": 0.2543176249998851,
+     "predict_s": 3.2046255029999884
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:02:37",
+   "gate": null
+  },
+  "E_B_s3_C-HEEW": {
+   "input_hash": "72716f44a32c1e73",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527120,
+   "sha256": "8a6fd9d81444a0b5d7eb41cedfe5ddf819fde3ac60b3a6a2550cdeae95e14f8a",
+   "input_s": 0.802235128999655,
+   "times": {
+    "h1": {
+     "frame_s": 0.6238477080000848,
+     "predict_s": 23.460969233000014
+    },
+    "da": {
+     "frame_s": 0.5156359359998532,
+     "predict_s": 4.999868823999805
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 00:36:47",
+   "gate": null
+  },
+  "E_A_s3_C-BDG2": {
+   "input_hash": "8d95a952d9f04f8d",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8004554,
+   "sha256": "bbe34b4f5f3188105d65ffd1ee863f170350cde7bc2c29dddd5d28f87249ba81",
+   "input_s": 0.3734406720000152,
+   "times": {
+    "h1": {
+     "frame_s": 0.5828328310001325,
+     "predict_s": 15.158566391000022
+    },
+    "da": {
+     "frame_s": 0.6434824989999015,
+     "predict_s": 4.473691740000049
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:02:59",
+   "gate": null
+  },
+  "E_B_s3_C-BDG2": {
+   "input_hash": "91d0ef0e843e5d5d",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528625,
+   "sha256": "5df31ad3177e2abac1b245be42f027b3c30b1f6e89fe6b2b57078b31f517a328",
+   "input_s": 0.6975662340000781,
+   "times": {
+    "h1": {
+     "frame_s": 0.948754364999786,
+     "predict_s": 23.68357731800006
+    },
+    "da": {
+     "frame_s": 0.6241659909996997,
+     "predict_s": 6.40977312699988
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 00:37:19",
+   "gate": null
+  },
+  "E_A_s4_C0": {
+   "input_hash": "ddd201879aeabf23",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8006552,
+   "sha256": "9b5dbb6000d84de13ca3891f34d988a8f50cfe8dd57939c722b37b1014f49ca9",
+   "input_s": 0.4234309949999897,
+   "times": {
+    "h1": {
+     "frame_s": 0.3745661939999536,
+     "predict_s": 14.410732430000053
+    },
+    "da": {
+     "frame_s": 0.4102542220000487,
+     "predict_s": 5.282236797999985
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:03:20",
+   "gate": null
+  },
+  "E_B_s4_C0": {
+   "input_hash": "7f21b02bc3b1dc03",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528338,
+   "sha256": "f19cb2388540912670f1bcfc3cf289def7456a3bcd786efdbb77b1b562397909",
+   "input_s": 0.45320005499979743,
+   "times": {
+    "h1": {
+     "frame_s": 0.5358427799997116,
+     "predict_s": 21.844375925999884
+    },
+    "da": {
+     "frame_s": 0.5817580070001895,
+     "predict_s": 5.218652509000094
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 00:37:48",
+   "gate": null
+  },
+  "E_A_s4_C-lin": {
+   "input_hash": "93438a2d75d45026",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8002315,
+   "sha256": "216352a83245dd871c59af6adc663abab37bf7665f84e321bd0dd7980f971274",
+   "input_s": 0.8694507969998995,
+   "times": {
+    "h1": {
+     "frame_s": 1.6144240670000727,
+     "predict_s": 18.69243776700023
+    },
+    "da": {
+     "frame_s": 0.5981681740004205,
+     "predict_s": 3.339933932999884
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:40:43",
+   "gate": null
+  },
+  "E_B_s4_C-lin": {
+   "input_hash": "6c0460c402139be5",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528239,
+   "sha256": "ad3735ebb06db685a68857c559a0779cb3abd2fa62f418641d5208326fe922ec",
+   "input_s": 0.44704910500013284,
+   "times": {
+    "h1": {
+     "frame_s": 0.5581101540001328,
+     "predict_s": 21.84624207600018
+    },
+    "da": {
+     "frame_s": 0.5465811960002611,
+     "predict_s": 5.082134540999959
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 00:38:17",
+   "gate": null
+  },
+  "E_A_s4_C-snaive": {
+   "input_hash": "2e2a36e248927901",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7998205,
+   "sha256": "39fbadbf534fa6ab32d5226e4c26660c998dd000635b0804a15990d9308da2d0",
+   "input_s": 0.3811686210001426,
+   "times": {
+    "h1": {
+     "frame_s": 0.08808847899990724,
+     "predict_s": 12.271984314999827
+    },
+    "da": {
+     "frame_s": 0.07610118100001273,
+     "predict_s": 2.7573751269997047
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:40:59",
+   "gate": null
+  },
+  "E_B_s4_C-snaive": {
+   "input_hash": "f5ea2ff615b993e3",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527854,
+   "sha256": "cb6de94e72fd1ea4b5cb358b0951b6f726507849ff5002b6edbd3353f5a760fc",
+   "input_s": 0.554356497000299,
+   "times": {
+    "h1": {
+     "frame_s": 0.16583407500002068,
+     "predict_s": 22.19890644299994
+    },
+    "da": {
+     "frame_s": 0.1713627130002351,
+     "predict_s": 5.946015972999703
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 00:38:46",
+   "gate": null
+  },
+  "E_A_s4_C-HEEW": {
+   "input_hash": "70abc7827b44b6e5",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7995875,
+   "sha256": "856384dc34aa6af438c412f58efbfc7d5899a9a298134cb86caf3aeb99e77705",
+   "input_s": 0.3381687000000966,
+   "times": {
+    "h1": {
+     "frame_s": 0.25980187899995144,
+     "predict_s": 12.387852658000156
+    },
+    "da": {
+     "frame_s": 0.2552892600001542,
+     "predict_s": 3.217198699000164
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:41:16",
+   "gate": null
+  },
+  "E_B_s4_C-HEEW": {
+   "input_hash": "9194bce42cfb1db2",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2526911,
+   "sha256": "683adb44cde92ee0e82f3efb8319a2d23bfbfb2ba989474719e780c941d2852f",
+   "input_s": 0.8833180159999756,
+   "times": {
+    "h1": {
+     "frame_s": 2.2293838570003572,
+     "predict_s": 20.509752511999977
+    },
+    "da": {
+     "frame_s": 0.6220327020000695,
+     "predict_s": 5.941171354999824
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 06:25:01",
+   "gate": null
+  },
+  "E_A_s4_C-BDG2": {
+   "input_hash": "604b6e80d019474d",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8006210,
+   "sha256": "195a7d62febb67857a0639a537d44b7e6ad1fbf82d0455a80c8aa45928f1bcb1",
+   "input_s": 0.3477051569998366,
+   "times": {
+    "h1": {
+     "frame_s": 0.35909595799967065,
+     "predict_s": 12.786812961000123
+    },
+    "da": {
+     "frame_s": 0.3463809750001019,
+     "predict_s": 2.862187661000007
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:41:33",
+   "gate": null
+  },
+  "E_B_s4_C-BDG2": {
+   "input_hash": "27114978a71563fb",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528100,
+   "sha256": "8a53a8b252fda32c0d4a433e8ee6b5661e3f54a47401dc5c0567f3109c66c2a4",
+   "input_s": 0.46999021400006313,
+   "times": {
+    "h1": {
+     "frame_s": 0.5413393569997424,
+     "predict_s": 20.657554426999923
+    },
+    "da": {
+     "frame_s": 0.9056908130005468,
+     "predict_s": 6.061251176999576
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 06:25:30",
+   "gate": null
+  },
+  "E_A_s5_C0": {
+   "input_hash": "23d1ebc2c3574e3b",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8008708,
+   "sha256": "9aafd91550b1c1c6e4acfac239b1b5fb08e1ceee1ff41484b507afefef71152b",
+   "input_s": 0.33401523299971814,
+   "times": {
+    "h1": {
+     "frame_s": 0.3795031000004201,
+     "predict_s": 13.440274087000034
+    },
+    "da": {
+     "frame_s": 0.3280682220001836,
+     "predict_s": 3.397441312999945
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:41:51",
+   "gate": null
+  },
+  "E_B_s5_C0": {
+   "input_hash": "eff086790f06081f",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528011,
+   "sha256": "3608e0a174ef64696374246fe8d5120f4d92dde09c92aa98f31d1b51a6c4f790",
+   "input_s": 0.4545454030012479,
+   "times": {
+    "h1": {
+     "frame_s": 0.5328885290000471,
+     "predict_s": 20.39422208799988
+    },
+    "da": {
+     "frame_s": 0.8445448050006235,
+     "predict_s": 6.612720236000314
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 06:25:59",
+   "gate": null
+  },
+  "E_A_s5_C-lin": {
+   "input_hash": "4e9787c78ac9c68c",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8003947,
+   "sha256": "6027f004028c85a326ff1dc19d1ea637296242d83f3d03c4eef969d30affd45a",
+   "input_s": 0.4981336589999046,
+   "times": {
+    "h1": {
+     "frame_s": 0.5987415079998755,
+     "predict_s": 13.943430342999818
+    },
+    "da": {
+     "frame_s": 0.6357034679999742,
+     "predict_s": 4.1350558700000875
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:42:12",
+   "gate": null
+  },
+  "E_B_s5_C-lin": {
+   "input_hash": "338b2ef803a1f15c",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527862,
+   "sha256": "a85d43581ac8f7439bc529282ac1f33e7dedf558489a0addcc08a822f76003f8",
+   "input_s": 0.4601039959998161,
+   "times": {
+    "h1": {
+     "frame_s": 0.5512255199992069,
+     "predict_s": 20.663597287999437
+    },
+    "da": {
+     "frame_s": 0.6898850050001784,
+     "predict_s": 6.754681177999373
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 06:26:28",
+   "gate": null
+  },
+  "E_A_s5_C-snaive": {
+   "input_hash": "8deb8010f47dc5a0",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7997919,
+   "sha256": "8ef903c3b2a97286226c64f3eef7c252c6273fa39776ccc539057f3c6156924e",
+   "input_s": 0.3847722669997893,
+   "times": {
+    "h1": {
+     "frame_s": 0.08773680299964326,
+     "predict_s": 13.437372872999731
+    },
+    "da": {
+     "frame_s": 0.08918345099982616,
+     "predict_s": 3.1887600009999915
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:42:29",
+   "gate": null
+  },
+  "E_B_s5_C-snaive": {
+   "input_hash": "6bfb5d954c2c013c",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527479,
+   "sha256": "e18efe3d29ecd4d59ba1bfe8810ea2d745554179e6c8ecdf062b6faf025bc8d2",
+   "input_s": 0.5317171610004152,
+   "times": {
+    "h1": {
+     "frame_s": 0.175505642000644,
+     "predict_s": 21.108478572999957
+    },
+    "da": {
+     "frame_s": 0.2777366560003429,
+     "predict_s": 8.170507205999456
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 06:26:59",
+   "gate": null
+  },
+  "E_A_s5_C-HEEW": {
+   "input_hash": "0af870eac65c2d90",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7995632,
+   "sha256": "32681b54302a521e4c07e6dc309b60a82167f0a6f71784eb7cd0dfb776853b67",
+   "input_s": 0.349462542999845,
+   "times": {
+    "h1": {
+     "frame_s": 0.25403390399969794,
+     "predict_s": 13.489572651999879
+    },
+    "da": {
+     "frame_s": 0.2533065889997488,
+     "predict_s": 3.235471641999993
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:42:47",
+   "gate": null
+  },
+  "E_B_s5_C-HEEW": {
+   "input_hash": "b2cc77bdc0f51387",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527874,
+   "sha256": "ccc91f87a6f023977ad5e45dabf6cb92676d90f7fe65f14711e840e22005df16",
+   "input_s": 2.666758764000406,
+   "times": {
+    "h1": {
+     "frame_s": 6.136037682999813,
+     "predict_s": 21.1726109730007
+    },
+    "da": {
+     "frame_s": 0.3966007239996543,
+     "predict_s": 5.666308898998977
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 06:32:03",
+   "gate": null
+  },
+  "E_A_s5_C-BDG2": {
+   "input_hash": "d6349484c106bd1a",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8008333,
+   "sha256": "22d7b8139d2a9e1229581159d10b2c1e7b3c3cc80ed5fbb364063d60bc004e71",
+   "input_s": 0.33174568499998713,
+   "times": {
+    "h1": {
+     "frame_s": 0.5154937729998892,
+     "predict_s": 15.230379300000095
+    },
+    "da": {
+     "frame_s": 0.7347890860000916,
+     "predict_s": 4.559292311999798
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:43:09",
+   "gate": null
+  },
+  "E_B_s5_C-BDG2": {
+   "input_hash": "03ca4c81d6d80601",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527839,
+   "sha256": "64b556824fefbbf024ab3f3a12e69b9911e974d26b8f69386d5ad779125b2010",
+   "input_s": 0.45017853200079117,
+   "times": {
+    "h1": {
+     "frame_s": 0.5796376510006667,
+     "predict_s": 19.982537116999083
+    },
+    "da": {
+     "frame_s": 0.5903587290013093,
+     "predict_s": 6.706919195999944
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 06:32:32",
+   "gate": null
+  },
+  "E_A_s6_C0": {
+   "input_hash": "47a783242bebba37",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8007928,
+   "sha256": "96f558b91b3fe6982f7877d1f2ea384ba14b807e2d665f893662db0a188e5718",
+   "input_s": 0.4578014480002821,
+   "times": {
+    "h1": {
+     "frame_s": 0.339971876999698,
+     "predict_s": 14.910072593000223
+    },
+    "da": {
+     "frame_s": 0.44277843500003655,
+     "predict_s": 5.3159606070003065
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 20:43:31",
+   "gate": null
+  },
+  "E_B_s6_C0": {
+   "input_hash": "6c713d68145c041e",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528596,
+   "sha256": "3cc93f94ef9de3aa7944021c56cd3ffb6e6cda6bfec71d6587db64e902039de2",
+   "input_s": 0.5901009160006652,
+   "times": {
+    "h1": {
+     "frame_s": 0.5705009050016088,
+     "predict_s": 20.5453709049998
+    },
+    "da": {
+     "frame_s": 0.6247602249986812,
+     "predict_s": 6.1161148179999145
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 06:33:00",
+   "gate": null
+  },
+  "E_A_s6_C-lin": {
+   "input_hash": "623c0012c23a1066",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8006613,
+   "sha256": "1d3b7f7b5924f3823077e3e962eb645d3f6f339f0eba6c348066b84a7f24443b",
+   "input_s": 0.7291931019999538,
+   "times": {
+    "h1": {
+     "frame_s": 1.862963051999941,
+     "predict_s": 14.015682213000218
+    },
+    "da": {
+     "frame_s": 0.5966192810001303,
+     "predict_s": 3.8659683450005105
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 21:42:01",
+   "gate": null
+  },
+  "E_B_s6_C-lin": {
+   "input_hash": "dcbef31cd3e70914",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528568,
+   "sha256": "32d1e01db948c0a93ec22ac2e88b00172c488238f6312c43050ba91a5a0180e3",
+   "input_s": 0.707774435999454,
+   "times": {
+    "h1": {
+     "frame_s": 0.7548745959993539,
+     "predict_s": 20.093934208000064
+    },
+    "da": {
+     "frame_s": 0.6320588609996776,
+     "predict_s": 4.303575326999635
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 06:33:27",
+   "gate": null
+  },
+  "E_A_s6_C-snaive": {
+   "input_hash": "be44dc9775c6d80b",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7997360,
+   "sha256": "dcf9410c585b306e6b03a5623c9ae106501b4ba40904a8800590a406dfe2635c",
+   "input_s": 0.3580483949999689,
+   "times": {
+    "h1": {
+     "frame_s": 0.08317169600013585,
+     "predict_s": 13.242370179999853
+    },
+    "da": {
+     "frame_s": 0.22841351099941676,
+     "predict_s": 4.9130631829993945
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 21:42:20",
+   "gate": null
+  },
+  "E_B_s6_C-snaive": {
+   "input_hash": "990e42b114dcad13",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527676,
+   "sha256": "c0ccda17f6795e2f54155b394de88e931f2cb263c9b45f05e0be65be2c654f4e",
+   "input_s": 0.7207048410000425,
+   "times": {
+    "h1": {
+     "frame_s": 0.19524030200045672,
+     "predict_s": 21.764978736000558
+    },
+    "da": {
+     "frame_s": 0.17237942199972167,
+     "predict_s": 4.818724917000509
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 06:33:55",
+   "gate": null
+  },
+  "E_A_s6_C-HEEW": {
+   "input_hash": "7e5184ba1b8413a6",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7996715,
+   "sha256": "410829174e30a5b68b360b947d80ed904974686d753a7211fa45c267378572c6",
+   "input_s": 0.3540000590001,
+   "times": {
+    "h1": {
+     "frame_s": 0.24355543599995144,
+     "predict_s": 12.397310310000648
+    },
+    "da": {
+     "frame_s": 0.2536936409996997,
+     "predict_s": 3.113120932000129
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 21:42:37",
+   "gate": null
+  },
+  "E_B_s6_C-HEEW": {
+   "input_hash": "f98a13b1258daf0e",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527096,
+   "sha256": "6d2f6fa4790059f9752bea5fdf27e64dfb0b8051461f45bdac7bd299c50f7cfe",
+   "input_s": 0.4828968130004796,
+   "times": {
+    "h1": {
+     "frame_s": 0.4231636080003227,
+     "predict_s": 23.000540708999324
+    },
+    "da": {
+     "frame_s": 0.4167310630000429,
+     "predict_s": 5.360309448000407
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 06:34:25",
+   "gate": null
+  },
+  "E_A_s6_C-BDG2": {
+   "input_hash": "4a6c49343f0c3f12",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8007951,
+   "sha256": "e00045a90bb26ea27f0599c1ac36496fda4c1ec80221f1220fc6125c635c96dd",
+   "input_s": 0.33575079100046423,
+   "times": {
+    "h1": {
+     "frame_s": 0.3404509150004742,
+     "predict_s": 12.499854701999539
+    },
+    "da": {
+     "frame_s": 0.34859595199941396,
+     "predict_s": 2.724725066999781
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 21:42:54",
+   "gate": null
+  },
+  "E_B_s6_C-BDG2": {
+   "input_hash": "4fedbc4e75f2554e",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528404,
+   "sha256": "63d87eb4a795be87e1a64b41086e5ecb8e64ed6adf8bb735dbac3d3dd69cf2ca",
+   "input_s": 2.4189597260010487,
+   "times": {
+    "h1": {
+     "frame_s": 6.755189187999349,
+     "predict_s": 20.542404890000398
+    },
+    "da": {
+     "frame_s": 0.5691913779992319,
+     "predict_s": 5.176150870000129
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 06:41:47",
+   "gate": null
+  },
+  "E_A_s7_C0": {
+   "input_hash": "23c7bf1d7ce42d89",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8005565,
+   "sha256": "ed3c4a7db67fb84e4149f78e1eb7dba84df758cc65570091e28127fa8c4d2084",
+   "input_s": 0.3315956009992078,
+   "times": {
+    "h1": {
+     "frame_s": 0.4652591209996899,
+     "predict_s": 14.14472836799996
+    },
+    "da": {
+     "frame_s": 0.34172480500001257,
+     "predict_s": 4.169440482000027
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 21:43:14",
+   "gate": null
+  },
+  "E_B_s7_C0": {
+   "input_hash": "14af7d3ee95a873b",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528353,
+   "sha256": "a8aa8deafafcc455bae76dcc0571757c79504d2b27c3d55ac51661780d074ba7",
+   "input_s": 0.44891939999979513,
+   "times": {
+    "h1": {
+     "frame_s": 0.5269847239997034,
+     "predict_s": 19.686634224000954
+    },
+    "da": {
+     "frame_s": 0.5560722130012437,
+     "predict_s": 5.945511146001081
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 06:42:15",
+   "gate": null
+  },
+  "E_A_s7_C-lin": {
+   "input_hash": "e10b15d1e4b0df2b",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8003568,
+   "sha256": "f66332701f55f4d2820aa120d84391bd6e99ffe6230325c21cbdd40eff5c1c4d",
+   "input_s": 0.3550100550000934,
+   "times": {
+    "h1": {
+     "frame_s": 0.36536794300081965,
+     "predict_s": 13.217668897999829
+    },
+    "da": {
+     "frame_s": 0.5848646989998088,
+     "predict_s": 3.3428003959998023
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 21:43:32",
+   "gate": null
+  },
+  "E_B_s7_C-lin": {
+   "input_hash": "7dd46f2be8effdf6",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528367,
+   "sha256": "f237080a1bacebf408c03d6c22429047083ce83f6a50ee2cc3914d0f75a69d29",
+   "input_s": 0.711522238998441,
+   "times": {
+    "h1": {
+     "frame_s": 0.9037406839997857,
+     "predict_s": 20.568656183000712
+    },
+    "da": {
+     "frame_s": 0.5931898769995314,
+     "predict_s": 5.335551180000039
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 06:42:43",
+   "gate": null
+  },
+  "E_A_s7_C-snaive": {
+   "input_hash": "94f93b5e36c26db5",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7998198,
+   "sha256": "2f74ee7b30bafe3a2ed1869ed2339cb994a98b750170cae19be800d199238f51",
+   "input_s": 0.3445179130003453,
+   "times": {
+    "h1": {
+     "frame_s": 0.07336475400006748,
+     "predict_s": 13.425338594000095
+    },
+    "da": {
+     "frame_s": 0.09397818700017524,
+     "predict_s": 3.2819727930000226
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 21:43:50",
+   "gate": null
+  },
+  "E_B_s7_C-snaive": {
+   "input_hash": "e30793b18407890e",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527722,
+   "sha256": "9a6305e9fb816b39aa8df0d930dc41b5f9ecbd487aefd39c0485f94e8933712d",
+   "input_s": 0.734409679998862,
+   "times": {
+    "h1": {
+     "frame_s": 0.181477984000594,
+     "predict_s": 20.93838124300055
+    },
+    "da": {
+     "frame_s": 0.17503115999898,
+     "predict_s": 4.266192319999391
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 06:43:10",
+   "gate": null
+  },
+  "E_A_s7_C-HEEW": {
+   "input_hash": "39bbc054a8fb8d06",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7995943,
+   "sha256": "0835f1bb3a5357fd0a60b5cd46c3ae9cafd00f67a4c8876d5178889bcf33bf61",
+   "input_s": 0.3589725259998886,
+   "times": {
+    "h1": {
+     "frame_s": 0.2638495860001058,
+     "predict_s": 13.487782902000617
+    },
+    "da": {
+     "frame_s": 0.27415243899940833,
+     "predict_s": 3.1606884930006345
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 21:44:08",
+   "gate": null
+  },
+  "E_B_s7_C-HEEW": {
+   "input_hash": "7f29ce895090dfc9",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527137,
+   "sha256": "4cdd244dfa5066428eb7ba2950cbefc81264ec7444d90bd7a5d2140c67253d24",
+   "input_s": 0.4676178420013457,
+   "times": {
+    "h1": {
+     "frame_s": 0.40508978300022136,
+     "predict_s": 22.23109604400088
+    },
+    "da": {
+     "frame_s": 0.4410407209998084,
+     "predict_s": 4.901592853000693
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 06:43:38",
+   "gate": null
+  },
+  "E_A_s7_C-BDG2": {
+   "input_hash": "04a232c1f0e1c0e2",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8005147,
+   "sha256": "14728436e984a1391acdb038b5be0ab82cf1e53f145669f371ad46ed2ecf4cdd",
+   "input_s": 0.4803618500000084,
+   "times": {
+    "h1": {
+     "frame_s": 0.6078428250002617,
+     "predict_s": 15.02624242299953
+    },
+    "da": {
+     "frame_s": 0.7055647910001426,
+     "predict_s": 4.427343522000228
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 21:44:30",
+   "gate": null
+  },
+  "E_B_s7_C-BDG2": {
+   "input_hash": "30ae9aeeb7554c24",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528192,
+   "sha256": "51895957a1ea320ca89bfa24050909dfffbbcab8082f4ee31443c70068ed4c1d",
+   "input_s": 0.4615562539984239,
+   "times": {
+    "h1": {
+     "frame_s": 0.6077118079992943,
+     "predict_s": 22.64943928700086
+    },
+    "da": {
+     "frame_s": 0.6049617600001511,
+     "predict_s": 5.305010083000525
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 06:44:08",
+   "gate": null
+  },
+  "E_A_s8_C0": {
+   "input_hash": "68454684e11d0dbe",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8007633,
+   "sha256": "0e599fc62d8b412af917481f38c271b271b1d3a99729a67971cc34edf26b4171",
+   "input_s": 0.4077924659995915,
+   "times": {
+    "h1": {
+     "frame_s": 0.3461680800000977,
+     "predict_s": 14.681733702999736
+    },
+    "da": {
+     "frame_s": 0.40326456099955976,
+     "predict_s": 4.9465592249998735
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 21:44:51",
+   "gate": null
+  },
+  "E_B_s8_C0": {
+   "input_hash": "22ffb86b77215db4",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528455,
+   "sha256": "0049eef342ce84e5f9e69aa66715bc6487abb96edaba857a4d62e244cdd04a60",
+   "input_s": 0.8590533640001468,
+   "times": {
+    "h1": {
+     "frame_s": 2.555134624000175,
+     "predict_s": 21.42345384500004
+    },
+    "da": {
+     "frame_s": 1.0108051029999388,
+     "predict_s": 5.3290146940000795
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:07:37",
+   "gate": null
+  },
+  "E_A_s8_C-lin": {
+   "input_hash": "574e2ed78824c9ac",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8004755,
+   "sha256": "b8612afbf5515b52aa09705cdd05c815273008a504a3cd638e65b8fe56cd4944",
+   "input_s": 0.8776458720003575,
+   "times": {
+    "h1": {
+     "frame_s": 2.174943391999477,
+     "predict_s": 18.151443149999977
+    },
+    "da": {
+     "frame_s": 0.4534076689997164,
+     "predict_s": 3.905690560999574
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 22:48:40",
+   "gate": null
+  },
+  "E_B_s8_C-lin": {
+   "input_hash": "72ca70d6b463dd52",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528359,
+   "sha256": "4f4c9843fd49d9d36292b5ba339405e928fd86abf7018e7532887159d07ccba6",
+   "input_s": 0.4759189809999498,
+   "times": {
+    "h1": {
+     "frame_s": 0.6114009420000457,
+     "predict_s": 20.191078123000125
+    },
+    "da": {
+     "frame_s": 0.9063801079998939,
+     "predict_s": 6.059356000999969
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:08:05",
+   "gate": null
+  },
+  "E_A_s8_C-snaive": {
+   "input_hash": "9d9df1b43b325ab4",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7997403,
+   "sha256": "cb8f2c52a7281336f8b576b1c3b7bab6dd8e694b2f3e51e5681cb152ab6e6815",
+   "input_s": 0.3811808230002498,
+   "times": {
+    "h1": {
+     "frame_s": 0.0883517580004991,
+     "predict_s": 12.184655986999132
+    },
+    "da": {
+     "frame_s": 0.08809666200068023,
+     "predict_s": 3.635736886999439
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 22:48:57",
+   "gate": null
+  },
+  "E_B_s8_C-snaive": {
+   "input_hash": "cb662d145369ae60",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527860,
+   "sha256": "42ed037ee955ef60bb3fd23c1011733108130699bc2bd59a96bad95dda82e6e2",
+   "input_s": 0.507327855000085,
+   "times": {
+    "h1": {
+     "frame_s": 0.1728540899998734,
+     "predict_s": 19.88830471899996
+    },
+    "da": {
+     "frame_s": 0.17609076700000514,
+     "predict_s": 6.833433399999876
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:08:33",
+   "gate": null
+  },
+  "E_A_s8_C-HEEW": {
+   "input_hash": "bb775cf8c69cfce0",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7994959,
+   "sha256": "3059e71667a6cefd57a8292f1add624708509d44127c8813e5d45e8c77ccfb36",
+   "input_s": 0.35153647100014496,
+   "times": {
+    "h1": {
+     "frame_s": 0.24227989300015906,
+     "predict_s": 12.518067664999762
+    },
+    "da": {
+     "frame_s": 0.24780047199965338,
+     "predict_s": 3.1155123909993563
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 22:49:14",
+   "gate": null
+  },
+  "E_B_s8_C-HEEW": {
+   "input_hash": "c4e3cbddb3fb27f3",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527133,
+   "sha256": "9ee448a1b0beeb6e669e6d4b38c79d27d327519a3deb59b9c0cf154b2e2dc60e",
+   "input_s": 0.5007460570000148,
+   "times": {
+    "h1": {
+     "frame_s": 0.43683876899990537,
+     "predict_s": 20.504737575000036
+    },
+    "da": {
+     "frame_s": 0.5477103719999832,
+     "predict_s": 6.337442174999978
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:09:01",
+   "gate": null
+  },
+  "E_A_s8_C-BDG2": {
+   "input_hash": "27d67c1bc97976d2",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8007373,
+   "sha256": "3f84133a012c038ec24d3f37312017319bbd0c1714b535b037d94da4126c69d4",
+   "input_s": 0.34601923700029147,
+   "times": {
+    "h1": {
+     "frame_s": 0.6015050070000143,
+     "predict_s": 12.765831490998607
+    },
+    "da": {
+     "frame_s": 0.3679433350007457,
+     "predict_s": 2.698332259000381
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 22:49:32",
+   "gate": null
+  },
+  "E_B_s8_C-BDG2": {
+   "input_hash": "5006c983a525af58",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528150,
+   "sha256": "28d9cfbfc6de39a4e0978f80574bc2a2cc9775245a607f458cce10c1f724ef7e",
+   "input_s": 0.6543197280000186,
+   "times": {
+    "h1": {
+     "frame_s": 0.5930192559999341,
+     "predict_s": 20.851037441000017
+    },
+    "da": {
+     "frame_s": 0.7673757760001081,
+     "predict_s": 6.599820961999967
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:09:31",
+   "gate": null
+  },
+  "E_A_s9_C0": {
+   "input_hash": "29e2f2075d67a88f",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8006398,
+   "sha256": "51a3341945381a9ae906d254c7712fd9875dafa4356d375ef533f0ddd12fca82",
+   "input_s": 0.3253861670000333,
+   "times": {
+    "h1": {
+     "frame_s": 0.3486433149992081,
+     "predict_s": 12.617295388999992
+    },
+    "da": {
+     "frame_s": 0.38622376000057557,
+     "predict_s": 3.022190869000042
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 22:49:49",
+   "gate": null
+  },
+  "E_B_s9_C0": {
+   "input_hash": "746e56285c5e60f1",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528446,
+   "sha256": "9dd7d11bb852b93b146571e2cdb088cbad0a1b551938552e19cfb9fe4c9e2654",
+   "input_s": 3.6426967750003314,
+   "times": {
+    "h1": {
+     "frame_s": 5.156519419999768,
+     "predict_s": 20.788229320000028
+    },
+    "da": {
+     "frame_s": 0.9558097930002987,
+     "predict_s": 5.721920262999902
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:37:04",
+   "gate": null
+  },
+  "E_A_s9_C-lin": {
+   "input_hash": "9d0ed8b79da9c795",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8003265,
+   "sha256": "f8150573760bd51b17d9bd034689ac7f2d800e95063b59845446e4bc4b4675b9",
+   "input_s": 0.5307876670012774,
+   "times": {
+    "h1": {
+     "frame_s": 0.5896323389988538,
+     "predict_s": 14.702702042000965
+    },
+    "da": {
+     "frame_s": 0.6111529040008463,
+     "predict_s": 4.317452786999638
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 22:50:10",
+   "gate": null
+  },
+  "E_B_s9_C-lin": {
+   "input_hash": "b607164cfc621a14",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528457,
+   "sha256": "e10e3a2ec01560e197b426cedbf2d61001fee434b91231aeed7ebd476a298df2",
+   "input_s": 0.474202041999888,
+   "times": {
+    "h1": {
+     "frame_s": 0.6132554460000392,
+     "predict_s": 19.459629288000087
+    },
+    "da": {
+     "frame_s": 0.6073461220003082,
+     "predict_s": 6.3320577959998445
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:37:32",
+   "gate": null
+  },
+  "E_A_s9_C-snaive": {
+   "input_hash": "6baaf2a775fb8223",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7996411,
+   "sha256": "ecd9810af1665488306c0ef13a7dc56fa469fa85ce3111c4c21dcd053ebf62a7",
+   "input_s": 0.35580324200054747,
+   "times": {
+    "h1": {
+     "frame_s": 0.07921653300036269,
+     "predict_s": 13.300982655999178
+    },
+    "da": {
+     "frame_s": 0.08722058999956062,
+     "predict_s": 3.1601985519992013
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 22:50:27",
+   "gate": null
+  },
+  "E_B_s9_C-snaive": {
+   "input_hash": "3da48d66a3c433c2",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527670,
+   "sha256": "ff8e44a38a51c12af77f04988b6665bc1b5f9f673f8d5695efb18c0e7d536468",
+   "input_s": 0.5695650259999638,
+   "times": {
+    "h1": {
+     "frame_s": 0.1821548130001247,
+     "predict_s": 20.570731523000177
+    },
+    "da": {
+     "frame_s": 0.21453059899977234,
+     "predict_s": 5.608016358999976
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:37:59",
+   "gate": null
+  },
+  "E_A_s9_C-HEEW": {
+   "input_hash": "4afd33b90150d3c0",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 7997194,
+   "sha256": "016f00aec3fd36b2d7f512f64760681049fcff2dba552c2eab9a2942c1550b8c",
+   "input_s": 0.3406674630005,
+   "times": {
+    "h1": {
+     "frame_s": 0.2723412079994887,
+     "predict_s": 13.484744104000129
+    },
+    "da": {
+     "frame_s": 0.2506319229996734,
+     "predict_s": 3.08858973399947
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 22:50:45",
+   "gate": null
+  },
+  "E_B_s9_C-HEEW": {
+   "input_hash": "7ef8e7971bd1e9df",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2527135,
+   "sha256": "cef6cba49c19e00d9daf93d7dcaf0c66f989739670f8db56623c2693fcfef5a8",
+   "input_s": 0.7280028139998649,
+   "times": {
+    "h1": {
+     "frame_s": 0.6734703449997141,
+     "predict_s": 19.81208728499996
+    },
+    "da": {
+     "frame_s": 0.4232244479999281,
+     "predict_s": 4.310334335999869
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:38:25",
+   "gate": null
+  },
+  "E_A_s9_C-BDG2": {
+   "input_hash": "673e93fa343e744d",
+   "n_cells": 1147348,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 8005931,
+   "sha256": "f0fdd238a543ee9fd0f272948cb14ebb86f9f7b5816f1b7b97ec1d106c0c0bce",
+   "input_s": 0.3515843909990508,
+   "times": {
+    "h1": {
+     "frame_s": 0.36530776799918385,
+     "predict_s": 14.337528385000041
+    },
+    "da": {
+     "frame_s": 0.3640530339998804,
+     "predict_s": 3.966118259000723
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-14 22:51:05",
+   "gate": null
+  },
+  "E_B_s9_C-BDG2": {
+   "input_hash": "406e85cb4ff09fa4",
+   "n_cells": 359581,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 2528199,
+   "sha256": "7943d6626e689928ab0f72169a14a36636461f9f0bd9876dbe7192c29a10571c",
+   "input_s": 0.48441375000038533,
+   "times": {
+    "h1": {
+     "frame_s": 0.711040912000044,
+     "predict_s": 21.639742710000064
+    },
+    "da": {
+     "frame_s": 0.6095922190002057,
+     "predict_s": 4.912396636000267
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:38:54",
+   "gate": null
+  },
+  "C_A_V2": {
+   "input_hash": "75f9b792ec46e59a",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6352733,
+   "sha256": "a89f4aed7e5cf2d21c3a2b7d3d7c939cdc591d419f72c8e6b2642ade57ffec12",
+   "input_s": 0.17362120000007053,
+   "times": {
+    "h1": {
+     "frame_s": 1.1789216219999616,
+     "predict_s": 10.990421372000128
+    },
+    "da": {
+     "frame_s": 0.24202521400002297,
+     "predict_s": 2.077366340000026
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:39:10",
+   "gate": {
+    "h1": {
+     "exact": true,
+     "max_abs_over_own": 0.0,
+     "max_rel": 0.0,
+     "same_nan": true,
+     "passed": true
+    },
+    "da": {
+     "exact": true,
+     "max_abs_over_own": 0.0,
+     "max_rel": 0.0,
+     "same_nan": true,
+     "passed": true
+    }
+   }
+  },
+  "C_A_ref": {
+   "input_hash": "80dbb50d54f591b3",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6352768,
+   "sha256": "660709414c609e008d2fff8f7bc77e84423d89c70a88d1102a738d4de6385d38",
+   "input_s": 0.5178249949999554,
+   "times": {
+    "h1": {
+     "frame_s": 0.25320074899991596,
+     "predict_s": 10.698752284999955
+    },
+    "da": {
+     "frame_s": 0.25143074400011756,
+     "predict_s": 2.316126293000252
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:39:24",
+   "gate": null
+  },
+  "C_A_s0_C0": {
+   "input_hash": "817a0a6cb390d774",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6352731,
+   "sha256": "7b4ff366453f0fcf3fcabc9ddaf20dca1be4e6e0993d2f31029695b3ed1a5ea7",
+   "input_s": 0.26185907599983693,
+   "times": {
+    "h1": {
+     "frame_s": 0.38633309499982715,
+     "predict_s": 10.925954402000116
+    },
+    "da": {
+     "frame_s": 0.3017241030001969,
+     "predict_s": 2.519579093000175
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:39:39",
+   "gate": null
+  },
+  "C_A_s0_C-lin": {
+   "input_hash": "ab7d2b665680a0b8",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6352190,
+   "sha256": "030004df4783fb0dc1e16e4eb28bdf51984060988c3dd0eab2d7f4ba9a5e0b45",
+   "input_s": 0.29358379700033765,
+   "times": {
+    "h1": {
+     "frame_s": 0.3483670990003702,
+     "predict_s": 10.800564227999985
+    },
+    "da": {
+     "frame_s": 0.34102917500013064,
+     "predict_s": 2.7091050260000884
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:39:54",
+   "gate": null
+  },
+  "C_A_s0_C-snaive": {
+   "input_hash": "cfc9b6d2616a841b",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6351190,
+   "sha256": "abfa32556551441153617db7422a578b410cd9581c2fb4e4ef9c84f94b7e0db4",
+   "input_s": 0.2967357950001315,
+   "times": {
+    "h1": {
+     "frame_s": 0.05868365700007416,
+     "predict_s": 10.86420033100012
+    },
+    "da": {
+     "frame_s": 0.05844324899999265,
+     "predict_s": 3.1341711649997706
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:40:09",
+   "gate": null
+  },
+  "C_A_s0_C-HEEW": {
+   "input_hash": "d59f61dbaca55498",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6350646,
+   "sha256": "4d4ae98d08f6b063af225c858a877c602be0038d7c4eb3649f2245b88c5c7c77",
+   "input_s": 1.0158918739998626,
+   "times": {
+    "h1": {
+     "frame_s": 3.8876224840005307,
+     "predict_s": 14.071766970999306
+    },
+    "da": {
+     "frame_s": 0.6273998199994821,
+     "predict_s": 2.940480174000186
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:56:38",
+   "gate": null
+  },
+  "C_A_s0_C-BDG2": {
+   "input_hash": "d7ffd858e9b32102",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6351693,
+   "sha256": "88c76115259727e3abd3a6f4f1b753a748c58560a2aba56670be3d6c40d773ca",
+   "input_s": 0.25559764899935544,
+   "times": {
+    "h1": {
+     "frame_s": 0.37373822999961703,
+     "predict_s": 9.620428657999582
+    },
+    "da": {
+     "frame_s": 0.5964293070001077,
+     "predict_s": 3.062263183000141
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:56:53",
+   "gate": null
+  },
+  "C_A_s1_C0": {
+   "input_hash": "b687e9b880c95df4",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6353522,
+   "sha256": "73fbf80d7e5a6933755b51b640900438ca9fb5973a9ecb29527a85e517422f17",
+   "input_s": 0.39437951299987617,
+   "times": {
+    "h1": {
+     "frame_s": 0.5516720730001907,
+     "predict_s": 9.700432044000081
+    },
+    "da": {
+     "frame_s": 0.32032536800033995,
+     "predict_s": 2.905043595999814
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:57:07",
+   "gate": null
+  },
+  "C_A_s1_C-lin": {
+   "input_hash": "587402b9fe489926",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6353183,
+   "sha256": "b340d7e3414eb7d8c6e38e6205082f0b5d38c9340f75079a84d40dd9f8124fbc",
+   "input_s": 0.37893157500002417,
+   "times": {
+    "h1": {
+     "frame_s": 0.5884934480000084,
+     "predict_s": 10.365591062999556
+    },
+    "da": {
+     "frame_s": 0.32519662600043375,
+     "predict_s": 2.7816694000002826
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:57:22",
+   "gate": null
+  },
+  "C_A_s1_C-snaive": {
+   "input_hash": "9b754c40d0ce10f8",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6351441,
+   "sha256": "9b621f865dd6419e6305f8dc84e7c2180bf00327ddd1df0548051013e987415d",
+   "input_s": 0.3960346080002637,
+   "times": {
+    "h1": {
+     "frame_s": 0.060661289000563556,
+     "predict_s": 10.626644253999984
+    },
+    "da": {
+     "frame_s": 0.0551450240000122,
+     "predict_s": 2.0282518340000024
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:57:36",
+   "gate": null
+  },
+  "C_A_s1_C-HEEW": {
+   "input_hash": "10294bffe501c5dc",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6349841,
+   "sha256": "eee762f5bcb68c3843fcec8ccd2eefde63c5621452c2772f5f296f0eb5844732",
+   "input_s": 0.441839611999967,
+   "times": {
+    "h1": {
+     "frame_s": 0.5605640189996848,
+     "predict_s": 10.758725386999686
+    },
+    "da": {
+     "frame_s": 0.3228517739999006,
+     "predict_s": 2.0282806949999213
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:57:50",
+   "gate": null
+  },
+  "C_A_s1_C-BDG2": {
+   "input_hash": "e56d4d57b3c3f426",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6352496,
+   "sha256": "bab9dba4bc0599bee74b0086d0afe041d9df87763aef113036d367a4c582d546",
+   "input_s": 0.37765983999997843,
+   "times": {
+    "h1": {
+     "frame_s": 0.5671747290007261,
+     "predict_s": 10.79330775300059
+    },
+    "da": {
+     "frame_s": 0.31988793600066856,
+     "predict_s": 2.1644229490002544
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:58:05",
+   "gate": null
+  },
+  "C_A_s2_C0": {
+   "input_hash": "471b7f2c5c28f1e4",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6353458,
+   "sha256": "2196b03779e39f326473d8c712aeee61c8838a137bcab24d55f38ed5acdefb90",
+   "input_s": 0.2833665349999137,
+   "times": {
+    "h1": {
+     "frame_s": 0.5429891499998121,
+     "predict_s": 11.500287573000605
+    },
+    "da": {
+     "frame_s": 0.3245856740004456,
+     "predict_s": 2.4254436770006578
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:58:20",
+   "gate": null
+  },
+  "C_A_s2_C-lin": {
+   "input_hash": "c3fc0da517ce940a",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6353698,
+   "sha256": "ecd137f933fed00968fda8279cf7eff7e6084e670edf350d2936cf3be0f25c9b",
+   "input_s": 0.37485416299932695,
+   "times": {
+    "h1": {
+     "frame_s": 0.5400481149999905,
+     "predict_s": 11.604857515999356
+    },
+    "da": {
+     "frame_s": 0.29958966600042913,
+     "predict_s": 2.492208254999241
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:58:36",
+   "gate": null
+  },
+  "C_A_s2_C-snaive": {
+   "input_hash": "54b3ed176858a7f6",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6352054,
+   "sha256": "628de55f88923d00b95b4aa4502caf3224d3e5e31175b70a9d0dfbbca3f5a036",
+   "input_s": 0.4065527689999726,
+   "times": {
+    "h1": {
+     "frame_s": 0.06840807799926552,
+     "predict_s": 11.645442449999791
+    },
+    "da": {
+     "frame_s": 0.06377408000025753,
+     "predict_s": 2.56375230499998
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:58:51",
+   "gate": null
+  },
+  "C_A_s2_C-HEEW": {
+   "input_hash": "a189603579bb777f",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6350787,
+   "sha256": "b78d7204776e9e22f308a6d06debbd15ef6b9d1903fb54027d84008ceda7818b",
+   "input_s": 0.4727123330003451,
+   "times": {
+    "h1": {
+     "frame_s": 0.5522204720000445,
+     "predict_s": 11.604081797000617
+    },
+    "da": {
+     "frame_s": 0.3460201360003339,
+     "predict_s": 2.668022977999499
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:59:07",
+   "gate": null
+  },
+  "C_A_s2_C-BDG2": {
+   "input_hash": "9cf03fb135148149",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6352436,
+   "sha256": "6e1364d76b2b73c18d9a7d84586bd95e13304feefa16009abf0de0a6c69fa0d0",
+   "input_s": 0.38055928599987965,
+   "times": {
+    "h1": {
+     "frame_s": 0.5654691569998249,
+     "predict_s": 11.503299022000647
+    },
+    "da": {
+     "frame_s": 0.32853193000028114,
+     "predict_s": 3.0169033480005965
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:59:24",
+   "gate": null
+  },
+  "C_A_s3_C0": {
+   "input_hash": "e5fc1519bc48aa37",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6352726,
+   "sha256": "7800a6a1b4cac7177aa7c2ad393546cdfa5f673051983bec5bddee261873338a",
+   "input_s": 0.37323322799966263,
+   "times": {
+    "h1": {
+     "frame_s": 0.5512185979996502,
+     "predict_s": 11.190185745000235
+    },
+    "da": {
+     "frame_s": 0.45517209300032846,
+     "predict_s": 3.532734469999923
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:59:40",
+   "gate": null
+  },
+  "C_A_s3_C-lin": {
+   "input_hash": "af0d767486c39eb4",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6352842,
+   "sha256": "9fb090b8f3ffe54aa3fb3ef447c894a20d75619b7475bb095ec9c9b9e729ac81",
+   "input_s": 0.36701988499953586,
+   "times": {
+    "h1": {
+     "frame_s": 0.551938003000032,
+     "predict_s": 10.760686395000448
+    },
+    "da": {
+     "frame_s": 0.5411264450003728,
+     "predict_s": 3.503224437999961
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 08:59:56",
+   "gate": null
+  },
+  "C_A_s3_C-snaive": {
+   "input_hash": "6a774e3f5e175222",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6350802,
+   "sha256": "14cf127b72d64ff8dd9b85fb43765d9ce4731a47e37dead9f1069e30de373fad",
+   "input_s": 0.26992739099932805,
+   "times": {
+    "h1": {
+     "frame_s": 0.05385107500023878,
+     "predict_s": 10.942157485999815
+    },
+    "da": {
+     "frame_s": 0.07525811100003921,
+     "predict_s": 4.011383789999854
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 09:00:12",
+   "gate": null
+  },
+  "C_A_s3_C-HEEW": {
+   "input_hash": "800d991bcf858b3e",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6350878,
+   "sha256": "a9aa7c66b4e85e5b2d8135aac42d117f9fe2e67ac98f9e27cbda75ce729c9668",
+   "input_s": 2.2283592920002775,
+   "times": {
+    "h1": {
+     "frame_s": 3.1065573690002566,
+     "predict_s": 12.803132828999878
+    },
+    "da": {
+     "frame_s": 0.6416653380001662,
+     "predict_s": 2.201168215000507
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 09:28:32",
+   "gate": null
+  },
+  "C_A_s3_C-BDG2": {
+   "input_hash": "813585205af47f23",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6351636,
+   "sha256": "a48613afbea28a57dde92b4cc0fac6138d582907dc066e04e82f94d9f1279371",
+   "input_s": 0.2756111950002378,
+   "times": {
+    "h1": {
+     "frame_s": 0.3752367219994994,
+     "predict_s": 9.6629462840001
+    },
+    "da": {
+     "frame_s": 0.6260068420006064,
+     "predict_s": 2.822580258999551
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 09:28:47",
+   "gate": null
+  },
+  "C_A_s4_C0": {
+   "input_hash": "56884634ecb57cb4",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6354052,
+   "sha256": "b55ade84159420976871e897520ce05b32738bf7c519c5179cb0b98e763a32d7",
+   "input_s": 0.25240007100001094,
+   "times": {
+    "h1": {
+     "frame_s": 0.3212466470004074,
+     "predict_s": 9.564828388000024
+    },
+    "da": {
+     "frame_s": 0.5609168920000229,
+     "predict_s": 3.0760040929999377
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 09:29:01",
+   "gate": null
+  },
+  "C_A_s4_C-lin": {
+   "input_hash": "26584a8eee09ead9",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6353937,
+   "sha256": "c9d61980eb212f97a2cccc7b93139b2c87e902d756d9cdca2107e70467aa998e",
+   "input_s": 0.24652359199990315,
+   "times": {
+    "h1": {
+     "frame_s": 0.3204652989998067,
+     "predict_s": 9.595214112000576
+    },
+    "da": {
+     "frame_s": 0.5552637319997302,
+     "predict_s": 4.042188356000224
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 09:29:16",
+   "gate": null
+  },
+  "C_A_s4_C-snaive": {
+   "input_hash": "a1dceb45d079ff55",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6351858,
+   "sha256": "44da8e51d4442f37286ae3e32e145c5c85483d387bcd1248a631ef1e97dd1126",
+   "input_s": 0.2968674909998299,
+   "times": {
+    "h1": {
+     "frame_s": 0.06506665500000963,
+     "predict_s": 9.718000517999826
+    },
+    "da": {
+     "frame_s": 0.07911699599935673,
+     "predict_s": 2.985237087000314
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 09:29:30",
+   "gate": null
+  },
+  "C_A_s4_C-HEEW": {
+   "input_hash": "652214c451ad33b9",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6350773,
+   "sha256": "2a3f231b698bff746fdaa5b3dddd0c9dd871cbddb23d477484e27fd191c7b140",
+   "input_s": 0.46538923400021304,
+   "times": {
+    "h1": {
+     "frame_s": 0.6503784540000197,
+     "predict_s": 10.186326941000516
+    },
+    "da": {
+     "frame_s": 0.3338672850004514,
+     "predict_s": 2.873703313999613
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 09:29:45",
+   "gate": null
+  },
+  "C_A_s4_C-BDG2": {
+   "input_hash": "bd81ac7a607ea2b1",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6353038,
+   "sha256": "d5436f6b6efc3aa63216f58ad1d7d123c29813948ad954c67f3254185e08796e",
+   "input_s": 0.3921013490007681,
+   "times": {
+    "h1": {
+     "frame_s": 0.6120008020006935,
+     "predict_s": 10.867762135999328
+    },
+    "da": {
+     "frame_s": 0.36075771499963594,
+     "predict_s": 3.4902876240003025
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 09:30:01",
+   "gate": null
+  },
+  "C_A_s5_C0": {
+   "input_hash": "bdabe980b8ecda18",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6353812,
+   "sha256": "c62bb133adfdd9b1933c90b6ea3f15f4c5a1ab3c55a642ba5aa78194559d0879",
+   "input_s": 0.3877391349997197,
+   "times": {
+    "h1": {
+     "frame_s": 0.5712403719999202,
+     "predict_s": 10.580170200999419
+    },
+    "da": {
+     "frame_s": 0.3575672229999327,
+     "predict_s": 3.5433281970008466
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 09:30:17",
+   "gate": null
+  },
+  "C_A_s5_C-lin": {
+   "input_hash": "2fdbc7ce2dd55488",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6353060,
+   "sha256": "8aeeae04835bf664b34f5abc7084ffd7a2c59b96b0c07fa1ef7cf68b4381bd5d",
+   "input_s": 0.3942307860006622,
+   "times": {
+    "h1": {
+     "frame_s": 0.6001235149997228,
+     "predict_s": 10.658177946999785
+    },
+    "da": {
+     "frame_s": 0.5995884089998071,
+     "predict_s": 3.4749424239998916
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 09:30:33",
+   "gate": null
+  },
+  "C_A_s5_C-snaive": {
+   "input_hash": "2c4d70c6af9c0ad0",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6351576,
+   "sha256": "e48cab13c9230a7f393f2688e77b30f64687f0143523c73d2dabf336705ecc52",
+   "input_s": 0.38980746700053714,
+   "times": {
+    "h1": {
+     "frame_s": 0.07190060299944889,
+     "predict_s": 10.334253129999524
+    },
+    "da": {
+     "frame_s": 0.05838859799951024,
+     "predict_s": 3.5324500639999314
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 09:30:48",
+   "gate": null
+  },
+  "C_A_s5_C-HEEW": {
+   "input_hash": "b8c42b527d612299",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6349419,
+   "sha256": "c5edc834ff794af14a9438034169f2a5aba66b4669cf883ffd31a0e3346c80ec",
+   "input_s": 0.47745169999961945,
+   "times": {
+    "h1": {
+     "frame_s": 0.6619667129998561,
+     "predict_s": 10.400604046000808
+    },
+    "da": {
+     "frame_s": 0.6039797919993362,
+     "predict_s": 3.44614339599957
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 09:31:04",
+   "gate": null
+  },
+  "C_A_s5_C-BDG2": {
+   "input_hash": "aed321c947b2a02b",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6352840,
+   "sha256": "2667a62ff2719c8497580a8da5245967f2b80aa84545898fac9537cab0a1870c",
+   "input_s": 0.3477920229997835,
+   "times": {
+    "h1": {
+     "frame_s": 0.3541694049999933,
+     "predict_s": 10.47931233700001
+    },
+    "da": {
+     "frame_s": 0.571042450999812,
+     "predict_s": 3.472834404000423
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 09:31:20",
+   "gate": null
+  },
+  "C_A_s6_C0": {
+   "input_hash": "245a139262483238",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6353773,
+   "sha256": "2a4fa1f331e214d035e5774340d83beaad3f100f4dcba7588952f12d288f8b77",
+   "input_s": 0.257734623000033,
+   "times": {
+    "h1": {
+     "frame_s": 0.32991492800010747,
+     "predict_s": 10.620127252999737
+    },
+    "da": {
+     "frame_s": 0.5599780989996361,
+     "predict_s": 3.5631650899995293
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 09:31:35",
+   "gate": null
+  },
+  "C_A_s6_C-lin": {
+   "input_hash": "f383b86dad69bfbf",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6353331,
+   "sha256": "63189b70ec988ef6bad6a05f80575ade7c6d4452a0624a8ea7945003a193cf8c",
+   "input_s": 0.3119679980000001,
+   "times": {
+    "h1": {
+     "frame_s": 0.3249685889995817,
+     "predict_s": 10.866514155000004
+    },
+    "da": {
+     "frame_s": 0.5251771519997419,
+     "predict_s": 3.8787451170001077
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 09:31:52",
+   "gate": null
+  },
+  "C_A_s6_C-snaive": {
+   "input_hash": "d739630e6a0bc1f7",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6351650,
+   "sha256": "f18f64efc3dedb31b8a835ac1273c43e34ab56fc5aa0e7bf6b73e876159b4a85",
+   "input_s": 1.1785836660001223,
+   "times": {
+    "h1": {
+     "frame_s": 1.9598152359994856,
+     "predict_s": 13.849437746999683
+    },
+    "da": {
+     "frame_s": 0.07423289600046701,
+     "predict_s": 2.0715209019999747
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 10:35:36",
+   "gate": null
+  },
+  "C_A_s6_C-HEEW": {
+   "input_hash": "db48119ec30b65a1",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6350390,
+   "sha256": "d98e496dcc5e090fdda515ace0c2f271834f79add79a5d4070912b0e35e99f92",
+   "input_s": 0.31450760400002764,
+   "times": {
+    "h1": {
+     "frame_s": 0.3503762710006413,
+     "predict_s": 9.670026994999716
+    },
+    "da": {
+     "frame_s": 0.34993157899953076,
+     "predict_s": 2.1171737460008444
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 10:35:49",
+   "gate": null
+  },
+  "C_A_s6_C-BDG2": {
+   "input_hash": "5d19511654b5855f",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6352782,
+   "sha256": "076591e5f6ede49a7cac151a633ea9569c6d8a4d54f553dc5ecc4cb0e56a71d5",
+   "input_s": 0.2613350930005254,
+   "times": {
+    "h1": {
+     "frame_s": 0.35837332399933075,
+     "predict_s": 9.675630167001145
+    },
+    "da": {
+     "frame_s": 0.5668241820003459,
+     "predict_s": 2.200816749000296
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 10:36:03",
+   "gate": null
+  },
+  "C_A_s7_C0": {
+   "input_hash": "77e941a40be93206",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6353267,
+   "sha256": "22e3bf8477aa83807a11c7ac8a349a163200da005d3ec35248354b31d26625f8",
+   "input_s": 0.2575187429993093,
+   "times": {
+    "h1": {
+     "frame_s": 0.34310317900053633,
+     "predict_s": 9.721980037000321
+    },
+    "da": {
+     "frame_s": 0.6131071349991544,
+     "predict_s": 2.8497482759994455
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 10:36:17",
+   "gate": null
+  },
+  "C_A_s7_C-lin": {
+   "input_hash": "56426193a22cf7e0",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6352698,
+   "sha256": "741f87731a6b18cd03c01d192bb1c2d170dda376783e3671a271f8f9379d19cd",
+   "input_s": 0.2591720919990621,
+   "times": {
+    "h1": {
+     "frame_s": 0.36780313399867737,
+     "predict_s": 9.797330557999885
+    },
+    "da": {
+     "frame_s": 0.5387379060011881,
+     "predict_s": 3.0072243769991474
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 10:36:31",
+   "gate": null
+  },
+  "C_A_s7_C-snaive": {
+   "input_hash": "53d4e010db5bb153",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6350971,
+   "sha256": "2d5b0861655ca7eaf949191e8f9c81d3cb0d66c48db550ca4809a81ad2ec8437",
+   "input_s": 0.28301224800088676,
+   "times": {
+    "h1": {
+     "frame_s": 0.0599612360001629,
+     "predict_s": 10.205207666000206
+    },
+    "da": {
+     "frame_s": 0.061750480001137475,
+     "predict_s": 3.0625138609993883
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 10:36:46",
+   "gate": null
+  },
+  "C_A_s7_C-HEEW": {
+   "input_hash": "00d7de116f04313c",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6349759,
+   "sha256": "3dc1565135cca0e7d831b15a06fd74fbf69fdd37d3565ce224c77e8880d49fe5",
+   "input_s": 0.3989679589994921,
+   "times": {
+    "h1": {
+     "frame_s": 0.44909784399897035,
+     "predict_s": 10.197931186999995
+    },
+    "da": {
+     "frame_s": 0.5928649719990062,
+     "predict_s": 3.4897908679995453
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 10:37:01",
+   "gate": null
+  },
+  "C_A_s7_C-BDG2": {
+   "input_hash": "a4938ea7a8cbc7c8",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6352143,
+   "sha256": "a3f46700e7b8908791acf8c91184a5e2cff0717b72c63dcc2eaf54392f64e852",
+   "input_s": 0.3557223130010243,
+   "times": {
+    "h1": {
+     "frame_s": 0.3629372399991553,
+     "predict_s": 10.493167886001174
+    },
+    "da": {
+     "frame_s": 0.5898583979997056,
+     "predict_s": 3.488265013000273
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 10:37:17",
+   "gate": null
+  },
+  "C_A_s8_C0": {
+   "input_hash": "d36a51637e6d0b71",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6353142,
+   "sha256": "60f191e17418e07c59e3421d1d7afdd4a06df858e2e367be1ca4e021a0efd66c",
+   "input_s": 0.2760016419997555,
+   "times": {
+    "h1": {
+     "frame_s": 0.33641294700100843,
+     "predict_s": 10.497404214998824
+    },
+    "da": {
+     "frame_s": 0.5533618690005824,
+     "predict_s": 3.503389759000129
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 10:37:33",
+   "gate": null
+  },
+  "C_A_s8_C-lin": {
+   "input_hash": "25094d0184cfa1d2",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6353462,
+   "sha256": "61fff29efa9133194c57b1bbe140f13225b17b3879f0e30bd9670b2324d86a51",
+   "input_s": 0.2621992260010302,
+   "times": {
+    "h1": {
+     "frame_s": 0.3486015430007683,
+     "predict_s": 10.615512222999314
+    },
+    "da": {
+     "frame_s": 0.580907400999422,
+     "predict_s": 3.3875283710003714
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 10:37:48",
+   "gate": null
+  },
+  "C_A_s8_C-snaive": {
+   "input_hash": "840a3919d5bb580e",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6351801,
+   "sha256": "984094b44e6ae826698e9fc4328de2942a2a5d511a9b66034f610b0ea2509924",
+   "input_s": 0.242837136000162,
+   "times": {
+    "h1": {
+     "frame_s": 0.04531477700038522,
+     "predict_s": 10.582874714000354
+    },
+    "da": {
+     "frame_s": 0.07811693399889919,
+     "predict_s": 3.35592798000107
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 10:38:03",
+   "gate": null
+  },
+  "C_A_s8_C-HEEW": {
+   "input_hash": "d0f6d8c395f18e35",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6350471,
+   "sha256": "173647f2d607f52761a90107c2c42785807b0e40b0c5d40bf5141262f2164745",
+   "input_s": 0.30465732799893885,
+   "times": {
+    "h1": {
+     "frame_s": 0.32911373199931404,
+     "predict_s": 10.636546371000804
+    },
+    "da": {
+     "frame_s": 0.6179433390007034,
+     "predict_s": 3.48062387400023
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 10:38:19",
+   "gate": null
+  },
+  "C_A_s8_C-BDG2": {
+   "input_hash": "f9c4ecf1650c724b",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6352072,
+   "sha256": "c510f1bdc2e0a6d8fbfe31853f5c2617a908f26da9cf3b61d1a851eaa2717886",
+   "input_s": 0.24533909700039658,
+   "times": {
+    "h1": {
+     "frame_s": 0.3297091679996811,
+     "predict_s": 10.710366227000122
+    },
+    "da": {
+     "frame_s": 0.5748382479996508,
+     "predict_s": 3.385530137000387
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 10:38:34",
+   "gate": null
+  },
+  "C_A_s9_C0": {
+   "input_hash": "6ad9fd1b4d258f56",
+   "n_cells": 874744,
+   "finite_share": {
+    "h1": 1.0,
+    "da": 1.0
+   },
+   "bytes": 6353486,
+   "sha256": "014f5ee24818c3c47b5d9165968072160c31b7de4e5cf3c939819e07c799c183",
+   "input_s": 0.26680034400123986,
+   "times": {
+    "h1": {
+     "frame_s": 0.3343889309999213,
+     "predict_s": 10.896086076998472
+    },
+    "da": {
+     "frame_s": 0.5352794619993801,
+     "predict_s": 3.482565780001096
+    }
+   },
+   "gpu": "Tesla T4",
+   "finished": "2026-12-15 10:38:50",
+   "gate": null
+  }
+ },
+ "smoke": false
+}

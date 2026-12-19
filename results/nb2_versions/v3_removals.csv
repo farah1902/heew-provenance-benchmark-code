@@ -1,0 +1,5 @@
+variable,columns_with_raw_values,rounding_level_columns,at_cap_columns,rounding_level_at_cap_columns,removed_in_rounding_level_columns,removed_truth_cells_in_rounding_level_columns,removed_shesd_cells,removed_beyond_V1_cells,removed_truth_cells_shesd,buildings_with_shesd
+E,146,0,22,0,0,0,51606,44065,38580,93
+PV,46,1,45,1,1577,0,70732,65487,63670,45
+C,102,14,35,13,21377,1369,60617,60617,25046,67
+H,70,42,37,32,54517,11233,67709,67709,22893,58

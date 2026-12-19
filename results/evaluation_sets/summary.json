@@ -1,0 +1,239 @@
+{
+ "tool": "tools/evaluation_sets.py",
+ "python": "3.12.1",
+ "numpy": "1.26.4",
+ "pandas": "2.2.0",
+ "definition": "D30",
+ "checks": {
+  "erep_inside_code3": true,
+  "erep_not_in_EX_buildings": true,
+  "by_year_sums_to_total": true,
+  "reference_is_M1_plus_code3": true
+ },
+ "erep_buildings": [
+  {
+   "variable": "Electricity",
+   "code3_cells": 15098,
+   "removed_by_R5": 2,
+   "Erep": 15096,
+   "buildings_with_Erep": 14,
+   "Erep_at_GBC_hours": 1,
+   "Erep_in_Z": 12,
+   "Erep_EX_buildings": 0,
+   "Magg_hours": null
+  },
+  {
+   "variable": "PV",
+   "code3_cells": 15143,
+   "removed_by_R5": 0,
+   "Erep": 15143,
+   "buildings_with_Erep": 3,
+   "Erep_at_GBC_hours": 1,
+   "Erep_in_Z": 244,
+   "Erep_EX_buildings": 0,
+   "Magg_hours": null
+  },
+  {
+   "variable": "Cooling",
+   "code3_cells": 44087,
+   "removed_by_R5": 0,
+   "Erep": 44087,
+   "buildings_with_Erep": 38,
+   "Erep_at_GBC_hours": 3,
+   "Erep_in_Z": 153,
+   "Erep_EX_buildings": 0,
+   "Magg_hours": null
+  },
+  {
+   "variable": "Heat",
+   "code3_cells": 54690,
+   "removed_by_R5": 5,
+   "Erep": 54685,
+   "buildings_with_Erep": 23,
+   "Erep_at_GBC_hours": 2,
+   "Erep_in_Z": 2183,
+   "Erep_EX_buildings": 0,
+   "Magg_hours": null
+  }
+ ],
+ "erep_aggregates": [
+  {
+   "variable": "Electricity",
+   "level": "Total",
+   "Erep": 2380,
+   "Magg_hours": 12856
+  },
+  {
+   "variable": "Electricity",
+   "level": "CN01",
+   "Erep": 2,
+   "Magg_hours": 64329
+  },
+  {
+   "variable": "Electricity",
+   "level": "CN02",
+   "Erep": 415,
+   "Magg_hours": 45437
+  },
+  {
+   "variable": "Electricity",
+   "level": "CN03",
+   "Erep": 3447,
+   "Magg_hours": 19855
+  },
+  {
+   "variable": "Electricity",
+   "level": "CN04",
+   "Erep": 3422,
+   "Magg_hours": 47856
+  },
+  {
+   "variable": "PV",
+   "level": "Total",
+   "Erep": 6254,
+   "Magg_hours": 13118
+  },
+  {
+   "variable": "PV",
+   "level": "CN01",
+   "Erep": 0,
+   "Magg_hours": 78424
+  },
+  {
+   "variable": "PV",
+   "level": "CN02",
+   "Erep": 832,
+   "Magg_hours": 70308
+  },
+  {
+   "variable": "PV",
+   "level": "CN03",
+   "Erep": 140,
+   "Magg_hours": 37261
+  },
+  {
+   "variable": "PV",
+   "level": "CN04",
+   "Erep": 14134,
+   "Magg_hours": 37100
+  },
+  {
+   "variable": "Cooling",
+   "level": "Total",
+   "Erep": 17657,
+   "Magg_hours": 30154
+  },
+  {
+   "variable": "Cooling",
+   "level": "CN01",
+   "Erep": 0,
+   "Magg_hours": 78711
+  },
+  {
+   "variable": "Cooling",
+   "level": "CN02",
+   "Erep": 14236,
+   "Magg_hours": 50464
+  },
+  {
+   "variable": "Cooling",
+   "level": "CN03",
+   "Erep": 10439,
+   "Magg_hours": 45187
+  },
+  {
+   "variable": "Cooling",
+   "level": "CN04",
+   "Erep": 7926,
+   "Magg_hours": 69026
+  },
+  {
+   "variable": "Heat",
+   "level": "Total",
+   "Erep": 30959,
+   "Magg_hours": 45630
+  },
+  {
+   "variable": "Heat",
+   "level": "CN01",
+   "Erep": 3,
+   "Magg_hours": 56462
+  },
+  {
+   "variable": "Heat",
+   "level": "CN02",
+   "Erep": 103,
+   "Magg_hours": 78740
+  },
+  {
+   "variable": "Heat",
+   "level": "CN03",
+   "Erep": 30905,
+   "Magg_hours": 45684
+  },
+  {
+   "variable": "Heat",
+   "level": "CN04",
+   "Erep": 0,
+   "Magg_hours": 0
+  }
+ ],
+ "vrr_reference": [
+  {
+   "variable": "Electricity",
+   "years": "2014-2022",
+   "reference_cells": 10808805,
+   "M1_cells": 10793710,
+   "code3_cells": 15095
+  },
+  {
+   "variable": "Electricity",
+   "years": "2014-2017",
+   "reference_cells": 4711731,
+   "M1_cells": 4703842,
+   "code3_cells": 7889
+  },
+  {
+   "variable": "PV",
+   "years": "2014-2022",
+   "reference_cells": 3504903,
+   "M1_cells": 3489761,
+   "code3_cells": 15142
+  },
+  {
+   "variable": "PV",
+   "years": "2014-2017",
+   "reference_cells": 1570743,
+   "M1_cells": 1564773,
+   "code3_cells": 5970
+  },
+  {
+   "variable": "Cooling",
+   "years": "2014-2022",
+   "reference_cells": 6861806,
+   "M1_cells": 6817722,
+   "code3_cells": 44084
+  },
+  {
+   "variable": "Cooling",
+   "years": "2014-2017",
+   "reference_cells": 2895340,
+   "M1_cells": 2876164,
+   "code3_cells": 19176
+  },
+  {
+   "variable": "Heat",
+   "years": "2014-2022",
+   "reference_cells": 3484322,
+   "M1_cells": 3429639,
+   "code3_cells": 54683
+  },
+  {
+   "variable": "Heat",
+   "years": "2014-2017",
+   "reference_cells": 1517306,
+   "M1_cells": 1500236,
+   "code3_cells": 17070
+  }
+ ]
+}

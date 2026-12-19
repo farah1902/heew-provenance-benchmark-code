@@ -1,0 +1,155 @@
+{
+ "decision": "D61 (PROPOSED)",
+ "rate": 0.08,
+ "test_seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "cleaners": [
+  "C0",
+  "C-lin",
+  "C-snaive",
+  "C-HEEW",
+  "C-BDG2"
+ ],
+ "test_hours": {
+  "A": 17520,
+  "B": 26304
+ },
+ "injected_cells_test_years_median": {
+  "E_A": 99053.0,
+  "E_B": 26150.0,
+  "C_A": 69913.5,
+  "C_B": 192594.5
+ },
+ "injected_cells_test_years_range": {
+  "E_A": [
+   91627,
+   102112
+  ],
+  "E_B": [
+   22836,
+   30079
+  ],
+  "C_A": [
+   69248,
+   71720
+  ],
+  "C_B": [
+   190054,
+   196492
+  ]
+ },
+ "lightgbm": {
+  "units": {
+   "E_h1_A": {
+    "source": "lgbm_E_building_h1_V2_A.json",
+    "pred_s_per_seed_all_rows": 681.8,
+    "rows_all": 2505360,
+    "rows_eligible": 1238162,
+    "share": 0.494,
+    "pred_s_per_seed_eligible": 336.9
+   },
+   "E_h1_B": {
+    "source": "lgbm_E_building_h1_V2_B.json",
+    "pred_s_per_seed_all_rows": 609.1,
+    "rows_all": 3840384,
+    "rows_eligible": 326875,
+    "share": 0.085,
+    "pred_s_per_seed_eligible": 51.8
+   },
+   "E_da_A": {
+    "source": "lgbm_E_building_da_V2_A.json",
+    "pred_s_per_seed_all_rows": 631.2,
+    "rows_all": 2505360,
+    "rows_eligible": 1238162,
+    "share": 0.494,
+    "pred_s_per_seed_eligible": 311.9
+   },
+   "E_da_B": {
+    "source": "lgbm_E_building_da_V2_B.json",
+    "pred_s_per_seed_all_rows": 655.0,
+    "rows_all": 3840384,
+    "rows_eligible": 326875,
+    "share": 0.085,
+    "pred_s_per_seed_eligible": 55.7
+   },
+   "C_h1_A": {
+    "source": "lgbm_C_building_h1_V2_A.json",
+    "pred_s_per_seed_all_rows": 435.7,
+    "rows_all": 1734480,
+    "rows_eligible": 873919,
+    "share": 0.504,
+    "pred_s_per_seed_eligible": 219.5
+   },
+   "C_h1_B": {
+    "source": "lgbm_C_building_h1_V1_B.json",
+    "pred_s_per_seed_all_rows": 391.3,
+    "rows_all": 2656704,
+    "rows_eligible": 2407431,
+    "share": 0.906,
+    "pred_s_per_seed_eligible": 354.6
+   },
+   "C_da_A": {
+    "source": "lgbm_C_building_da_V2_A.json",
+    "pred_s_per_seed_all_rows": 444.2,
+    "rows_all": 1734480,
+    "rows_eligible": 873919,
+    "share": 0.504,
+    "pred_s_per_seed_eligible": 223.8
+   },
+   "C_da_B": {
+    "source": "lgbm_C_building_da_V1_B.json",
+    "pred_s_per_seed_all_rows": 406.5,
+    "rows_all": 2656704,
+    "rows_eligible": 2407431,
+    "share": 0.906,
+    "pred_s_per_seed_eligible": 368.4
+   }
+  },
+  "h_per_test_seed_and_cleaner_both_lgbm_seeds": 1.068,
+  "cpu_h": {
+   "5 cleaners, LightGBM seeds 0-1": 53.4,
+   "4 cleaners (C0 = C-BDG2 at injected cells), seeds 0-1": 42.7,
+   "5 cleaners, seed 0": 26.7,
+   "4 cleaners, seed 0": 21.4
+  },
+  "note": "upper bound: the fold-run time includes saving predictions and the booster gzip; time one unit first"
+ },
+ "nhits": {
+  "units": {
+   "E_h1": {
+    "n": 5,
+    "predict_s_per_year": 6.12,
+    "frame_s": 0.61
+   },
+   "E_da": {
+    "n": 5,
+    "predict_s_per_year": 0.6,
+    "frame_s": 0.61
+   },
+   "C_h1": {
+    "n": 5,
+    "predict_s_per_year": 4.42,
+    "frame_s": 0.41
+   },
+   "C_da": {
+    "n": 5,
+    "predict_s_per_year": 0.44,
+    "frame_s": 0.41
+   }
+  },
+  "s_per_test_seed_cleaner_model_seed": 62.0,
+  "gpu_h_5_cleaners": 2.58,
+  "note": "prediction and frames only, on a T4; add loading the 24 saved V2 units and building the inputs (not measured); upper estimate x1.5",
+  "gpu_h_5_cleaners_upper": 3.87
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "key": "naive_PV_aggregate_h1_V0",
+ "settings": {
+  "family": "naive",
+  "variable": "PV",
+  "level": "aggregate",
+  "horizon": "h1",
+  "version": "V0",
+  "configs": 20,
+  "rounds": 3000,
+  "seeds": null,
+  "quick": false,
+  "archive": "6e206eec75566888"
+ },
+ "settings_hash": "c47bed9a9067435f",
+ "n_series": 1,
+ "n_search": 1,
+ "names": [
+  "CN03"
+ ],
+ "search_names": [
+  "CN03"
+ ],
+ "dropped": [],
+ "runtime_s": 0.015647399937734008,
+ "backend": "local CPU (Intel64 Family 6 Model 140 Stepping 1, GenuineIntel), 8 threads",
+ "versions": {
+  "python": "3.12.1",
+  "numpy": "1.26.4",
+  "pandas": "2.2.0"
+ },
+ "test_years_used": [],
+ "naive_daily": {
+  "fallback_cells": 0,
+  "own_val_MASE": 0.7429013578379554
+ },
+ "naive_weekly": {
+  "fallback_cells": 0,
+  "own_val_MASE": 0.9621956811998245
+ },
+ "input_hash": "31ab75d8be267bae",
+ "input_hash_stamped_after_run": true
+}

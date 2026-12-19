@@ -1,0 +1,189 @@
+variable,check,code,length_bin,cells,value
+E,random-draw share by code,1.0,1,286.0,0.0
+E,random-draw share by code,1.0,2-3,322.0,0.0
+E,random-draw share by code,1.0,4-24,2386.0,0.005448449287510477
+E,random-draw share by code,1.0,>24,3106.0,0.47907276239536384
+E,random-draw share by code,1.0,all,6100.0,0.2460655737704918
+E,random-draw share by code,2.0,1,245.0,0.05714285714285714
+E,random-draw share by code,2.0,2-3,379.0,0.20316622691292877
+E,random-draw share by code,2.0,4-24,12598.0,0.6702651214478489
+E,random-draw share by code,2.0,>24,15512.0,0.7016503352243424
+E,random-draw share by code,2.0,all,28734.0,0.6758195865525162
+E,random-draw share by code,3.0,1,965.0,0.002072538860103627
+E,random-draw share by code,3.0,2-3,2719.0,0.10150790731886723
+E,random-draw share by code,3.0,4-24,11385.0,0.23794466403162054
+E,random-draw share by code,3.0,>24,29.0,0.27586206896551724
+E,random-draw share by code,3.0,all,15098.0,0.19837064511855876
+E,filled cells in runs > 720 h (share),,,,0.2452535448209565
+E,random-draw cells in runs > 720 h (share of random-draw cells),,,,0.39096801170813295
+E,random-draw cells that are code 3 (share),,,,0.12523520802843405
+E,theta = 0 columns,,,,0.0
+E,random-draw cells in theta = 0 columns (share),,,,0.0
+E,random-draw share in theta = 0 columns,,,,
+E,random-draw share in theta > 0 columns,,,,0.4789513738684611
+E,random-draw cells within 720 h of the series start or end (share),,,,0.05180848839640393
+E,"random draws that produced -1 (label 5, code 4-6; not in codes 1-3)",,,,777.0
+E,"random-draw cells, codes 1-3",,,,23915.0
+E,buildings with an NB3 scale,,,,146.0
+E,random-draw cells by t + 720 h: same run (share),,,,0.362701233535438
+E,"random-draw cells by t + 720 h: same run (share), code 1",1.0,,1501.0,0.9913391072618255
+E,"random-draw cells by t + 720 h: same run (share), code 2",2.0,,19419.0,0.3700499510788403
+E,"random-draw cells by t + 720 h: same run (share), code 3",3.0,,2995.0,0.0
+E,random-draw cells by t + 720 h: another removed cell (share),,,,0.585490278068158
+E,"random-draw cells by t + 720 h: another removed cell (share), code 1",1.0,,1501.0,0.008660892738174551
+E,"random-draw cells by t + 720 h: another removed cell (share), code 2",2.0,,19419.0,0.5698027704825172
+E,"random-draw cells by t + 720 h: another removed cell (share), code 3",3.0,,2995.0,0.9762938230383973
+E,random-draw cells by t + 720 h: series end (share),,,,0.05009408321137362
+E,"random-draw cells by t + 720 h: series end (share), code 1",1.0,,1501.0,0.0
+E,"random-draw cells by t + 720 h: series end (share), code 2",2.0,,19419.0,0.060147278438642565
+E,"random-draw cells by t + 720 h: series end (share), code 3",3.0,,2995.0,0.01001669449081803
+E,random-draw cells by t + 720 h: series start (share),,,,0.0017144051850303157
+E,"random-draw cells by t + 720 h: series start (share), code 1",1.0,,1501.0,0.0
+E,"random-draw cells by t + 720 h: series start (share), code 2",2.0,,19419.0,0.0
+E,"random-draw cells by t + 720 h: series start (share), code 3",3.0,,2995.0,0.013689482470784642
+E,random-draw cells by t + 720 h: other (share),,,,0.0
+E,"random-draw cells by t + 720 h: other (share), code 1",1.0,,1501.0,0.0
+E,"random-draw cells by t + 720 h: other (share), code 2",2.0,,19419.0,0.0
+E,"random-draw cells by t + 720 h: other (share), code 3",3.0,,2995.0,0.0
+PV,random-draw share by code,1.0,1,88.0,0.0
+PV,random-draw share by code,1.0,2-3,106.0,0.0
+PV,random-draw share by code,1.0,4-24,753.0,0.0
+PV,random-draw share by code,1.0,>24,125.0,0.0
+PV,random-draw share by code,1.0,all,1072.0,0.0
+PV,random-draw share by code,2.0,1,10.0,0.0
+PV,random-draw share by code,2.0,2-3,2.0,0.0
+PV,random-draw share by code,2.0,4-24,1.0,0.0
+PV,random-draw share by code,2.0,>24,0.0,
+PV,random-draw share by code,2.0,all,13.0,0.0
+PV,random-draw share by code,3.0,1,575.0,0.0
+PV,random-draw share by code,3.0,2-3,1488.0,0.125
+PV,random-draw share by code,3.0,4-24,12414.0,0.4498147253101337
+PV,random-draw share by code,3.0,>24,666.0,0.31981981981981983
+PV,random-draw share by code,3.0,all,15143.0,0.395100046225979
+PV,filled cells in runs > 720 h (share),,,,0.0
+PV,random-draw cells in runs > 720 h (share of random-draw cells),,,,0.0
+PV,random-draw cells that are code 3 (share),,,,1.0
+PV,theta = 0 columns,,,,0.0
+PV,random-draw cells in theta = 0 columns (share),,,,0.0
+PV,random-draw share in theta = 0 columns,,,,
+PV,random-draw share in theta > 0 columns,,,,0.3686837564702983
+PV,random-draw cells within 720 h of the series start or end (share),,,,0.0
+PV,"random draws that produced -1 (label 5, code 4-6; not in codes 1-3)",,,,0.0
+PV,"random-draw cells, codes 1-3",,,,5983.0
+PV,buildings with an NB3 scale,,,,46.0
+PV,random-draw cells by t + 720 h: same run (share),,,,0.0
+PV,"random-draw cells by t + 720 h: same run (share), code 1",1.0,,0.0,
+PV,"random-draw cells by t + 720 h: same run (share), code 2",2.0,,0.0,
+PV,"random-draw cells by t + 720 h: same run (share), code 3",3.0,,5983.0,0.0
+PV,random-draw cells by t + 720 h: another removed cell (share),,,,1.0
+PV,"random-draw cells by t + 720 h: another removed cell (share), code 1",1.0,,0.0,
+PV,"random-draw cells by t + 720 h: another removed cell (share), code 2",2.0,,0.0,
+PV,"random-draw cells by t + 720 h: another removed cell (share), code 3",3.0,,5983.0,1.0
+PV,random-draw cells by t + 720 h: series end (share),,,,0.0
+PV,"random-draw cells by t + 720 h: series end (share), code 1",1.0,,0.0,
+PV,"random-draw cells by t + 720 h: series end (share), code 2",2.0,,0.0,
+PV,"random-draw cells by t + 720 h: series end (share), code 3",3.0,,5983.0,0.0
+PV,random-draw cells by t + 720 h: series start (share),,,,0.0
+PV,"random-draw cells by t + 720 h: series start (share), code 1",1.0,,0.0,
+PV,"random-draw cells by t + 720 h: series start (share), code 2",2.0,,0.0,
+PV,"random-draw cells by t + 720 h: series start (share), code 3",3.0,,5983.0,0.0
+PV,random-draw cells by t + 720 h: other (share),,,,0.0
+PV,"random-draw cells by t + 720 h: other (share), code 1",1.0,,0.0,
+PV,"random-draw cells by t + 720 h: other (share), code 2",2.0,,0.0,
+PV,"random-draw cells by t + 720 h: other (share), code 3",3.0,,5983.0,0.0
+C,random-draw share by code,1.0,1,184.0,0.005434782608695652
+C,random-draw share by code,1.0,2-3,212.0,0.0
+C,random-draw share by code,1.0,4-24,1497.0,0.0013360053440213762
+C,random-draw share by code,1.0,>24,2902.0,0.512749827705031
+C,random-draw share by code,1.0,all,4795.0,0.310948905109489
+C,random-draw share by code,2.0,1,714.0,0.0014005602240896359
+C,random-draw share by code,2.0,2-3,1641.0,0.1834247410115783
+C,random-draw share by code,2.0,4-24,14806.0,0.5468728893691747
+C,random-draw share by code,2.0,>24,15025.0,0.4777371048252912
+C,random-draw share by code,2.0,all,32186.0,0.4839681849251227
+C,random-draw share by code,3.0,1,2938.0,0.1024506466984343
+C,random-draw share by code,3.0,2-3,4656.0,0.24570446735395188
+C,random-draw share by code,3.0,4-24,31544.0,0.32833502409332993
+C,random-draw share by code,3.0,>24,4949.0,0.2285310163669428
+C,random-draw share by code,3.0,all,44087.0,0.2933517817043573
+C,filled cells in runs > 720 h (share),,,,0.06775793161296689
+C,random-draw cells in runs > 720 h (share of random-draw cells),,,,0.07319756008133062
+C,random-draw cells that are code 3 (share),,,,0.431085630478984
+C,theta = 0 columns,,,,13.0
+C,random-draw cells in theta = 0 columns (share),,,,0.11516282790573648
+C,random-draw share in theta = 0 columns,,,,0.5860899067005937
+C,random-draw share in theta > 0 columns,,,,0.35313210860282285
+C,random-draw cells within 720 h of the series start or end (share),,,,0.040965301156628116
+C,"random draws that produced -1 (label 5, code 4-6; not in codes 1-3)",,,,5874.0
+C,"random-draw cells, codes 1-3",,,,30001.0
+C,buildings with an NB3 scale,,,,89.0
+C,random-draw cells by t + 720 h: same run (share),,,,0.18662711242958568
+C,"random-draw cells by t + 720 h: same run (share), code 1",1.0,,1491.0,0.9979879275653923
+C,"random-draw cells by t + 720 h: same run (share), code 2",2.0,,15577.0,0.2371445079283559
+C,"random-draw cells by t + 720 h: same run (share), code 3",3.0,,12933.0,0.03224309904894456
+C,random-draw cells by t + 720 h: another removed cell (share),,,,0.7724075864137863
+C,"random-draw cells by t + 720 h: another removed cell (share), code 1",1.0,,1491.0,0.002012072434607646
+C,"random-draw cells by t + 720 h: another removed cell (share), code 2",2.0,,15577.0,0.7094434101559992
+C,"random-draw cells by t + 720 h: another removed cell (share), code 3",3.0,,12933.0,0.937060233511173
+C,random-draw cells by t + 720 h: series end (share),,,,0.013232892236925435
+C,"random-draw cells by t + 720 h: series end (share), code 1",1.0,,1491.0,0.0
+C,"random-draw cells by t + 720 h: series end (share), code 2",2.0,,15577.0,0.0
+C,"random-draw cells by t + 720 h: series end (share), code 3",3.0,,12933.0,0.03069666743988247
+C,random-draw cells by t + 720 h: series start (share),,,,0.027732408919702675
+C,"random-draw cells by t + 720 h: series start (share), code 1",1.0,,1491.0,0.0
+C,"random-draw cells by t + 720 h: series start (share), code 2",2.0,,15577.0,0.05341208191564486
+C,"random-draw cells by t + 720 h: series start (share), code 3",3.0,,12933.0,0.0
+C,random-draw cells by t + 720 h: other (share),,,,0.0
+C,"random-draw cells by t + 720 h: other (share), code 1",1.0,,1491.0,0.0
+C,"random-draw cells by t + 720 h: other (share), code 2",2.0,,15577.0,0.0
+C,"random-draw cells by t + 720 h: other (share), code 3",3.0,,12933.0,0.0
+H,random-draw share by code,1.0,1,102.0,0.0
+H,random-draw share by code,1.0,2-3,106.0,0.009433962264150943
+H,random-draw share by code,1.0,4-24,737.0,0.0203527815468114
+H,random-draw share by code,1.0,>24,2260.0,0.6588495575221239
+H,random-draw share by code,1.0,all,3205.0,0.46957878315132606
+H,random-draw share by code,2.0,1,2.0,0.0
+H,random-draw share by code,2.0,2-3,0.0,
+H,random-draw share by code,2.0,4-24,0.0,
+H,random-draw share by code,2.0,>24,0.0,
+H,random-draw share by code,2.0,all,2.0,0.0
+H,random-draw share by code,3.0,1,3169.0,0.0003155569580309246
+H,random-draw share by code,3.0,2-3,4395.0,0.08191126279863481
+H,random-draw share by code,3.0,4-24,32864.0,0.317429406037001
+H,random-draw share by code,3.0,>24,14262.0,0.6149908848688823
+H,random-draw share by code,3.0,all,54690.0,0.3577253611263485
+H,filled cells in runs > 720 h (share),,,,0.12366789298236523
+H,random-draw cells in runs > 720 h (share of random-draw cells),,,,0.2542123498979543
+H,random-draw cells that are code 3 (share),,,,0.9285680383501828
+H,theta = 0 columns,,,,25.0
+H,random-draw cells in theta = 0 columns (share),,,,0.0
+H,random-draw share in theta = 0 columns,,,,
+H,random-draw share in theta > 0 columns,,,,0.36390486553707446
+H,random-draw cells within 720 h of the series start or end (share),,,,0.13014381318524848
+H,"random draws that produced -1 (label 5, code 4-6; not in codes 1-3)",,,,0.0
+H,"random-draw cells, codes 1-3",,,,21069.0
+H,buildings with an NB3 scale,,,,45.0
+H,random-draw cells by t + 720 h: same run (share),,,,0.168968626892591
+H,"random-draw cells by t + 720 h: same run (share), code 1",1.0,,1505.0,0.988704318936877
+H,"random-draw cells by t + 720 h: same run (share), code 2",2.0,,0.0,
+H,"random-draw cells by t + 720 h: same run (share), code 3",3.0,,19564.0,0.10590881210386424
+H,random-draw cells by t + 720 h: another removed cell (share),,,,0.7008875599221606
+H,"random-draw cells by t + 720 h: another removed cell (share), code 1",1.0,,1505.0,0.011295681063122924
+H,"random-draw cells by t + 720 h: another removed cell (share), code 2",2.0,,0.0,
+H,"random-draw cells by t + 720 h: another removed cell (share), code 3",3.0,,19564.0,0.7539358004498058
+H,random-draw cells by t + 720 h: series end (share),,,,0.0706250889933077
+H,"random-draw cells by t + 720 h: series end (share), code 1",1.0,,1505.0,0.0
+H,"random-draw cells by t + 720 h: series end (share), code 2",2.0,,0.0,
+H,"random-draw cells by t + 720 h: series end (share), code 3",3.0,,19564.0,0.07605806583520752
+H,random-draw cells by t + 720 h: series start (share),,,,0.059518724191940764
+H,"random-draw cells by t + 720 h: series start (share), code 1",1.0,,1505.0,0.0
+H,"random-draw cells by t + 720 h: series start (share), code 2",2.0,,0.0,
+H,"random-draw cells by t + 720 h: series start (share), code 3",3.0,,19564.0,0.06409732161112247
+H,random-draw cells by t + 720 h: other (share),,,,0.0
+H,"random-draw cells by t + 720 h: other (share), code 1",1.0,,1505.0,0.0
+H,"random-draw cells by t + 720 h: other (share), code 2",2.0,,0.0,
+H,"random-draw cells by t + 720 h: other (share), code 3",3.0,,19564.0,0.0
+E,injected cells (8 %) in events > 720 h (share),,,,0.07297702108583813
+PV,injected cells (8 %) in events > 720 h (share),,,,0.0
+C,injected cells (8 %) in events > 720 h (share),,,,0.02651643313412902
+H,injected cells (8 %) in events > 720 h (share),,,,0.2868837350966643

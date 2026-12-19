@@ -1,0 +1,55 @@
+{
+ "tool": "tools/nb5_analysis.py",
+ "fold": "dev",
+ "label": "selection year: 2017 selected the configurations, not out-of-sample",
+ "periods": [
+  "2017"
+ ],
+ "train_years": [
+  2014,
+  2016
+ ],
+ "parts": [
+  "dm",
+  "ratio",
+  "tau"
+ ],
+ "boot": 1000,
+ "boot_block_h": 168,
+ "boot_seed": 64,
+ "dm_lag": "h-1",
+ "ratio_groups": "fill-method",
+ "dm_boot_check": 0.0,
+ "out": "results\\nb5\\d76_check\\dev_default",
+ "prediction_files": 166,
+ "models": [
+  "lgbm",
+  "naive_daily",
+  "naive_weekly",
+  "nhits",
+  "patchtst",
+  "ridge"
+ ],
+ "runtime_s": 44.9,
+ "runtime_s_per_group": {
+  "E_building_h1": 44.3
+ },
+ "python": "3.12.1",
+ "numpy": "1.26.4",
+ "pandas": "2.2.0",
+ "unlabelled_filled_cells": {
+  "E_(2017,)": 0
+ },
+ "outputs": [
+  "dm.csv.gz",
+  "dm_summary.csv",
+  "matched_ratio.csv",
+  "overlap_dev.json",
+  "summary_parts.json",
+  "tables.md",
+  "tau.csv",
+  "tau_series.csv.gz",
+  "wilcoxon_pairs.csv"
+ ],
+ "overlap_dev": null
+}

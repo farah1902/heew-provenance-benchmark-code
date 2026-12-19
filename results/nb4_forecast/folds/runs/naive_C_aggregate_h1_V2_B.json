@@ -1,0 +1,83 @@
+{
+ "key": "naive_C_aggregate_h1_V2_B",
+ "settings": {
+  "design": "D58",
+  "family": "naive",
+  "variable": "C",
+  "level": "aggregate",
+  "horizon": "h1",
+  "version": "V2",
+  "fold": "B",
+  "eval_year": 2020,
+  "train_years": [
+   2014,
+   2019
+  ],
+  "seeds": null,
+  "archive": "6e206eec75566888",
+  "dev_settings_hash": "7f2fb1baaf4abfc6",
+  "dev_input_hash": "febd0135dc5a3e78",
+  "selected": null,
+  "rounds": null,
+  "eval_years": [
+   2020,
+   2021,
+   2022
+  ]
+ },
+ "settings_hash": "b4838206a118d35d",
+ "input_hash": "5ec47e86efea9d62",
+ "n_series": 5,
+ "names": [
+  "CN01",
+  "CN02",
+  "CN03",
+  "CN04",
+  "Total"
+ ],
+ "own_scale": [
+  41.22595952653685,
+  90.33435156548303,
+  1010.957283441517,
+  193.91895990836198,
+  1247.3790859424716
+ ],
+ "dropped": [],
+ "runtime_s": 0.14456550000613788,
+ "dev_reproduced": false,
+ "code": {
+  "tool": "7252e8748f9f8343",
+  "forecast": "cbc89ef930377eee",
+  "nb4_models": "0a1ae73d9ea1cc73",
+  "deep": "7d2514d8c9975a46"
+ },
+ "backend": "local CPU (Intel64 Family 6 Model 140 Stepping 1, GenuineIntel), 8 threads",
+ "versions": {
+  "python": "3.12.1",
+  "numpy": "1.26.4",
+  "pandas": "2.2.0",
+  "lightgbm": "4.6.0"
+ },
+ "test_years_used": [
+  2020,
+  2021,
+  2022
+ ],
+ "models": {
+  "naive_daily": {
+   "fallback_cells": 0
+  },
+  "naive_weekly": {
+   "fallback_cells": 0
+  }
+ },
+ "pipeline": {
+  "fallback_mean": [
+   206.58116396530076,
+   283.6162926606552,
+   6181.31758208728,
+   948.5834915154281,
+   7620.098530228665
+  ]
+ }
+}

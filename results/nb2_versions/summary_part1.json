@@ -1,0 +1,206 @@
+{
+ "notebook": "NB2_versions part 1",
+ "python": "3.12.1",
+ "numpy": "1.26.4",
+ "pandas": "2.2.0",
+ "archive_sha256": "6e206eec75566888b80e29cb254fd3214ac16b8675099c2f493a2dcab9032726",
+ "runtime_s": 1.8,
+ "checks": {
+  "G_hours_equal_audit_phi_gt_50pct_hours": true,
+  "K1_is_one_G_episode_of_15h": true,
+  "counts_same_for_all_active_definitions": true
+ },
+ "gap_hours": 19,
+ "boundary_hours": 8,
+ "episodes": [
+  {
+   "episode": "G1",
+   "start": "2016-03-23 16:00",
+   "end": "2016-03-23 16:00",
+   "hours": 1,
+   "n_active": 138,
+   "missing_min": 137,
+   "missing_max": 137,
+   "region_phi_min_pct": 99.9,
+   "B_hours": "2016-03-23 15:00; 2016-03-23 17:00",
+   "n_B": 2
+  },
+  {
+   "episode": "G2",
+   "start": "2016-05-23 02:00",
+   "end": "2016-05-23 02:00",
+   "hours": 1,
+   "n_active": 138,
+   "missing_min": 77,
+   "missing_max": 77,
+   "region_phi_min_pct": 76.9,
+   "B_hours": "2016-05-23 01:00; 2016-05-23 03:00",
+   "n_B": 2
+  },
+  {
+   "episode": "G3",
+   "start": "2021-04-21 08:00",
+   "end": "2021-04-21 09:00",
+   "hours": 2,
+   "n_active": 146,
+   "missing_min": 146,
+   "missing_max": 146,
+   "region_phi_min_pct": 100.0,
+   "B_hours": "2021-04-21 07:00; 2021-04-21 10:00",
+   "n_B": 2
+  },
+  {
+   "episode": "G4",
+   "start": "2021-05-18 19:00",
+   "end": "2021-05-19 09:00",
+   "hours": 15,
+   "n_active": 146,
+   "missing_min": 127,
+   "missing_max": 146,
+   "region_phi_min_pct": 100.0,
+   "B_hours": "2021-05-18 18:00; 2021-05-19 10:00",
+   "n_B": 2
+  }
+ ],
+ "active_definition_sensitivity": {
+  "raw span (used)": {
+   "G": 19,
+   "B": 8
+  },
+  "published not placeholder": {
+   "G": 19,
+   "B": 8
+  },
+  "all 147 buildings": {
+   "G": 19,
+   "B": 8
+  }
+ },
+ "drop_check": {
+  "n_hours": 32,
+  "n_B": 2,
+  "n_days": 24,
+  "top10": [
+   {
+    "time": "2017-04-09 12:00:00",
+    "valid_raw_sum_kW": 1515.1,
+    "same_hour_week_before_kW": 23680.7,
+    "drop_pct": 93.6,
+    "hour_before_kW": 12208.9,
+    "hour_after_kW": 25046.3,
+    "published_total_kW": 1631.6,
+    "n_missing": 1,
+    "n_active": 139,
+    "B": false
+   },
+   {
+    "time": "2021-04-21 10:00:00",
+    "valid_raw_sum_kW": 2374.4,
+    "same_hour_week_before_kW": 27457.8,
+    "drop_pct": 91.4,
+    "hour_before_kW": 0.0,
+    "hour_after_kW": 21575.7,
+    "published_total_kW": 2931.2,
+    "n_missing": 2,
+    "n_active": 146,
+    "B": true
+   },
+   {
+    "time": "2022-02-09 06:00:00",
+    "valid_raw_sum_kW": 2201.8,
+    "same_hour_week_before_kW": 19570.4,
+    "drop_pct": 88.7,
+    "hour_before_kW": 14114.8,
+    "hour_after_kW": 19231.4,
+    "published_total_kW": 2201.8,
+    "n_missing": 0,
+    "n_active": 146,
+    "B": false
+   },
+   {
+    "time": "2018-07-14 06:00:00",
+    "valid_raw_sum_kW": 5593.2,
+    "same_hour_week_before_kW": 32171.4,
+    "drop_pct": 82.6,
+    "hour_before_kW": 37095.8,
+    "hour_after_kW": 35287.2,
+    "published_total_kW": 6075.2,
+    "n_missing": 1,
+    "n_active": 144,
+    "B": false
+   },
+   {
+    "time": "2017-04-08 02:00:00",
+    "valid_raw_sum_kW": 5093.1,
+    "same_hour_week_before_kW": 22687.0,
+    "drop_pct": 77.6,
+    "hour_before_kW": 15656.1,
+    "hour_after_kW": 18580.7,
+    "published_total_kW": 5093.1,
+    "n_missing": 0,
+    "n_active": 139,
+    "B": false
+   },
+   {
+    "time": "2016-11-06 14:00:00",
+    "valid_raw_sum_kW": 6774.9,
+    "same_hour_week_before_kW": 29040.1,
+    "drop_pct": 76.7,
+    "hour_before_kW": 26419.6,
+    "hour_after_kW": 27169.4,
+    "published_total_kW": 6774.9,
+    "n_missing": 0,
+    "n_active": 139,
+    "B": false
+   },
+   {
+    "time": "2017-12-22 20:00:00",
+    "valid_raw_sum_kW": 5425.8,
+    "same_hour_week_before_kW": 22309.1,
+    "drop_pct": 75.7,
+    "hour_before_kW": 22078.6,
+    "hour_after_kW": 21359.6,
+    "published_total_kW": 5425.8,
+    "n_missing": 0,
+    "n_active": 143,
+    "B": false
+   },
+   {
+    "time": "2017-07-30 23:00:00",
+    "valid_raw_sum_kW": 7840.2,
+    "same_hour_week_before_kW": 31788.8,
+    "drop_pct": 75.3,
+    "hour_before_kW": 32245.2,
+    "hour_after_kW": 30942.6,
+    "published_total_kW": 7840.2,
+    "n_missing": 0,
+    "n_active": 139,
+    "B": false
+   },
+   {
+    "time": "2016-10-15 21:00:00",
+    "valid_raw_sum_kW": 6836.9,
+    "same_hour_week_before_kW": 27449.0,
+    "drop_pct": 75.1,
+    "hour_before_kW": 27381.9,
+    "hour_after_kW": 25433.7,
+    "published_total_kW": 6997.0,
+    "n_missing": 1,
+    "n_active": 139,
+    "B": false
+   },
+   {
+    "time": "2021-05-18 18:00:00",
+    "valid_raw_sum_kW": 5353.1,
+    "same_hour_week_before_kW": 21091.2,
+    "drop_pct": 74.6,
+    "hour_before_kW": 22177.6,
+    "hour_after_kW": 0.0,
+    "published_total_kW": 6042.4,
+    "n_missing": 8,
+    "n_active": 146,
+    "B": true
+   }
+  ]
+ }
+}

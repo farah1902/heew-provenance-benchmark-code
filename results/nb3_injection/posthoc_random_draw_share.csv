@@ -1,0 +1,61 @@
+variable,source,scope,length_bin,cells,cell_share_of_bins,random_draw_share,random_draw_share_sd,random_draw_share_of_filled,cells_per_seed
+E,"real (published, codes 1-3)",all building columns,1,1496.0,0.029960746615396938,0.0106951871657754,,,
+E,"real (published, codes 1-3)",all building columns,2-3,3420.0,0.0684931506849315,0.10321637426900584,,,
+E,"real (published, codes 1-3)",all building columns,4-24,26369.0,0.5280982135704558,0.42345178049982934,,,
+E,"real (published, codes 1-3)",all building columns,>24,18647.0,0.3734478891292157,0.6639137662894835,,,
+E,"real (published, codes 1-3)",all building columns,all,49932.0,1.0,0.4789513738684611,,,
+E,"real (published, codes 1-3)",buildings with an NB3 scale,1,1496.0,0.029960746615396938,0.0106951871657754,,,
+E,"real (published, codes 1-3)",buildings with an NB3 scale,2-3,3420.0,0.0684931506849315,0.10321637426900584,,,
+E,"real (published, codes 1-3)",buildings with an NB3 scale,4-24,26369.0,0.5280982135704558,0.42345178049982934,,,
+E,"real (published, codes 1-3)",buildings with an NB3 scale,>24,18647.0,0.3734478891292157,0.6639137662894835,,,
+E,"real (published, codes 1-3)",buildings with an NB3 scale,all,49932.0,1.0,0.4789513738684611,,,
+PV,"real (published, codes 1-3)",all building columns,1,673.0,0.04147153068770027,0.0,,,
+PV,"real (published, codes 1-3)",all building columns,2-3,1596.0,0.09834853339906335,0.11654135338345864,,,
+PV,"real (published, codes 1-3)",all building columns,4-24,13168.0,0.8114370224303673,0.4240583232077764,,,
+PV,"real (published, codes 1-3)",all building columns,>24,791.0,0.04874291348286912,0.2692793931731985,,,
+PV,"real (published, codes 1-3)",all building columns,all,16228.0,1.0,0.3686837564702983,,,
+PV,"real (published, codes 1-3)",buildings with an NB3 scale,1,673.0,0.04147153068770027,0.0,,,
+PV,"real (published, codes 1-3)",buildings with an NB3 scale,2-3,1596.0,0.09834853339906335,0.11654135338345864,,,
+PV,"real (published, codes 1-3)",buildings with an NB3 scale,4-24,13168.0,0.8114370224303673,0.4240583232077764,,,
+PV,"real (published, codes 1-3)",buildings with an NB3 scale,>24,791.0,0.04874291348286912,0.2692793931731985,,,
+PV,"real (published, codes 1-3)",buildings with an NB3 scale,all,16228.0,1.0,0.3686837564702983,,,
+C,"real (published, codes 1-3)",all building columns,1,3836.0,0.04731830068584398,0.07898852971845673,,,
+C,"real (published, codes 1-3)",all building columns,2-3,6509.0,0.08029062022006217,0.22200030726686126,,,
+C,"real (published, codes 1-3)",all building columns,4-24,47847.0,0.5902082202595352,0.38572951282212053,,,
+C,"real (published, codes 1-3)",all building columns,>24,22876.0,0.2821828588345586,0.428265431019409,,,
+C,"real (published, codes 1-3)",all building columns,all,81068.0,1.0,0.37007203828884394,,,
+C,"real (published, codes 1-3)",buildings with an NB3 scale,1,3834.0,0.05100235456879465,0.07902973395931143,,,
+C,"real (published, codes 1-3)",buildings with an NB3 scale,2-3,6503.0,0.08650712356830245,0.22189758572966323,,,
+C,"real (published, codes 1-3)",buildings with an NB3 scale,4-24,47703.0,0.6345762441302063,0.38450411923778377,,,
+C,"real (published, codes 1-3)",buildings with an NB3 scale,>24,17133.0,0.22791427773269657,0.3769334033736065,,,
+C,"real (published, codes 1-3)",buildings with an NB3 scale,all,75173.0,1.0,0.35313210860282285,,,
+H,"real (published, codes 1-3)",all building columns,1,3273.0,0.056531426498782324,0.00030553009471432935,,,
+H,"real (published, codes 1-3)",all building columns,2-3,4501.0,0.07774150646838351,0.08020439902243946,,,
+H,"real (published, codes 1-3)",all building columns,4-24,33601.0,0.5803582223603987,0.31091336567364064,,,
+H,"real (published, codes 1-3)",all building columns,>24,16522.0,0.2853688446724355,0.6209901948916596,,,
+H,"real (published, codes 1-3)",all building columns,all,57897.0,1.0,0.36390486553707446,,,
+H,"real (published, codes 1-3)",buildings with an NB3 scale,1,3273.0,0.056531426498782324,0.00030553009471432935,,,
+H,"real (published, codes 1-3)",buildings with an NB3 scale,2-3,4501.0,0.07774150646838351,0.08020439902243946,,,
+H,"real (published, codes 1-3)",buildings with an NB3 scale,4-24,33601.0,0.5803582223603987,0.31091336567364064,,,
+H,"real (published, codes 1-3)",buildings with an NB3 scale,>24,16522.0,0.2853688446724355,0.6209901948916596,,,
+H,"real (published, codes 1-3)",buildings with an NB3 scale,all,57897.0,1.0,0.36390486553707446,,,
+C,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,1,,0.03098516257616242,0.00013041523538365925,9.676597743554319e-05,0.00013042468754578687,10560.8
+C,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,2-3,,0.06139291813817925,0.0010320422022512218,0.00034762252204611696,0.001032347182390976,20924.8
+C,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,4-24,,0.5415062636044926,0.001580066534367314,0.00018719501415121576,0.0015804720865960874,184563.8
+C,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,>24,,0.3661156556811657,0.04445787175146633,0.02093448029181107,0.04452091356621877,124784.7
+C,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,all,,1.0,0.01742396278208337,0.008373449732358507,0.017435627576588595,340834.1
+E,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,1,,0.017647406258660823,1.538698261270965e-05,4.8657911373571004e-05,1.538698261270965e-05,5826.3
+E,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,2-3,,0.017832170479826624,0.002412115337774118,0.0037595523986314362,0.0024129764866220147,5887.3
+E,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,4-24,,0.5641621018293173,0.001973293461168452,0.00031963399010486517,0.0019741066310532767,186258.4
+E,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,>24,,0.4003583214321953,0.09564118832084034,0.01701436871489997,0.09582085567545526,132178.5
+E,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,all,,1.0,0.03953014206708898,0.007467867362623629,0.03956937806488719,330150.5
+H,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,1,,0.08012282240124924,0.0001912388372976442,0.000426355703990996,0.0001912388372976442,13258.3
+H,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,2-3,,0.07137707456185145,0.00043475489113294454,0.0003488097080901581,0.0004347583474953598,11811.1
+H,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,4-24,,0.5166191568862187,0.0005739578015607936,0.0003332689999862819,0.0005739655823121849,85487.4
+H,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,>24,,0.3318809461506804,0.5561860190282801,0.13800896460760784,0.5574240074860354,54917.9
+H,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,all,,1.0,0.19648094250025525,0.08004238034120248,0.19665623776015553,165474.7
+PV,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,1,,0.10191190059716634,6.774209158732173e-05,3.0139155160961618e-05,6.774345630147335e-05,14524.8
+PV,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,2-3,,0.09795254242996398,0.0015582474003444859,0.0024207148348884084,0.0015582481391064936,13960.5
+PV,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,4-24,,0.7194075907694962,0.0023233794838540874,0.0025715474166801123,0.00232358369835651,102532.2
+PV,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,>24,,0.08072796620337334,0.002147844676710072,0.0017295116853274007,0.002147844676710072,11505.6
+PV,"injection, 8 %, test seeds 0-9 (mean over seeds)",buildings with an NB3 scale,all,,1.0,0.002005131407736778,0.0017261367861804932,0.0020052624510267496,142523.1

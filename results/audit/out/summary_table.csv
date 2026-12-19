@@ -1,0 +1,35 @@
+Check,Result,Severity,Evidence
+File count,153 per folder vs 152 claimed,minor,152 energy + 1 weather per folder
+"Hourly grid, duplicates, gaps",complete,none,"306 files x 78,888 rows, 0 duplicates, 0 gaps"
+"Record count 11,987,328",one day short,minor,"= 152 x 78,864; true 152 x 78,888 = 11,990,976"
+Weekday column,consistent,none,0 mismatches (Monday = 0) in cleaned and raw
+Time zone / DST,"local standard time, no DST",none,"PV centroid - solar noon -0.21 to -0.06 h in every month; temperature min at 6:00, max at 16:00"
+Energy-weather row alignment,aligned,none,identical Year/Month/Day/Hour sequence
+Missing cells after cleaning,none,none,"0 NaN, 0 empty, 0 non-numeric"
+Placeholder coding,"-1 in metered columns, 0 in Total Energy/Emission",major,"459,333 placeholder rows carry Total Energy = 0, indistinguishable from a measured 0"
+Real readings converted to -1 ('not installed'),yes,major,"Cooling 142,974 positive readings in 17 buildings, Heat 151,738 in 25; 37 of 44 affected columns have raw Q75 = 0"
+Raw readings above 5 x Q75 replaced by imputed values,yes,major,"129,018 cells (E 15,098, PV 15,143, C 44,087, H 54,690)"
+"Filled-in cells (empty, -0.01 or replaced)",located exactly,major,"205,125 building cells; region Electricity 0.68 % of energy; CN04 PV 36.7 %"
+Fully synthetic aggregate hours,present,minor,19 hours with > 50 % of region Electricity filled (campus-wide raw gaps)
+-1 inside active periods,present,minor,"Electricity 777 cells in 4 files, Cooling 5,874 in 8"
+Zero runs >= 24 h inside active periods,present,major,"Electricity 583 runs, 284,760 h, 102 files; BN110, BN111, BN112, BN113 zero for 23,289 h (2019-08-01 04:00 to 2022-03-28 12:00); 93,088 of 93,156 raw cells are 0"
+Non-zero flatlines >= 24 h,present,minor,"Electricity 367 runs (1.35 % of active hours), Heat 2,478 runs"
+Negative loads,present,minor,"Electricity 14 cells, Cooling 323 cells (min -0.5)"
+Negative emissions,present,minor,"236,678 cells in 27 buildings, all with PV; 0 at region level"
+PV at night,small,minor,region 0.24 % of PV energy at 20:00-05:59; 7 buildings > 1 %
+Seasonality,as expected,none,"cooling peak month 8, heat peak month 1"
+Region-level spikes,none extreme,none,top-10 hours are <= 1.70 x the same month-hour median
+Weather impossible values,present,minor,Temperature 0 F: 15 h; Pressure 0: 3 h; Humidity 0: 17 h; Dew Point 0: 119 h
+Pressure label,"station pressure, not sea level",minor,median 28.70 inHg; 97.1 % of hours < 29
+Weather source / solar radiation,Weather Underground KPHX; no radiation,minor,scraper URL fixed to KPHX for all four cities; 0 radiation columns
+Hierarchy in cleaned files,exact with -1 as 0,none,"max |diff| 5.1e-11; with -1 kept, 21 of 36 checks fail"
+Aggregates vs source's measured totals,partial coverage,major,"147 buildings = 37.9 % of measured region PV, 88.7 % cooling, 82.3 % heat, 99.7 % electricity; CN01 cooling 163.9 %"
+Availability claims and Table 1,do not match the data,major,"Cooling 89 vs 97, Heat 45 vs 55, PV 46 vs 44 buildings implied by the paper's shares; 17 load-code mismatches with Table 1"
+Total Energy formula,code factors differ from paper,minor,"paper factors: max residual 0.035 mmBTU, mean relative 0.21 %"
+Emission method,"own-building PV, not shared",major,"own-PV formula fits 147/147 buildings, shared formula 3/147; source ratio 0.1828 vs published 0.1592 t/mmBTU"
+Paper's missing-point counts,not reproduced,minor,"795,852 / 12,625 / 50,364 / 8,356 match no count from the raw files or from the authors' own statistics file"
+CRAC (k-means + ratio) stage,"described in the paper, not applied to the published files",major,0 lines for KMeans / k=3 / epsilon=3000 / ratio correction; the folder it would write is read but never created; the published files are reproduced exactly without it (Section 5.8)
+Re-running the authors' code on raw data,reproduces the published files exactly,none,"energy: 0 published cells differ from the re-run by > 1e-9 (0 by > 0.0015) over 152 files x 6 columns; files identical in every column: 152 of 152; weather: 0 cells differ; scripts unmodified, two set-up deviations (Section 5.8)"
+Structural breaks > 20 % year to year,38 at region/community level,minor,CN02 Heat 2014->2015 +8741 %; CN04 PV 2016->2017 +338 %; CN01 Heat 2016->2017 +244 %
+COVID-19 signal,present,none,"region Electricity Mar-Dec 2020 vs 2019 -10.1 %, Apr-May -14.7 %"
+Fingerprint-based imputation detection,unreliable,none,"precision 0.08-0.53, recall 0.42-0.56 after excluding constant triples (Section 5.7); the raw diff is exact"

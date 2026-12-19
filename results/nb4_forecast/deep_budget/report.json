@@ -1,0 +1,32 @@
+{
+ "decision": "D55",
+ "fits_3000": 18,
+ "expected_3000": 18,
+ "arms": {
+  "1000": {
+   "fits": 18,
+   "gpu_h": 0.9431652760919448,
+   "improving_at_last_check": 16,
+   "best_at_last_check": 16,
+   "gpus": [
+    "Tesla T4"
+   ]
+  },
+  "3000": {
+   "fits": 18,
+   "gpu_h": 2.817547350250279,
+   "improving_at_last_check": 10,
+   "best_at_last_check": 8,
+   "gpus": [
+    "Tesla T4"
+   ]
+  }
+ },
+ "check_1000_vs_dev_report": {
+  "rows": 36,
+  "expected": 36,
+  "max_abs_diff": 5.551115123125783e-17
+ },
+ "smoke": false,
+ "note": "development fold; 2017 is the selection year, not out-of-sample; seeds 0-2"
+}

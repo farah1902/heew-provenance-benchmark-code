@@ -1,0 +1,303 @@
+{
+ "claim1": {
+  "n_claimed_names": 153,
+  "paper_count": 152,
+  "n_cleaned": 153,
+  "n_raw": 153,
+  "missing_in_cleaned": [],
+  "extra_in_cleaned": [],
+  "missing_in_raw": [],
+  "extra_in_raw": [],
+  "n_energy_files": 152,
+  "zip_entries": 308,
+  "zip_dirs": 2
+ },
+ "claim2": {
+  "expected_hours": 78888,
+  "rows_cleaned": [
+   78888
+  ],
+  "rows_raw": [
+   78888
+  ]
+ },
+ "claim3": {
+  "target": 11987328,
+  "days_diff": 3286,
+  "candidates": {
+   "152 files x 78,888 rows": 11990976,
+   "153 files x 78,888 rows": 12069864,
+   "147 buildings x 78,888 rows": 11596536,
+   "152 files x 78,864 rows (=(2022-12-31 - 2014-01-01).days x 24)": 11987328,
+   "153 files x 78,864 rows": 12066192,
+   "152 energy files x 78,888 x 6 energy variables": 71945856,
+   "152 x 78,888 x 11 columns": 131900736,
+   "13 variables x 78,888 x 152": 155882688,
+   "non-placeholder (!= -1) energy values, 152 files x 6 vars": 50597149,
+   "non-zero, non-placeholder energy values": 44921732,
+   "all data cells, 153 cleaned files (rows x cols)": 132847392
+  },
+  "exact_matches": [
+   "152 files x 78,864 rows (=(2022-12-31 - 2014-01-01).days x 24)"
+  ]
+ },
+ "headers": {
+  "cleaned_energy": [
+   "Year",
+   "Month",
+   "Day",
+   "Hour",
+   "Weekday",
+   "Electricity",
+   "PV",
+   "Cooling",
+   "Heat",
+   "Emission",
+   "Total Energy"
+  ],
+  "raw_energy": [
+   "Year",
+   "Month",
+   "Day",
+   "Hour",
+   "Weekday",
+   "Electricity",
+   "PV",
+   "Cooling",
+   "Heat",
+   "Total Energy",
+   "Emission"
+  ],
+  "cleaned_weather": [
+   "Year",
+   "Month",
+   "Day",
+   "Hour",
+   "DOW",
+   "Temperature",
+   "Dew Point",
+   "Humidity",
+   "Wind Speed",
+   "Wind Gust",
+   "Pressure",
+   "Precip"
+  ],
+  "raw_weather": [
+   "Year",
+   "Month",
+   "Day",
+   "Hour",
+   "DOW",
+   "Temperature",
+   "Dew Point",
+   "Humidity",
+   "Wind",
+   "Wind Speed",
+   "Wind Gust",
+   "Pressure",
+   "Precip",
+   "Condition"
+  ],
+  "energy_names_equal": true,
+  "energy_order_equal": false,
+  "n_distinct_cleaned_energy_headers": 1,
+  "n_distinct_raw_energy_headers": 1,
+  "weather_dropped": [
+   "Wind",
+   "Condition"
+  ]
+ },
+ "dtypes": [
+  {
+   "int64 value columns": "(none)",
+   "n_cleaned_energy_files": 24
+  },
+  {
+   "int64 value columns": "Cooling,Heat",
+   "n_cleaned_energy_files": 13
+  },
+  {
+   "int64 value columns": "Electricity,Cooling,Heat",
+   "n_cleaned_energy_files": 1
+  },
+  {
+   "int64 value columns": "Heat",
+   "n_cleaned_energy_files": 13
+  },
+  {
+   "int64 value columns": "PV",
+   "n_cleaned_energy_files": 25
+  },
+  {
+   "int64 value columns": "PV,Cooling,Heat",
+   "n_cleaned_energy_files": 42
+  },
+  {
+   "int64 value columns": "PV,Heat",
+   "n_cleaned_energy_files": 34
+  }
+ ],
+ "code_vs_paper": [
+  {
+   "step": "Outlier threshold",
+   "paper": "theta = UQ(x) x mu, mu = 5",
+   "code (first matching line)": "5 x 75th percentile of the column's non-NaN values, computed after leading gaps were set to -1 (so -1 values enter the percentile) `energy_data_cleaning.py:47`"
+  },
+  {
+   "step": "Negative raw values",
+   "paper": "not described",
+   "code (first matching line)": "every value <= -0.01 becomes NaN `energy_data_cleaning.py:13`"
+  },
+  {
+   "step": "Leading gap",
+   "paper": "x[0:i] = -1",
+   "code (first matching line)": "same `energy_data_cleaning.py:40`"
+  },
+  {
+   "step": "Whole column missing",
+   "paper": "x = -1",
+   "code (first matching line)": "same `energy_data_cleaning.py:35`"
+  },
+  {
+   "step": "All-zero column",
+   "paper": "not described",
+   "code (first matching line)": "a column whose values are all close to 0 becomes -1 `energy_data_cleaning.py:200`"
+  },
+  {
+   "step": "Imputation offsets",
+   "paper": "+/-1 h, 24 h, 24x7 h, 24x7x4 = 672 h",
+   "code (first matching line)": "+/-1 h, 1 day, 1 week, 30 days = 720 h `energy_data_cleaning.py:162`"
+  },
+  {
+   "step": "Fallback when no pair exists",
+   "paper": "RANDOM(MAX(x), MIN(x))",
+   "code (first matching line)": "one existing value of the column drawn with `sample(1, random_state=77)` `energy_data_cleaning.py:175`"
+  },
+  {
+   "step": "CRAC: k-means (k = 3) + ratio correction (epsilon = 3000)",
+   "paper": "Algorithm 2",
+   "code (first matching line)": "no implementation; the CRAC output folder is read `energy_data_aggregation.py:24` under a condition `index[0] == -1` `energy_data_aggregation.py:40`"
+  },
+  {
+   "step": "Weather outlier step",
+   "paper": "TCCA covers weather",
+   "code (first matching line)": "threshold step absent from `weather_data_cleaning.py`"
+  },
+  {
+   "step": "Total Energy",
+   "paper": "E x 3412/1e6 + C x 3.51685 x 3412/1e6 + H",
+   "code (first matching line)": "E x 3.41/1000 + C x 3.41/0.284/1000 + H, each clipped at 0 `energy_data_aggregation.py:51`"
+  },
+  {
+   "step": "Emission",
+   "paper": "PV offset shared across buildings by consumption",
+   "code (first matching line)": "(Total Energy x 1000/3.41 - own PV) / 1000 / 2204.62 x (1191.35 + 0.01913 x 21 + 0.01558 x 310) `energy_data_aggregation.py:57`"
+  },
+  {
+   "step": "Aggregation",
+   "paper": "CN = sum of buildings, Total = sum of CN",
+   "code (first matching line)": "same; -1 treated as 0, aggregate set to -1 when every member is -1 `energy_data_aggregation.py:122`"
+  }
+ ],
+ "repo": {
+  "commits": [
+   "3d8575f 2025-09-15 Add files via upload",
+   "c5da61e 2025-07-21 Add files via upload",
+   "37fffe7 2025-07-21 Initial commit"
+  ],
+  "tracked": [
+   ".gitignore",
+   "LICENSE",
+   "README.md",
+   "collect energy data.py",
+   "collect weather data.py",
+   "data cleansing.py",
+   "energy_data_aggregation.py",
+   "energy_data_cleaning.py",
+   "number energy data.py",
+   "number weather data.py",
+   "transform energy data.py",
+   "transform weather data.py",
+   "weather_data_aggregation.py",
+   "weather_data_cleaning.py"
+  ],
+  "n_data_files": 0,
+  "params": [
+   {
+    "item": "mu = 5 (threshold = 5 x upper quartile)",
+    "n_code_lines": 1,
+    "where": "energy_data_cleaning.py:47"
+   },
+   {
+    "item": "seed = 77",
+    "n_code_lines": 2,
+    "where": "energy_data_cleaning.py:175; weather_data_cleaning.py:86"
+   },
+   {
+    "item": "k = 3 clusters (KMeans / n_clusters / TimeSeriesKMeans)",
+    "n_code_lines": 0,
+    "where": ""
+   },
+   {
+    "item": "epsilon = 3000",
+    "n_code_lines": 0,
+    "where": ""
+   },
+   {
+    "item": "tslearn import",
+    "n_code_lines": 0,
+    "where": ""
+   },
+   {
+    "item": "ratio correction x_j = y_j * avg(x_{j-1}/y_{j-1}, x_{j+1}/y_{j+1})",
+    "n_code_lines": 0,
+    "where": ""
+   },
+   {
+    "item": "reads CRAC output folder 'kmeans\u548c\u500d\u6bd4\u6cd5\u4fee\u6b63\u540e\u7684\u6587\u4ef6'",
+    "n_code_lines": 2,
+    "where": "energy_data_aggregation.py:24; weather_data_aggregation.py:19"
+   },
+   {
+    "item": "creates/writes CRAC output folder",
+    "n_code_lines": 0,
+    "where": ""
+   },
+   {
+    "item": "uniform RANDOM(MIN, MAX) fallback",
+    "n_code_lines": 0,
+    "where": ""
+   },
+   {
+    "item": "imputation offsets (1 h, 1 day, 1 week, 30 days)",
+    "n_code_lines": 16,
+    "where": "energy_data_cleaning.py:136; energy_data_cleaning.py:137; energy_data_cleaning.py:144; energy_data_cleaning.py:145; energy_data_cleaning.py:153; energy_data_cleaning.py:154 ..."
+   },
+   {
+    "item": "leading-NaN -> -1 (no installation)",
+    "n_code_lines": 1,
+    "where": "energy_data_cleaning.py:40"
+   },
+   {
+    "item": "all-zero column -> -1",
+    "n_code_lines": 1,
+    "where": "energy_data_cleaning.py:200"
+   },
+   {
+    "item": "negative (<= -0.01) -> NaN",
+    "n_code_lines": 2,
+    "where": "energy_data_aggregation.py:13; energy_data_cleaning.py:13"
+   },
+   {
+    "item": "Total Energy recomputed (3.41/1000, 3.41/0.284/1000)",
+    "n_code_lines": 2,
+    "where": "energy_data_aggregation.py:51; energy_data_cleaning.py:183"
+   },
+   {
+    "item": "Emission formula (2204.62; 21; 310)",
+    "n_code_lines": 2,
+    "where": "energy_data_aggregation.py:57; energy_data_cleaning.py:189"
+   }
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the article (preferred-citation) and this release. Replace every placeholder in square brackets before publishing."
+type: software
+title: "Curated but unmarked: code, HEEW-R, provenance masks and results"
+abstract: "Code, derived data (HEEW-R and the provenance of every building cell of HEEW) and stored results behind the article 'Curated but unmarked: how the cleaning of a public building-energy dataset affects load-forecasting evaluation'."
+authors:
+  - family-names: "[family name]"
+    given-names: "[given name]"
+    affiliation: "[affiliation]"
+    orcid: "[https://orcid.org/XXXX-XXXX-XXXX-XXXX]"
+version: "1.0.0"
+date-released: "[YYYY-MM-DD]"
+doi: "[Zenodo DOI]"
+repository-code: "[GitHub URL]"
+license: [MIT, GPL-3.0-only, CC-BY-4.0]   # code MIT; src/cbdg2.py GPL-3.0-only; data and results CC BY 4.0
+keywords: [building energy, load forecasting, data curation, data provenance, benchmark, missing data]
+preferred-citation:
+  type: article
+  title: "Curated but unmarked: how the cleaning of a public building-energy dataset affects load-forecasting evaluation"
+  authors:
+    - family-names: "[family name]"
+      given-names: "[given name]"
+      orcid: "[https://orcid.org/XXXX-XXXX-XXXX-XXXX]"
+  journal: "[journal]"
+  year: "[year]"
+  doi: "[paper DOI]"
+references:
+  - type: article
+    title: "A hierarchical dataset on multiple energy consumption and PV generation with emissions and weather information"
+    authors: [{name: "Dong H. et al."}]
+    journal: "Scientific Data"
+    volume: 12
+    year: 2025
+    doi: "10.1038/s41597-025-06010-8"
+  - type: dataset
+    title: "HEEW, a Hierarchical Dataset on Multiple Energy Consumption, PV Generation, Emissions, and Weather Information"
+    authors: [{name: "Dong H. et al."}]
+    publisher: {name: "figshare"}
+    doi: "10.6084/m9.figshare.28425647.v1"
+  - type: article
+    title: "The Building Data Genome Project 2, energy meter data from the ASHRAE Great Energy Predictor III competition"
+    authors: [{name: "Miller C. et al."}]
+    journal: "Scientific Data"
+    volume: 7
+    year: 2020
+    doi: "10.1038/s41597-020-00712-x"
+  - type: dataset
+    title: "Building Data Genome Project 2 (v1.0)"
+    authors: [{name: "Miller C. et al."}]
+    publisher: {name: "Zenodo"}
+    doi: "10.5281/zenodo.3887306"

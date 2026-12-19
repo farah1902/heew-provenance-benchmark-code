@@ -1,0 +1,39 @@
+variable,reason,not_informative_because,readings
+C,<= 3 p_b and rho >= 0.50,,791
+C,> 10 p_b,,156
+C,> 10 p_b,building step below community noise,168
+C,> 10 p_b,community total missing or flagged hour,75
+C,community test not informative,building step below community noise,20199
+C,community test not informative,community total missing or flagged hour,35
+C,community test not informative,no usual building value,21105
+C,p_b not applicable,building step below community noise,598
+C,p_b not applicable,no usual building value,479
+C,rho < 0.10,,38
+C,rule boundary (rho 0.10-0.50 or 3-10 p_b),,443
+E,<= 3 p_b and rho >= 0.50,,17
+E,> 10 p_b,,290
+E,> 10 p_b,building step below community noise,3028
+E,> 10 p_b,no usual building value,317
+E,community test not informative,building step below community noise,6385
+E,community test not informative,community total missing or flagged hour,2
+E,community test not informative,no usual building value,5043
+E,negative or sentinel,community total missing or flagged hour,1
+E,rho < 0.10,,12
+E,rule boundary (rho 0.10-0.50 or 3-10 p_b),,3
+H,<= 3 p_b and rho >= 0.50,,7
+H,> 10 p_b,,107
+H,> 10 p_b,building step below community noise,147
+H,> 10 p_b,no usual building value,10
+H,community test not informative,building step below community noise,27871
+H,community test not informative,community total missing or flagged hour,106
+H,community test not informative,no usual building value,26410
+H,rho < 0.10,,12
+H,rule boundary (rho 0.10-0.50 or 3-10 p_b),,20
+PV,<= 3 p_b and rho >= 0.50,,794
+PV,> 10 p_b,,9
+PV,> 10 p_b,building step below community noise,60
+PV,> 10 p_b,no usual building value,923
+PV,community test not informative,building step below community noise,3584
+PV,community test not informative,no usual building value,9634
+PV,rho < 0.10,,38
+PV,rule boundary (rho 0.10-0.50 or 3-10 p_b),,101

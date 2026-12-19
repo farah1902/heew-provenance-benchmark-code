@@ -1,0 +1,33 @@
+{
+ "notebook": "NB4_deep_timing",
+ "decision": "D45",
+ "bundle_sha": "303bb1567375fe6093c13e334e912d5e113834a86257dd92b28012931910b6a0",
+ "backend": "gpu",
+ "gpu": "Tesla T4",
+ "versions": {
+  "python": "3.13.16",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "neuralforecast": "3.0.2",
+  "pytorch_lightning": "2.6.6",
+  "ray": "2.45.0"
+ },
+ "smoke": false,
+ "runs": [
+  "NHITS_da_all",
+  "NHITS_da_subset",
+  "NHITS_h1_all",
+  "NHITS_h1_subset",
+  "PatchTST_da_all",
+  "PatchTST_da_subset",
+  "PatchTST_h1_all",
+  "PatchTST_h1_subset"
+ ],
+ "prep_s": 0.5454984489999788,
+ "max_steps": 1000,
+ "val_check_steps": 100,
+ "patience": -1,
+ "finished": "2026-12-07 22:46:25"
+}

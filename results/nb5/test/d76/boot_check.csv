@@ -1,0 +1,2 @@
+tests,nw_lag_median,sig_lag0,sig_nw,sig_boot,agree_boot_lag0,agree_boot_nw,lag0_sig_boot_not,nw_sig_boot_not,boot_sig_nw_not,variance_ratio_median
+488,12.0,0.9816,0.9693,0.9672,0.9857,0.9939,7,2,1,5.433

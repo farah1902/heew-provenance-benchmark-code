@@ -1,0 +1,18 @@
+# Deep models (N-HiTS, PatchTST) on Google Colab, one NVIDIA Tesla T4.
+# Versions recorded in every run summary (results/nb4_forecast/dev_deep, deep_test, deep_budget, deep_timing):
+#   Python 3.13.18 (the first development sessions 3.13.16), CUDA 13.0, torch 2.14.1+cu130, numpy 2.4.6, pandas 2.2.3
+#   (preinstalled on Colab at the time). The notebooks install the two packages below themselves, and with them
+#   coreforecast, utilsforecast, pytorch-lightning and optuna unpinned (pytorch-lightning was 2.6.6 in every run; the
+#   other three versions were not recorded):
+neuralforecast==3.0.2      # installed with --no-deps
+ray[tune]==2.45.0
+pytorch-lightning==2.6.6
+torch==2.14.1
+numpy==2.4.6
+pandas==2.2.3
+
+# Local CPU checks of the deep-model code (tests/test_deep_*.py): a separate virtual environment created with
+# --system-site-packages on top of requirements.txt, with
+#   neuralforecast==3.0.2  ray[tune]==2.38.0  pyarrow==15.0.2  torch==2.2.0 (CPU)
+# (newer ray and pyarrow need NumPy 2). Chronos-Bolt and statsforecast, used only for the compute estimate, lived in the
+# same environment: chronos-forecasting==1.5.3  transformers==4.49.0  statsforecast==2.1.1

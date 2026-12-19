@@ -1,0 +1,21 @@
+{
+ "rows_full": 384,
+ "rows_sample": 384,
+ "rows_matched": 384,
+ "sum_check_max_abs": 1.3877787807814457e-17,
+ "E_rep_equal": true,
+ "E_all_total_abs_diff_median": 0.003885720184875349,
+ "E_all_total_abs_diff_max": 0.0404131277755078,
+ "E_all_training_abs_diff_median": 4.0042296897354534e-05,
+ "E_all_training_abs_diff_max": 0.0175236620045263,
+ "E_all_input_abs_diff_median": 0.003670944490395652,
+ "E_all_input_abs_diff_max": 0.0487312290856376,
+ "E_all_total_sign_agree": "105 of 128",
+ "E_meas_total_abs_diff_median": 0.0023382475529911454,
+ "E_meas_total_abs_diff_max": 0.038274008433506,
+ "E_meas_training_abs_diff_median": 3.587933772985279e-05,
+ "E_meas_training_abs_diff_max": 0.018771438637124715,
+ "E_meas_input_abs_diff_median": 0.0017713669029368502,
+ "E_meas_input_abs_diff_max": 0.0351262948863199,
+ "E_meas_total_sign_agree": "103 of 128"
+}

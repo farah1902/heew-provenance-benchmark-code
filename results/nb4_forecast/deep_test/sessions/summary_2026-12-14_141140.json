@@ -1,0 +1,56 @@
+{
+ "notebook": "NB4_deep_test",
+ "decisions": [
+  "D58",
+  "D59"
+ ],
+ "backend": "gpu",
+ "gpu": "Tesla T4",
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "neuralforecast": "3.0.2",
+  "pytorch_lightning": "2.6.6",
+  "ray": "2.45.0"
+ },
+ "smoke": false,
+ "units_finished": 216,
+ "units_expected": 216,
+ "gpu_h": 24.87032450908638,
+ "stopped_for_time": false,
+ "session_ran": 10,
+ "session_h": 2.248156746828333,
+ "deep_sha": "828cca6236632133e5b2a17d5fb79ff2ae69a3a4c0f54f50b757b50c3480642c",
+ "max_steps": 3000,
+ "validation": null,
+ "weights": "final",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "selected": {
+  "nhits_E_h1_V0": 16,
+  "nhits_E_h1_V1": 16,
+  "nhits_E_h1_V2": 16,
+  "nhits_C_h1_V0": 16,
+  "nhits_C_h1_V1": 19,
+  "nhits_C_h1_V2": 19,
+  "nhits_E_da_V0": 19,
+  "nhits_E_da_V1": 9,
+  "nhits_E_da_V2": 19,
+  "nhits_C_da_V0": 9,
+  "nhits_C_da_V1": 9,
+  "nhits_C_da_V2": 9,
+  "patchtst_E_da_V0": 0,
+  "patchtst_E_da_V1": 0,
+  "patchtst_E_da_V2": 0,
+  "patchtst_C_da_V0": 0,
+  "patchtst_C_da_V1": 0,
+  "patchtst_C_da_V2": 0
+ },
+ "written": "2026-12-14 14:11:40"
+}

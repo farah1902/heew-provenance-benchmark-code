@@ -1,0 +1,13 @@
+fold,variance,comparison,pairs,reversals,pct
+A,lag0,"versions, whole fold",2839,12,0.4226840436773512
+A,lag0,"versions, within a year",5675,36,0.6343612334801763
+A,lag0,"years, version fixed",2836,92,3.244005641748942
+A,nw,"versions, whole fold",2839,7,0.24656569214512153
+A,nw,"versions, within a year",5675,19,0.33480176211453744
+A,nw,"years, version fixed",2836,68,2.397743300423131
+B,lag0,"versions, whole fold",2894,37,1.2785072563925364
+B,lag0,"versions, within a year",8593,75,0.8728034446642616
+B,lag0,"years, version fixed",8549,332,3.883495145631068
+B,nw,"versions, whole fold",2894,25,0.8638562543192813
+B,nw,"versions, within a year",8593,47,0.5469568253229373
+B,nw,"years, version fixed",8549,257,3.0061995555035677

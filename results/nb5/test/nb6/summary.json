@@ -1,0 +1,21 @@
+{
+ "decision": "D62 rows 32-33, D60 scoring pass",
+ "sets": [
+  "E_all_B",
+  "E_meas_B",
+  "E_rep_B",
+  "E_del_B",
+  "E_rem_B"
+ ],
+ "contrasts": [
+  "B-HEEW-B-raw",
+  "B-rel-B-raw"
+ ],
+ "scale": "Eq. 7 over M = 1 pairs of 2016 (D48 left-out counted)",
+ "runtime_s": 39.4,
+ "files": [
+  "scores.csv",
+  "per_meter.csv.gz",
+  "version_tests.csv"
+ ]
+}

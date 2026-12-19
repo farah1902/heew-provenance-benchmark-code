@@ -1,0 +1,67 @@
+{
+ "mad_rel_threshold": 1e-06,
+ "by_cause": [
+  {
+   "cause": "margin",
+   "columns": 16,
+   "only_ours_cells": 38,
+   "only_release_cells": 30
+  },
+  {
+   "cause": "release_uncleaned",
+   "columns": 140,
+   "only_ours_cells": 17161,
+   "only_release_cells": 0
+  },
+  {
+   "cause": "rounding_level",
+   "columns": 21,
+   "only_ours_cells": 2225,
+   "only_release_cells": 570
+  }
+ ],
+ "sites_with_no_release_removal": [
+  "Swan"
+ ],
+ "site_meters_with_no_release_removal": [
+  {
+   "site": "Panther",
+   "meter": "chilledwater",
+   "columns": 25
+  },
+  {
+   "site": "Shrew",
+   "meter": "electricity",
+   "columns": 9
+  },
+  {
+   "site": "Swan",
+   "meter": "chilledwater",
+   "columns": 20
+  },
+  {
+   "site": "Swan",
+   "meter": "electricity",
+   "columns": 19
+  },
+  {
+   "site": "Swan",
+   "meter": "hotwater",
+   "columns": 16
+  }
+ ],
+ "by_first_reading": [
+  {
+   "starts_after_2016_01_01": false,
+   "columns": 2844,
+   "with_release_removals": 2142,
+   "release_none_ours_some": 0
+  },
+  {
+   "starts_after_2016_01_01": true,
+   "columns": 209,
+   "with_release_removals": 21,
+   "release_none_ours_some": 140
+  }
+ ]
+}

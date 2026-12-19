@@ -1,0 +1,237 @@
+{
+ "share": 0.3,
+ "versions": 3,
+ "horizons": 2,
+ "series": {
+  "E": {
+   "building": 146,
+   "aggregate": 5,
+   "tier": "A"
+  },
+  "C": {
+   "building": 91,
+   "aggregate": 5,
+   "tier": "A"
+  },
+  "H": {
+   "building": 45,
+   "aggregate": 2,
+   "tier": "B"
+  },
+  "PV": {
+   "building": 46,
+   "aggregate": 1,
+   "tier": "B"
+  }
+ },
+ "families": {
+  "LightGBM": {
+   "measured": "NB4 smoke test",
+   "search_fit_s_139": 6690.4,
+   "refit_s_139": 486.3125,
+   "prediction_s_139": 125.08,
+   "unit_test_s_139": 27442.625,
+   "note": "fit time proportional to training rows; aggregates scaled by series count"
+  },
+  "Ridge": {
+   "measured": "random 26,280 x 300 design, median of 5",
+   "fit_s": 0.0809426000341773,
+   "note": "one fit per series and alpha; deterministic (no seeds)"
+  },
+  "MSTL+AutoETS": {
+   "measured": "statsforecast 2.1.1, BN002 Electricity V0, one series",
+   "fits": [
+    {
+     "seasons": "[24, 168]",
+     "weeks": 4,
+     "damped": false,
+     "fit_predict_s": 0.23374089994467795
+    },
+    {
+     "seasons": "[24, 168]",
+     "weeks": 4,
+     "damped": true,
+     "fit_predict_s": 0.2586202002130449
+    },
+    {
+     "seasons": "[24, 168]",
+     "weeks": 8,
+     "damped": false,
+     "fit_predict_s": 0.49436670006252825
+    },
+    {
+     "seasons": "[24, 168]",
+     "weeks": 8,
+     "damped": true,
+     "fit_predict_s": 0.5462160999886692
+    },
+    {
+     "seasons": "[24, 168]",
+     "weeks": 13,
+     "damped": false,
+     "fit_predict_s": 0.8288799999281764
+    },
+    {
+     "seasons": "[24, 168]",
+     "weeks": 13,
+     "damped": true,
+     "fit_predict_s": 0.8288379998411983
+    },
+    {
+     "seasons": "[24, 168]",
+     "weeks": 26,
+     "damped": false,
+     "fit_predict_s": 1.573090000078082
+    },
+    {
+     "seasons": "[24, 168]",
+     "weeks": 26,
+     "damped": true,
+     "fit_predict_s": 1.604408900020644
+    },
+    {
+     "seasons": "[24, 168]",
+     "weeks": 52,
+     "damped": false,
+     "fit_predict_s": 3.228504200000316
+    },
+    {
+     "seasons": "[24, 168]",
+     "weeks": 52,
+     "damped": true,
+     "fit_predict_s": 3.310448700096458
+    },
+    {
+     "seasons": "[24, 168, 8766]",
+     "weeks": 4,
+     "damped": false,
+     "fit_predict_s": 1.0523633998818696
+    },
+    {
+     "seasons": "[24, 168, 8766]",
+     "weeks": 4,
+     "damped": true,
+     "fit_predict_s": 1.1045952001586556
+    },
+    {
+     "seasons": "[24, 168, 8766]",
+     "weeks": 8,
+     "damped": false,
+     "fit_predict_s": 3.323460000101477
+    },
+    {
+     "seasons": "[24, 168, 8766]",
+     "weeks": 8,
+     "damped": true,
+     "fit_predict_s": 3.3408116998616606
+    },
+    {
+     "seasons": "[24, 168, 8766]",
+     "weeks": 13,
+     "damped": false,
+     "fit_predict_s": 7.112117599928752
+    },
+    {
+     "seasons": "[24, 168, 8766]",
+     "weeks": 13,
+     "damped": true,
+     "fit_predict_s": 7.887170200003311
+    },
+    {
+     "seasons": "[24, 168, 8766]",
+     "weeks": 26,
+     "damped": false,
+     "fit_predict_s": 27.912845300044864
+    },
+    {
+     "seasons": "[24, 168, 8766]",
+     "weeks": 26,
+     "damped": true,
+     "fit_predict_s": 28.275417800061405
+    },
+    {
+     "seasons": "[24, 168, 8766]",
+     "weeks": 52,
+     "damped": false,
+     "fit_predict_s": 105.89286860008724
+    },
+    {
+     "seasons": "[24, 168, 8766]",
+     "weeks": 52,
+     "damped": true,
+     "fit_predict_s": 107.06245510000736
+    }
+   ],
+   "mean_fit_s_d38_grid": 15.29356093001552,
+   "mean_fit_s_24_168": 1.2907113700173796,
+   "note": "one fit per series and issue time; forward() costs as much as a fit, so h = 1 needs one per hour"
+  },
+  "Chronos-Bolt": {
+   "measured": "tools/chronos_timing.py, 7 issue days, Tier A (E, C)",
+   "options": {
+    "chronos_timing_sample7": {
+     "model": "amazon/chronos-bolt-base",
+     "context": 2048,
+     "ms_per_context": 143.52869352869354,
+     "dev_day_ahead_one_version_h": 3.405222222222222,
+     "dev_h1_one_version_h": 81.72525,
+     "dev_both_horizons_three_versions_h": 255.39,
+     "test_both_horizons_three_versions_h": 1276.9499999999998
+    },
+    "chronos_timing_sample7_ctx512": {
+     "model": "amazon/chronos-bolt-base",
+     "context": 512,
+     "ms_per_context": 28.449328449328448,
+     "dev_day_ahead_one_version_h": 0.6749722222222222,
+     "dev_h1_one_version_h": 16.199055555555557,
+     "dev_both_horizons_three_versions_h": 50.62,
+     "test_both_horizons_three_versions_h": 253.1
+    },
+    "chronos_timing_sample7_small": {
+     "model": "amazon/chronos-bolt-small",
+     "context": 2048,
+     "ms_per_context": 29.975579975579976,
+     "dev_day_ahead_one_version_h": 0.7111666666666666,
+     "dev_h1_one_version_h": 17.068083333333334,
+     "dev_both_horizons_three_versions_h": 53.34,
+     "test_both_horizons_three_versions_h": 266.70000000000005
+    }
+   }
+  },
+  "N-HiTS, PatchTST": {
+   "measured": null,
+   "note": "not timed (Colab GPU); fits per model and variable for 2 levels: 20 search fits on the 30 % subset + 5 refits per level-horizon-version (dev); 5 folds x 5 seeds (test)",
+   "fits": {
+    "E": {
+     "dev_fits_per_model": 300,
+     "test_fits_per_model": 300
+    },
+    "C": {
+     "dev_fits_per_model": 300,
+     "test_fits_per_model": 300
+    }
+   }
+  },
+  "Seasonal naive": {
+   "note": "no fitting; seconds"
+  }
+ },
+ "totals_h": {
+  "LightGBM": {
+   "dev": 24.181968974820144,
+   "test": 112.20545713429257
+  },
+  "MSTL+AutoETS ((24,168) only)": {
+   "dev": 24154.184349763782,
+   "test": 16734.20736137637
+  },
+  "MSTL+AutoETS (D38 grid)": {
+   "dev": 286201.46893334144,
+   "test": 198282.61053691478
+  },
+  "Ridge": {
+   "dev": 0.33199956447351725,
+   "test": 0.4600237768609077
+  }
+ }
+}

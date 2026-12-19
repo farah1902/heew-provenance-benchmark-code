@@ -1,0 +1,5 @@
+fold,variable,level,series,reason,ex,units
+dev,C,building,BN055,evaluation scale zero,False,all units with this series
+dev,C,building,BN055,own-version training scale zero (V1),,lgbm_C_building_da_V1; lgbm_C_building_h1_V1; naive_C_building_da_V1; naive_C_building_h1_V1; ridge_C_building_da_V1; ridge_C_building_h1_V1
+dev,C,building,BN055,own-version training scale zero (V2),,lgbm_C_building_da_V2; lgbm_C_building_h1_V2; naive_C_building_da_V2; naive_C_building_h1_V2; ridge_C_building_da_V2; ridge_C_building_h1_V2
+dev,C,building,BN105,evaluation scale zero,False,all units with this series

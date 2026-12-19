@@ -1,0 +1,14 @@
+# Python 3.12.1. Versions of the environment in which every CPU step and the figures were run.
+numpy==1.26.4
+pandas==2.2.0
+scipy==1.12.0          # t quantiles of the generalized ESD (BDG2 cleaning), statistics
+statsmodels==0.15.0    # STL reference in the unit tests
+scikit-learn==1.5.1    # ridge
+lightgbm==4.6.0        # gradient boosting (4.7.0 crashed on Windows in an earlier project)
+matplotlib==3.8.3      # figures
+nbformat==5.10.4       # notebook generators (tools/make_nb*.py)
+nbconvert==7.16.4      # executing the notebooks
+nbclient==0.10.0
+ipykernel==6.28.0
+jupyter_client==8.6.0
+# external tool: pdftotext (Poppler), only for src/audit/a_paper_tables.py

@@ -1,0 +1,9 @@
+cls,fold,rows,expected,opposite,not_significant,same_sign_rows,series_median,rows_with_series,dm_series_tested,dm_reference_better,dm_published_better
+all,A,60,24,0,36,60,16.0,76,664,547,2
+all,B,60,46,0,14,60,14.0,76,732,644,1
+plausible,A,0,0,0,0,0,,38,16,16,0
+plausible,B,0,0,0,0,0,,76,62,53,0
+implausible,A,0,0,0,0,0,,76,88,72,1
+implausible,B,0,0,0,0,0,,76,76,67,0
+undetermined,A,60,24,0,36,60,16.0,76,664,544,6
+undetermined,B,60,30,0,30,60,14.0,76,704,617,1

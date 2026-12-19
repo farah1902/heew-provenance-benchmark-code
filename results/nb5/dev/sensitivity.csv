@@ -1,0 +1,455 @@
+check,variant,model,variable,horizon,version,period,set,subset,metric,series,median,mean,label,cells
+BN139 (D41),with BN139,naive_daily,E,h1,V0,2017,E_all,all,MASE,139,0.9551173533272507,1.0099483614204847,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_daily,E,h1,V0,2017,E_all,all,MASE,138,0.9538535029446011,1.0096727310196107,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_daily,E,h1,V0,2017,E_meas,all,MASE,139,0.9459722360246516,1.0069469781807214,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_daily,E,h1,V0,2017,E_meas,all,MASE,138,0.9457103147746403,1.006991322401545,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_daily,E,h1,V0,2017,E_rep,all,MASE,7,22.48024101124383,76.84706046546981,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_daily,E,h1,V0,2017,E_rep,all,MASE,6,21.017690261699748,23.20288023283736,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),naive_daily,E,h1,V0,2017,E_meas,all,MASE,139,0.9459722360246516,1.0069469781807214,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,E,h1,V0,2017,E_meas,all,MASE,139,0.9473280890993969,1.0112037851371192,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,naive_daily,E,h1,V1,2017,E_all,all,MASE,139,0.9583830957011588,1.2592611191097596,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_daily,E,h1,V1,2017,E_all,all,MASE,138,0.9567502245142048,1.052031392167914,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_daily,E,h1,V1,2017,E_meas,all,MASE,139,0.9521363690698609,1.14161633964645,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_daily,E,h1,V1,2017,E_meas,all,MASE,138,0.9460637517307018,1.0070804788071945,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_daily,E,h1,V1,2017,E_rep,all,MASE,7,19.55513951215567,59.06031224704434,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_daily,E,h1,V1,2017,E_rep,all,MASE,6,16.311239026404902,17.606802912122912,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),naive_daily,E,h1,V1,2017,E_meas,all,MASE,139,0.9521363690698609,1.14161633964645,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,E,h1,V1,2017,E_meas,all,MASE,139,0.9551173533272507,1.1457786071468654,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,naive_daily,E,h1,V2,2017,E_all,all,MASE,139,0.9551173533272507,1.223328144100773,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_daily,E,h1,V2,2017,E_all,all,MASE,138,0.9538535029446011,1.015838033282051,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_daily,E,h1,V2,2017,E_meas,all,MASE,139,0.9459722360246516,1.14231821778927,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_daily,E,h1,V2,2017,E_meas,all,MASE,138,0.9457103147746403,1.007787443023513,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_daily,E,h1,V2,2017,E_rep,all,MASE,7,19.55513951215567,59.06249172783441,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_daily,E,h1,V2,2017,E_rep,all,MASE,6,16.311239026404902,17.609345639711332,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),naive_daily,E,h1,V2,2017,E_meas,all,MASE,139,0.9459722360246516,1.14231821778927,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,E,h1,V2,2017,E_meas,all,MASE,139,0.9473280890993969,1.1464751936079844,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,naive_weekly,E,h1,V0,2017,E_all,all,MASE,139,0.9581455691004467,1.0272712928416299,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_weekly,E,h1,V0,2017,E_all,all,MASE,138,0.9571114741470019,1.0254292083958734,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_weekly,E,h1,V0,2017,E_meas,all,MASE,139,0.9559503502852664,1.0230207472827055,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_weekly,E,h1,V0,2017,E_meas,all,MASE,138,0.9528605061586412,1.0215301904187082,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_weekly,E,h1,V0,2017,E_rep,all,MASE,7,21.95066776746947,70.96381459445652,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_weekly,E,h1,V0,2017,E_rep,all,MASE,6,16.264862239491116,16.355424673705325,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),naive_weekly,E,h1,V0,2017,E_meas,all,MASE,139,0.9559503502852664,1.0230207472827055,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,E,h1,V0,2017,E_meas,all,MASE,139,0.9581455691004467,1.0274573719403755,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,naive_weekly,E,h1,V1,2017,E_all,all,MASE,139,0.9581455691004467,1.261878172449707,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_weekly,E,h1,V1,2017,E_all,all,MASE,138,0.9571114741470019,1.055282771229147,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_weekly,E,h1,V1,2017,E_meas,all,MASE,139,0.9559503502852664,1.0942447000560689,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_weekly,E,h1,V1,2017,E_meas,all,MASE,138,0.9528605061586412,1.0186067205098557,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_weekly,E,h1,V1,2017,E_rep,all,MASE,7,11.61325910171798,34.28274554412654,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_weekly,E,h1,V1,2017,E_rep,all,MASE,6,10.14480861794588,9.911827441653534,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),naive_weekly,E,h1,V1,2017,E_meas,all,MASE,139,0.9559503502852664,1.0942447000560689,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,E,h1,V1,2017,E_meas,all,MASE,139,0.9581455691004467,1.0986310190849842,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,naive_weekly,E,h1,V2,2017,E_all,all,MASE,139,0.9581455691004467,1.2382386889147672,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_weekly,E,h1,V2,2017,E_all,all,MASE,138,0.9571114741470019,1.0314719870888813,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_weekly,E,h1,V2,2017,E_meas,all,MASE,139,0.9559503502852664,1.0995096709015206,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_weekly,E,h1,V2,2017,E_meas,all,MASE,138,0.9528605061586412,1.023909843317956,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_weekly,E,h1,V2,2017,E_rep,all,MASE,7,11.61325910171798,34.29076564549493,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_weekly,E,h1,V2,2017,E_rep,all,MASE,6,10.14480861794588,9.92118422658332,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),naive_weekly,E,h1,V2,2017,E_meas,all,MASE,139,0.9559503502852664,1.0995096709015206,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,E,h1,V2,2017,E_meas,all,MASE,139,0.9581455691004467,1.103890370321021,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,ridge,E,h1,V0,2017,E_all,all,MASE,139,0.4378649030930218,0.4762576072012814,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,ridge,E,h1,V0,2017,E_all,all,MASE,138,0.43722601735715966,0.4747217231125656,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,ridge,E,h1,V0,2017,E_meas,all,MASE,139,0.43314659986642773,0.4717120579195766,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,ridge,E,h1,V0,2017,E_meas,all,MASE,138,0.4331112389363696,0.47049033309852645,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,ridge,E,h1,V0,2017,E_rep,all,MASE,7,19.835518321229845,70.78842195745936,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,ridge,E,h1,V0,2017,E_rep,all,MASE,6,15.228815003403664,16.155988483976664,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),ridge,E,h1,V0,2017,E_meas,all,MASE,139,0.43314659986642773,0.4717120579195766,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,ridge,E,h1,V0,2017,E_meas,all,MASE,139,0.436472344724387,0.4758597206460686,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,ridge,E,h1,V1,2017,E_all,all,MASE,139,0.44543771537053356,0.7594294819514508,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,ridge,E,h1,V1,2017,E_all,all,MASE,138,0.44519100963047553,0.5143889923751875,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,ridge,E,h1,V1,2017,E_meas,all,MASE,139,0.43558779146898563,0.5529148081236018,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,ridge,E,h1,V1,2017,E_meas,all,MASE,138,0.43528026820130034,0.47554030042888074,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,ridge,E,h1,V1,2017,E_rep,all,MASE,7,8.771778989366355,24.9154020808593,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,ridge,E,h1,V1,2017,E_rep,all,MASE,6,6.388557416824279,8.25642958531441,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),ridge,E,h1,V1,2017,E_meas,all,MASE,139,0.43558779146898563,0.5529148081236018,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,ridge,E,h1,V1,2017,E_meas,all,MASE,139,0.44040417053917236,0.557025551525468,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,ridge,E,h1,V2,2017,E_all,all,MASE,139,0.43903163305842585,0.7260246973551469,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,ridge,E,h1,V2,2017,E_all,all,MASE,138,0.4376163798189191,0.48107608652898853,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,ridge,E,h1,V2,2017,E_meas,all,MASE,139,0.43448065969264504,0.5477583751277736,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,ridge,E,h1,V2,2017,E_meas,all,MASE,138,0.43443456574613204,0.4706401227853409,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,ridge,E,h1,V2,2017,E_rep,all,MASE,7,8.77735701239305,24.92759614436964,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,ridge,E,h1,V2,2017,E_rep,all,MASE,6,6.361212107303105,8.268779385854112,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),ridge,E,h1,V2,2017,E_meas,all,MASE,139,0.43448065969264504,0.5477583751277736,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,ridge,E,h1,V2,2017,E_meas,all,MASE,139,0.43658364792176596,0.5518606233984662,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,lgbm,E,h1,V0,2017,E_all,all,MASE,139,0.39208362565051735,0.4119848758214507,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,h1,V0,2017,E_all,all,MASE,138,0.39202826718769557,0.41075410894281733,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,lgbm,E,h1,V0,2017,E_meas,all,MASE,139,0.390698340682442,0.40801962859304813,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,h1,V0,2017,E_meas,all,MASE,138,0.3904003380815563,0.4071656267179863,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,lgbm,E,h1,V0,2017,E_rep,all,MASE,7,20.333677842934424,71.14635213068037,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,h1,V0,2017,E_rep,all,MASE,6,15.204151308228333,16.53197084034858,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),lgbm,E,h1,V0,2017,E_meas,all,MASE,139,0.390698340682442,0.40801962859304813,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,E,h1,V0,2017,E_meas,all,MASE,139,0.39299096393453925,0.41228282035443736,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,lgbm,E,h1,V1,2017,E_all,all,MASE,139,0.39416933884864847,0.6186206934118764,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,h1,V1,2017,E_all,all,MASE,138,0.3934218490572644,0.4295025090431052,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,lgbm,E,h1,V1,2017,E_meas,all,MASE,139,0.38695927188734336,0.41861287501002253,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,h1,V1,2017,E_meas,all,MASE,138,0.38508837497510895,0.40349270947892063,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,lgbm,E,h1,V1,2017,E_rep,all,MASE,7,7.574590348614358,22.540057554075076,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,h1,V1,2017,E_rep,all,MASE,6,6.220817818751058,8.584366534486648,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),lgbm,E,h1,V1,2017,E_meas,all,MASE,139,0.38695927188734336,0.41861287501002253,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,E,h1,V1,2017,E_meas,all,MASE,139,0.39380361698970745,0.4228874720923585,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,lgbm,E,h1,V2,2017,E_all,all,MASE,139,0.39361785815866357,0.6071343894608239,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,h1,V2,2017,E_all,all,MASE,138,0.39282770475394113,0.41747445825261886,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,lgbm,E,h1,V2,2017,E_meas,all,MASE,139,0.3917242330517625,0.42286169028604914,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,h1,V2,2017,E_meas,all,MASE,138,0.3902992457015002,0.4070398061575061,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,lgbm,E,h1,V2,2017,E_rep,all,MASE,7,7.742141407122712,22.893924542991158,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,h1,V2,2017,E_rep,all,MASE,6,6.313157979023132,8.738238852136883,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),lgbm,E,h1,V2,2017,E_meas,all,MASE,139,0.3917242330517625,0.42286169028604914,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,E,h1,V2,2017,E_meas,all,MASE,139,0.3946601713348353,0.4271270943807501,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,lgbm,E,h1,V3,2017,E_all,all,MASE,139,0.39516122162232636,0.6430644270922421,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,h1,V3,2017,E_all,all,MASE,138,0.3942979294430541,0.45559634345897176,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,lgbm,E,h1,V3,2017,E_meas,all,MASE,139,0.39307471338671024,0.42940622025730046,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,h1,V3,2017,E_meas,all,MASE,138,0.3910700482861592,0.41521232118769824,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,lgbm,E,h1,V3,2017,E_rep,all,MASE,7,23.620680094160722,33.73907450708424,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,h1,V3,2017,E_rep,all,MASE,6,20.013554259555946,21.66278945951674,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),lgbm,E,h1,V3,2017,E_meas,all,MASE,139,0.39307471338671024,0.42940622025730046,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,E,h1,V3,2017,E_meas,all,MASE,139,0.39516122162232636,0.43367986361730787,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,nhits,E,h1,V0,2017,E_all,all,MASE,139,0.4035462531826742,0.4183090318480921,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,nhits,E,h1,V0,2017,E_all,all,MASE,138,0.4035029391146091,0.41663043223203866,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,nhits,E,h1,V0,2017,E_meas,all,MASE,139,0.401236658913262,0.4142254325446067,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,nhits,E,h1,V0,2017,E_meas,all,MASE,138,0.40062919969583016,0.41299994676667945,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,nhits,E,h1,V0,2017,E_rep,all,MASE,7,20.452397845813103,70.487771239694,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,nhits,E,h1,V0,2017,E_rep,all,MASE,6,15.069437487311948,15.748944376746081,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),nhits,E,h1,V0,2017,E_meas,all,MASE,139,0.401236658913262,0.4142254325446067,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,nhits,E,h1,V0,2017,E_meas,all,MASE,139,0.4043225404308842,0.41817013588065577,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,nhits,E,h1,V1,2017,E_all,all,MASE,139,0.40427860407411353,0.631831878737254,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,nhits,E,h1,V1,2017,E_all,all,MASE,138,0.4038086942173282,0.4333747399697728,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,nhits,E,h1,V1,2017,E_meas,all,MASE,139,0.39954298303214886,0.44553267323771256,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,nhits,E,h1,V1,2017,E_meas,all,MASE,138,0.3986425320544781,0.4102590711368343,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,nhits,E,h1,V1,2017,E_rep,all,MASE,7,7.440464440186868,24.292877488926283,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,nhits,E,h1,V1,2017,E_rep,all,MASE,6,6.688500612993772,7.58137194586017,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),nhits,E,h1,V1,2017,E_meas,all,MASE,139,0.39954298303214886,0.44553267323771256,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,nhits,E,h1,V1,2017,E_meas,all,MASE,139,0.40201883766842367,0.44944416714109636,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,nhits,E,h1,V2,2017,E_all,all,MASE,139,0.4013382103065303,0.6209316711233928,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,nhits,E,h1,V2,2017,E_all,all,MASE,138,0.40129169842663437,0.42067460267431966,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,nhits,E,h1,V2,2017,E_meas,all,MASE,139,0.39982671387837293,0.44713505450755037,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,nhits,E,h1,V2,2017,E_meas,all,MASE,138,0.39943500683377636,0.411118414364479,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,nhits,E,h1,V2,2017,E_rep,all,MASE,7,6.783069105720562,23.786713824110826,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,nhits,E,h1,V2,2017,E_rep,all,MASE,6,6.28253957499933,7.124932351150868,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),nhits,E,h1,V2,2017,E_meas,all,MASE,139,0.39982671387837293,0.44713505450755037,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,nhits,E,h1,V2,2017,E_meas,all,MASE,139,0.40247572651782565,0.451065316725814,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,naive_daily,E,da,V0,2017,E_all,all,MASE,139,0.9551173533272507,1.0099483614204847,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_daily,E,da,V0,2017,E_all,all,MASE,138,0.9538535029446011,1.0096727310196107,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_daily,E,da,V0,2017,E_meas,all,MASE,139,0.9459722360246516,1.0069469781807214,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_daily,E,da,V0,2017,E_meas,all,MASE,138,0.9457103147746403,1.006991322401545,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_daily,E,da,V0,2017,E_rep,all,MASE,7,22.48024101124383,76.84706046546981,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_daily,E,da,V0,2017,E_rep,all,MASE,6,21.017690261699748,23.20288023283736,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),naive_daily,E,da,V0,2017,E_meas,all,MASE,139,0.9459722360246516,1.0069469781807214,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,E,da,V0,2017,E_meas,all,MASE,139,0.9473280890993969,1.0112037851371192,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,naive_daily,E,da,V1,2017,E_all,all,MASE,139,0.9583830957011588,1.2592611191097596,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_daily,E,da,V1,2017,E_all,all,MASE,138,0.9567502245142048,1.052031392167914,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_daily,E,da,V1,2017,E_meas,all,MASE,139,0.9521363690698609,1.14161633964645,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_daily,E,da,V1,2017,E_meas,all,MASE,138,0.9460637517307018,1.0070804788071945,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_daily,E,da,V1,2017,E_rep,all,MASE,7,19.55513951215567,59.06031224704434,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_daily,E,da,V1,2017,E_rep,all,MASE,6,16.311239026404902,17.606802912122912,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),naive_daily,E,da,V1,2017,E_meas,all,MASE,139,0.9521363690698609,1.14161633964645,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,E,da,V1,2017,E_meas,all,MASE,139,0.9551173533272507,1.1457786071468654,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,naive_daily,E,da,V2,2017,E_all,all,MASE,139,0.9551173533272507,1.223328144100773,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_daily,E,da,V2,2017,E_all,all,MASE,138,0.9538535029446011,1.015838033282051,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_daily,E,da,V2,2017,E_meas,all,MASE,139,0.9459722360246516,1.14231821778927,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_daily,E,da,V2,2017,E_meas,all,MASE,138,0.9457103147746403,1.007787443023513,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_daily,E,da,V2,2017,E_rep,all,MASE,7,19.55513951215567,59.06249172783441,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_daily,E,da,V2,2017,E_rep,all,MASE,6,16.311239026404902,17.609345639711332,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),naive_daily,E,da,V2,2017,E_meas,all,MASE,139,0.9459722360246516,1.14231821778927,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,E,da,V2,2017,E_meas,all,MASE,139,0.9473280890993969,1.1464751936079844,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,naive_weekly,E,da,V0,2017,E_all,all,MASE,139,0.9581455691004467,1.0272712928416299,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_weekly,E,da,V0,2017,E_all,all,MASE,138,0.9571114741470019,1.0254292083958734,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_weekly,E,da,V0,2017,E_meas,all,MASE,139,0.9559503502852664,1.0230207472827055,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_weekly,E,da,V0,2017,E_meas,all,MASE,138,0.9528605061586412,1.0215301904187082,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_weekly,E,da,V0,2017,E_rep,all,MASE,7,21.95066776746947,70.96381459445652,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_weekly,E,da,V0,2017,E_rep,all,MASE,6,16.264862239491116,16.355424673705325,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),naive_weekly,E,da,V0,2017,E_meas,all,MASE,139,0.9559503502852664,1.0230207472827055,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,E,da,V0,2017,E_meas,all,MASE,139,0.9581455691004467,1.0274573719403755,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,naive_weekly,E,da,V1,2017,E_all,all,MASE,139,0.9581455691004467,1.261878172449707,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_weekly,E,da,V1,2017,E_all,all,MASE,138,0.9571114741470019,1.055282771229147,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_weekly,E,da,V1,2017,E_meas,all,MASE,139,0.9559503502852664,1.0942447000560689,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_weekly,E,da,V1,2017,E_meas,all,MASE,138,0.9528605061586412,1.0186067205098557,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_weekly,E,da,V1,2017,E_rep,all,MASE,7,11.61325910171798,34.28274554412654,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_weekly,E,da,V1,2017,E_rep,all,MASE,6,10.14480861794588,9.911827441653534,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),naive_weekly,E,da,V1,2017,E_meas,all,MASE,139,0.9559503502852664,1.0942447000560689,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,E,da,V1,2017,E_meas,all,MASE,139,0.9581455691004467,1.0986310190849842,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,naive_weekly,E,da,V2,2017,E_all,all,MASE,139,0.9581455691004467,1.2382386889147672,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_weekly,E,da,V2,2017,E_all,all,MASE,138,0.9571114741470019,1.0314719870888813,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_weekly,E,da,V2,2017,E_meas,all,MASE,139,0.9559503502852664,1.0995096709015206,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_weekly,E,da,V2,2017,E_meas,all,MASE,138,0.9528605061586412,1.023909843317956,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,naive_weekly,E,da,V2,2017,E_rep,all,MASE,7,11.61325910171798,34.29076564549493,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,naive_weekly,E,da,V2,2017,E_rep,all,MASE,6,10.14480861794588,9.92118422658332,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),naive_weekly,E,da,V2,2017,E_meas,all,MASE,139,0.9559503502852664,1.0995096709015206,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,E,da,V2,2017,E_meas,all,MASE,139,0.9581455691004467,1.103890370321021,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,ridge,E,da,V0,2017,E_all,all,MASE,139,0.7225518542919418,0.771560269025645,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,ridge,E,da,V0,2017,E_all,all,MASE,138,0.7218616897031732,0.7701333289375792,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,ridge,E,da,V0,2017,E_meas,all,MASE,139,0.7165689994915032,0.7655095164987912,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,ridge,E,da,V0,2017,E_meas,all,MASE,138,0.7159224398260503,0.764266113669462,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,ridge,E,da,V0,2017,E_rep,all,MASE,7,22.2933536483425,72.97950639888002,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,ridge,E,da,V0,2017,E_rep,all,MASE,6,17.781294361910376,18.70937875508152,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),ridge,E,da,V0,2017,E_meas,all,MASE,139,0.7165689994915032,0.7655095164987912,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,ridge,E,da,V0,2017,E_meas,all,MASE,139,0.7204065737399765,0.7699768140309994,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,ridge,E,da,V1,2017,E_all,all,MASE,139,0.7155596794012027,1.0018206404472192,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,ridge,E,da,V1,2017,E_all,all,MASE,138,0.714120993646898,0.7844808115403477,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,ridge,E,da,V1,2017,E_meas,all,MASE,139,0.7139106321338923,0.8819601230849918,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,ridge,E,da,V1,2017,E_meas,all,MASE,138,0.711257754217832,0.7616820398395182,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,ridge,E,da,V1,2017,E_rep,all,MASE,7,14.252956295817873,40.45745060909262,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,ridge,E,da,V1,2017,E_rep,all,MASE,6,12.455076232399438,12.300939806379901,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),ridge,E,da,V1,2017,E_meas,all,MASE,139,0.7139106321338923,0.8819601230849918,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,ridge,E,da,V1,2017,E_meas,all,MASE,139,0.7155596794012027,0.8863877124043397,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,ridge,E,da,V2,2017,E_all,all,MASE,139,0.7143683013622666,0.9885753745139237,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,ridge,E,da,V2,2017,E_all,all,MASE,138,0.7138678222509054,0.7705120297489813,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,ridge,E,da,V2,2017,E_meas,all,MASE,139,0.7102912210296625,0.8798268445131556,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,ridge,E,da,V2,2017,E_meas,all,MASE,138,0.7097074856951312,0.7592517979396899,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,ridge,E,da,V2,2017,E_rep,all,MASE,7,14.28818254816106,40.32619459297179,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,ridge,E,da,V2,2017,E_rep,all,MASE,6,12.356403436344731,12.234003863574527,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),ridge,E,da,V2,2017,E_meas,all,MASE,139,0.7102912210296625,0.8798268445131556,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,ridge,E,da,V2,2017,E_meas,all,MASE,139,0.7133673431395443,0.8842492084617399,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,lgbm,E,da,V0,2017,E_all,all,MASE,139,0.591825883222031,0.631918605944669,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,da,V0,2017,E_all,all,MASE,138,0.5914026931817667,0.6305693335583397,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,lgbm,E,da,V0,2017,E_meas,all,MASE,139,0.5875991528136707,0.6263539777289862,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,da,V0,2017,E_meas,all,MASE,138,0.5864390521231204,0.6252194413206759,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,lgbm,E,da,V0,2017,E_rep,all,MASE,7,22.085600249274318,73.30158256104919,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,da,V0,2017,E_rep,all,MASE,6,16.648107687956987,19.007980998533885,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),lgbm,E,da,V0,2017,E_meas,all,MASE,139,0.5875991528136707,0.6263539777289862,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,E,da,V0,2017,E_meas,all,MASE,139,0.5909795031415025,0.6308998673250479,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,lgbm,E,da,V1,2017,E_all,all,MASE,139,0.5899819348466514,0.8085937546929135,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,da,V1,2017,E_all,all,MASE,138,0.5899796289097334,0.6653631375911921,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,lgbm,E,da,V1,2017,E_meas,all,MASE,139,0.5855263597179369,0.6721104484643023,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,da,V1,2017,E_meas,all,MASE,138,0.5849098876805867,0.623477116281428,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,lgbm,E,da,V1,2017,E_rep,all,MASE,7,13.533272736910433,42.99759039813523,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,da,V1,2017,E_rep,all,MASE,6,11.410395970855916,12.686438762271566,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),lgbm,E,da,V1,2017,E_meas,all,MASE,139,0.5855263597179369,0.6721104484643023,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,E,da,V1,2017,E_meas,all,MASE,139,0.5899773229728155,0.6766251451139979,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,lgbm,E,da,V2,2017,E_all,all,MASE,139,0.5925331163989296,0.7786724153821851,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,da,V2,2017,E_all,all,MASE,138,0.5915847693401395,0.6366603052495267,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,lgbm,E,da,V2,2017,E_meas,all,MASE,139,0.5873923473929773,0.6746230754849821,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,da,V2,2017,E_meas,all,MASE,138,0.5870888089544323,0.6256057687359903,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,lgbm,E,da,V2,2017,E_rep,all,MASE,7,13.704848160678077,43.640297915139634,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,da,V2,2017,E_rep,all,MASE,6,11.504362547707132,12.969355961024865,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),lgbm,E,da,V2,2017,E_meas,all,MASE,139,0.5873923473929773,0.6746230754849821,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,E,da,V2,2017,E_meas,all,MASE,139,0.5925331163989296,0.6791318755931429,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,lgbm,E,da,V3,2017,E_all,all,MASE,139,0.5958135547918336,0.8174457293092489,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,da,V3,2017,E_all,all,MASE,138,0.5950364278271872,0.6770799945143062,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,lgbm,E,da,V3,2017,E_meas,all,MASE,139,0.5895316386924851,0.6782913642262445,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,da,V3,2017,E_meas,all,MASE,138,0.5894738912692163,0.6297849996614145,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,lgbm,E,da,V3,2017,E_rep,all,MASE,7,26.50685114717642,54.13765799513991,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,lgbm,E,da,V3,2017,E_rep,all,MASE,6,22.85093752287093,25.237170403294172,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),lgbm,E,da,V3,2017,E_meas,all,MASE,139,0.5895316386924851,0.6782913642262445,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,E,da,V3,2017,E_meas,all,MASE,139,0.5958135547918336,0.6828063041674293,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,nhits,E,da,V0,2017,E_all,all,MASE,139,0.6931354735694741,0.7248905956092636,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,nhits,E,da,V0,2017,E_all,all,MASE,138,0.6915993291423718,0.7223348502211246,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,nhits,E,da,V0,2017,E_meas,all,MASE,139,0.6895143921096467,0.7216663789804472,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,nhits,E,da,V0,2017,E_meas,all,MASE,138,0.6889180305625928,0.7193448507244857,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,nhits,E,da,V0,2017,E_rep,all,MASE,7,20.767134195207117,72.85033661013031,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,nhits,E,da,V0,2017,E_rep,all,MASE,6,18.08624485203706,18.560366436479697,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),nhits,E,da,V0,2017,E_meas,all,MASE,139,0.6895143921096467,0.7216663789804472,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,nhits,E,da,V0,2017,E_meas,all,MASE,139,0.6962428084132857,0.7262659018221121,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,nhits,E,da,V1,2017,E_all,all,MASE,139,0.7025649721898152,0.8802706323390861,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,nhits,E,da,V1,2017,E_all,all,MASE,138,0.7020715714255046,0.752003717944623,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,nhits,E,da,V1,2017,E_meas,all,MASE,139,0.6989159682953382,0.8193440903467082,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,nhits,E,da,V1,2017,E_meas,all,MASE,138,0.6987512988247762,0.7362681295027175,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,nhits,E,da,V1,2017,E_rep,all,MASE,7,14.872849120874907,55.66861840094491,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,nhits,E,da,V1,2017,E_rep,all,MASE,6,13.973341619460665,14.347355219459748,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),nhits,E,da,V1,2017,E_meas,all,MASE,139,0.6989159682953382,0.8193440903467082,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,nhits,E,da,V1,2017,E_meas,all,MASE,139,0.7025649721898152,0.8238727700811687,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,nhits,E,da,V2,2017,E_all,all,MASE,139,0.698035100417583,0.8712965371952976,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,nhits,E,da,V2,2017,E_all,all,MASE,138,0.6980328273300003,0.7370000905646684,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,nhits,E,da,V2,2017,E_meas,all,MASE,139,0.6963964931279973,0.8179532890995211,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,nhits,E,da,V2,2017,E_meas,all,MASE,138,0.6961277114674544,0.7305830878405205,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,nhits,E,da,V2,2017,E_rep,all,MASE,7,12.42305201631434,54.47093987606049,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,nhits,E,da,V2,2017,E_rep,all,MASE,6,12.324838748749325,13.339240687007985,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),nhits,E,da,V2,2017,E_meas,all,MASE,139,0.6963964931279973,0.8179532890995211,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,nhits,E,da,V2,2017,E_meas,all,MASE,139,0.7000125636458907,0.8225312261690808,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,patchtst,E,da,V0,2017,E_all,all,MASE,139,0.6709484831579864,0.7079185051464179,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,patchtst,E,da,V0,2017,E_all,all,MASE,138,0.6706398899981705,0.7055886122620911,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,patchtst,E,da,V0,2017,E_meas,all,MASE,139,0.675893651601002,0.7046514085622513,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,patchtst,E,da,V0,2017,E_meas,all,MASE,138,0.6720629262270001,0.7025426006391988,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,patchtst,E,da,V0,2017,E_rep,all,MASE,7,21.695788857971383,73.09858813061257,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,patchtst,E,da,V0,2017,E_rep,all,MASE,6,17.482362750345654,18.78377346224485,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),patchtst,E,da,V0,2017,E_meas,all,MASE,139,0.675893651601002,0.7046514085622513,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,patchtst,E,da,V0,2017,E_meas,all,MASE,139,0.6799868713997683,0.7092494443604425,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,patchtst,E,da,V1,2017,E_all,all,MASE,139,0.6774809317913781,0.9315308756984793,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,patchtst,E,da,V1,2017,E_all,all,MASE,138,0.6774557967069004,0.7174554978342693,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,patchtst,E,da,V1,2017,E_meas,all,MASE,139,0.6731231182487495,0.8325903398416643,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,patchtst,E,da,V1,2017,E_meas,all,MASE,138,0.6730684108798267,0.698507619669325,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,patchtst,E,da,V1,2017,E_rep,all,MASE,7,12.355639317020394,45.31079518719317,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,patchtst,E,da,V1,2017,E_rep,all,MASE,6,12.051304375405945,13.050740557244447,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),patchtst,E,da,V1,2017,E_meas,all,MASE,139,0.6731231182487495,0.8325903398416643,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,patchtst,E,da,V1,2017,E_meas,all,MASE,139,0.6774306616224225,0.8371828512322677,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+BN139 (D41),with BN139,patchtst,E,da,V2,2017,E_all,all,MASE,139,0.6769336559339315,0.9249866234390752,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,patchtst,E,da,V2,2017,E_all,all,MASE,138,0.6762251911096284,0.7092573427544159,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,patchtst,E,da,V2,2017,E_meas,all,MASE,139,0.672671116653938,0.839355581246933,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,patchtst,E,da,V2,2017,E_meas,all,MASE,138,0.672599753315009,0.702012247681961,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),with BN139,patchtst,E,da,V2,2017,E_rep,all,MASE,7,12.718190306834847,45.91338836699503,"selection year: 2017 selected the configurations, not out-of-sample",
+BN139 (D41),without BN139,patchtst,E,da,V2,2017,E_rep,all,MASE,6,12.141397026916739,13.292836117017371,"selection year: 2017 selected the configurations, not out-of-sample",
+B and C exclusions,E_meas (M),patchtst,E,da,V2,2017,E_meas,all,MASE,139,0.672671116653938,0.839355581246933,"selection year: 2017 selected the configurations, not out-of-sample",1209881.0
+B and C exclusions,E_meas without B and C exclusions,patchtst,E,da,V2,2017,E_meas,all,MASE,139,0.6769336559339315,0.8439350768281147,"selection year: 2017 selected the configurations, not out-of-sample",1210707.0
+B and C exclusions,E_meas (M),naive_daily,C,h1,V0,2017,E_meas,all,MASE,83,0.659466198222246,0.7866149289487762,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,C,h1,V0,2017,E_meas,all,MASE,83,0.6611268226657853,0.788020052107382,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),naive_daily,C,h1,V1,2017,E_meas,all,MASE,83,0.659466198222246,0.8216333479125199,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,C,h1,V1,2017,E_meas,all,MASE,83,0.6611268226657853,0.823030397138967,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),naive_daily,C,h1,V2,2017,E_meas,all,MASE,83,0.659466198222246,0.8216494128623306,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,C,h1,V2,2017,E_meas,all,MASE,83,0.6611268226657853,0.8230464545818286,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),naive_weekly,C,h1,V0,2017,E_meas,all,MASE,83,1.0294764497205666,1.0204388051406033,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,C,h1,V0,2017,E_meas,all,MASE,83,1.0306196720437117,1.0215858785818153,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),naive_weekly,C,h1,V1,2017,E_meas,all,MASE,83,1.029500133611753,1.051212502334391,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,C,h1,V1,2017,E_meas,all,MASE,83,1.0309578440292695,1.052357306894396,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),naive_weekly,C,h1,V2,2017,E_meas,all,MASE,83,1.029500133611753,1.0510393817804382,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,C,h1,V2,2017,E_meas,all,MASE,83,1.0309578440292695,1.05218426128182,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),ridge,C,h1,V0,2017,E_meas,all,MASE,83,0.3552689933885348,0.40552170852118163,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,ridge,C,h1,V0,2017,E_meas,all,MASE,83,0.35722055740189373,0.407011003341415,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),ridge,C,h1,V1,2017,E_meas,all,MASE,83,0.35543014206780715,0.4363880227868506,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,ridge,C,h1,V1,2017,E_meas,all,MASE,83,0.35738350112639306,0.4378846815152918,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),ridge,C,h1,V2,2017,E_meas,all,MASE,83,0.35461373235401655,0.43555690573027545,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,ridge,C,h1,V2,2017,E_meas,all,MASE,83,0.3565677224818061,0.43705445415152344,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),lgbm,C,h1,V0,2017,E_meas,all,MASE,83,0.2800978311153636,0.3073932576072488,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,C,h1,V0,2017,E_meas,all,MASE,83,0.2811760221689681,0.3089174455012926,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),lgbm,C,h1,V1,2017,E_meas,all,MASE,83,0.28597054278999817,0.32110225790710045,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,C,h1,V1,2017,E_meas,all,MASE,83,0.28706877633097977,0.32262893214274224,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),lgbm,C,h1,V2,2017,E_meas,all,MASE,83,0.28490889906930944,0.32046654961871757,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,C,h1,V2,2017,E_meas,all,MASE,83,0.286007204346121,0.32199576714022193,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),lgbm,C,h1,V3,2017,E_meas,all,MASE,83,0.29127980791071795,0.3197764592550748,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,C,h1,V3,2017,E_meas,all,MASE,83,0.2925434112024171,0.32128365008114906,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),nhits,C,h1,V0,2017,E_meas,all,MASE,83,0.27741945195569195,0.30467199852371973,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,nhits,C,h1,V0,2017,E_meas,all,MASE,83,0.2790890444745656,0.3061648644296443,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),nhits,C,h1,V1,2017,E_meas,all,MASE,83,0.27970549566265807,0.3189253013749363,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,nhits,C,h1,V1,2017,E_meas,all,MASE,83,0.2818390877659601,0.3204208525483989,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),nhits,C,h1,V2,2017,E_meas,all,MASE,83,0.2817900656831247,0.3205548688098271,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,nhits,C,h1,V2,2017,E_meas,all,MASE,83,0.2840494668801851,0.32204618293875714,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),naive_daily,C,da,V0,2017,E_meas,all,MASE,83,0.659466198222246,0.7866149289487762,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,C,da,V0,2017,E_meas,all,MASE,83,0.6611268226657853,0.788020052107382,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),naive_daily,C,da,V1,2017,E_meas,all,MASE,83,0.659466198222246,0.8216333479125199,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,C,da,V1,2017,E_meas,all,MASE,83,0.6611268226657853,0.823030397138967,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),naive_daily,C,da,V2,2017,E_meas,all,MASE,83,0.659466198222246,0.8216494128623306,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,C,da,V2,2017,E_meas,all,MASE,83,0.6611268226657853,0.8230464545818286,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),naive_weekly,C,da,V0,2017,E_meas,all,MASE,83,1.0294764497205666,1.0204388051406033,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,C,da,V0,2017,E_meas,all,MASE,83,1.0306196720437117,1.0215858785818153,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),naive_weekly,C,da,V1,2017,E_meas,all,MASE,83,1.029500133611753,1.051212502334391,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,C,da,V1,2017,E_meas,all,MASE,83,1.0309578440292695,1.052357306894396,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),naive_weekly,C,da,V2,2017,E_meas,all,MASE,83,1.029500133611753,1.0510393817804382,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,C,da,V2,2017,E_meas,all,MASE,83,1.0309578440292695,1.05218426128182,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),ridge,C,da,V0,2017,E_meas,all,MASE,83,0.6522039301343988,0.6864762117585563,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,ridge,C,da,V0,2017,E_meas,all,MASE,83,0.6535839678695469,0.6878039289583844,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),ridge,C,da,V1,2017,E_meas,all,MASE,83,0.6698962769812543,0.7724557700348227,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,ridge,C,da,V1,2017,E_meas,all,MASE,83,0.6720431439512033,0.7737812888615836,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),ridge,C,da,V2,2017,E_meas,all,MASE,83,0.6669018662440656,0.772537116138776,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,ridge,C,da,V2,2017,E_meas,all,MASE,83,0.6682604113792459,0.7738631733411953,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),lgbm,C,da,V0,2017,E_meas,all,MASE,83,0.4928698484144352,0.5181196625267948,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,C,da,V0,2017,E_meas,all,MASE,83,0.494533496868608,0.5196434595025827,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),lgbm,C,da,V1,2017,E_meas,all,MASE,83,0.49808540397747386,0.5255802873224813,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,C,da,V1,2017,E_meas,all,MASE,83,0.4986465885228791,0.5271188780063215,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),lgbm,C,da,V2,2017,E_meas,all,MASE,83,0.5028014619386924,0.5283157253331779,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,C,da,V2,2017,E_meas,all,MASE,83,0.5033441086762213,0.529851761325475,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),lgbm,C,da,V3,2017,E_meas,all,MASE,83,0.5091887205552591,0.5285748383453418,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,C,da,V3,2017,E_meas,all,MASE,83,0.510518657492038,0.5300589560356965,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),nhits,C,da,V0,2017,E_meas,all,MASE,83,0.5420728104468335,0.5789763973290402,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,nhits,C,da,V0,2017,E_meas,all,MASE,83,0.5436528394707141,0.5804026804181923,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),nhits,C,da,V1,2017,E_meas,all,MASE,83,0.5688937391271326,0.618893565347591,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,nhits,C,da,V1,2017,E_meas,all,MASE,83,0.5700129522197408,0.6204025702261602,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),nhits,C,da,V2,2017,E_meas,all,MASE,83,0.5689975780185085,0.6216410155471044,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,nhits,C,da,V2,2017,E_meas,all,MASE,83,0.5700864682624436,0.6231341796456606,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),patchtst,C,da,V0,2017,E_meas,all,MASE,83,0.5919437924932812,0.6141882566251791,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,patchtst,C,da,V0,2017,E_meas,all,MASE,83,0.5943530259257348,0.6157490471937968,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),patchtst,C,da,V1,2017,E_meas,all,MASE,83,0.5743568413609998,0.6354435705937813,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,patchtst,C,da,V1,2017,E_meas,all,MASE,83,0.5780303563340194,0.6370167344453849,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),patchtst,C,da,V2,2017,E_meas,all,MASE,83,0.578829074796432,0.6394743100267163,"selection year: 2017 selected the configurations, not out-of-sample",718391.0
+B and C exclusions,E_meas without B and C exclusions,patchtst,C,da,V2,2017,E_meas,all,MASE,83,0.5824193200295451,0.6410514208552329,"selection year: 2017 selected the configurations, not out-of-sample",718882.0
+B and C exclusions,E_meas (M),naive_daily,H,h1,V0,2017,E_meas,all,MASE,44,0.6035646783084289,0.6543524131580777,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,H,h1,V0,2017,E_meas,all,MASE,44,0.6057896659447358,0.6559492453189212,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),naive_daily,H,h1,V1,2017,E_meas,all,MASE,44,0.6541159925469371,0.6884185161219972,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,H,h1,V1,2017,E_meas,all,MASE,44,0.6551922445714861,0.6901029936453666,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),naive_daily,H,h1,V2,2017,E_meas,all,MASE,44,0.6541159925469371,0.6884206047558696,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,H,h1,V2,2017,E_meas,all,MASE,44,0.6551922445714861,0.6901050808485046,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),naive_weekly,H,h1,V0,2017,E_meas,all,MASE,44,1.0149368474070162,1.068241388937111,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,H,h1,V0,2017,E_meas,all,MASE,44,1.0168370352294565,1.0699946402659632,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),naive_weekly,H,h1,V1,2017,E_meas,all,MASE,44,1.0616886388948568,1.1209425450309558,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,H,h1,V1,2017,E_meas,all,MASE,44,1.0627390589336487,1.1227706820919974,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),naive_weekly,H,h1,V2,2017,E_meas,all,MASE,44,1.0616886388948568,1.1209446336648285,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,H,h1,V2,2017,E_meas,all,MASE,44,1.0627390589336487,1.1227727692951355,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),ridge,H,h1,V0,2017,E_meas,all,MASE,44,0.47579578694766617,0.530801809754896,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,ridge,H,h1,V0,2017,E_meas,all,MASE,44,0.4782581829874719,0.532387657050218,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),ridge,H,h1,V1,2017,E_meas,all,MASE,44,0.45788937805305024,0.6221818850506453,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,ridge,H,h1,V1,2017,E_meas,all,MASE,44,0.4603756171401909,0.6238163601630932,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),ridge,H,h1,V2,2017,E_meas,all,MASE,44,0.45651965552984675,0.6215006446141221,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,ridge,H,h1,V2,2017,E_meas,all,MASE,44,0.4590023268499628,0.6231334181500003,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),lgbm,H,h1,V0,2017,E_meas,all,MASE,44,0.34348853141907565,0.3841657367869835,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,H,h1,V0,2017,E_meas,all,MASE,44,0.34424997130866763,0.3857401265303896,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),lgbm,H,h1,V1,2017,E_meas,all,MASE,44,0.3556374195071777,0.3898733789314451,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,H,h1,V1,2017,E_meas,all,MASE,44,0.35829868526715664,0.39153411619130446,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),lgbm,H,h1,V2,2017,E_meas,all,MASE,44,0.3611101081984993,0.39064429822791275,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,H,h1,V2,2017,E_meas,all,MASE,44,0.3632326051968432,0.392313646749914,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),lgbm,H,h1,V3,2017,E_meas,all,MASE,44,0.3490890227667892,0.39962711493803943,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,H,h1,V3,2017,E_meas,all,MASE,44,0.3537994982587857,0.4012708478945367,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),naive_daily,H,da,V0,2017,E_meas,all,MASE,44,0.6035646783084289,0.6543524131580777,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,H,da,V0,2017,E_meas,all,MASE,44,0.6057896659447358,0.6559492453189212,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),naive_daily,H,da,V1,2017,E_meas,all,MASE,44,0.6541159925469371,0.6884185161219972,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,H,da,V1,2017,E_meas,all,MASE,44,0.6551922445714861,0.6901029936453666,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),naive_daily,H,da,V2,2017,E_meas,all,MASE,44,0.6541159925469371,0.6884206047558696,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,H,da,V2,2017,E_meas,all,MASE,44,0.6551922445714861,0.6901050808485046,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),naive_weekly,H,da,V0,2017,E_meas,all,MASE,44,1.0149368474070162,1.068241388937111,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,H,da,V0,2017,E_meas,all,MASE,44,1.0168370352294565,1.0699946402659632,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),naive_weekly,H,da,V1,2017,E_meas,all,MASE,44,1.0616886388948568,1.1209425450309558,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,H,da,V1,2017,E_meas,all,MASE,44,1.0627390589336487,1.1227706820919974,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),naive_weekly,H,da,V2,2017,E_meas,all,MASE,44,1.0616886388948568,1.1209446336648285,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,H,da,V2,2017,E_meas,all,MASE,44,1.0627390589336487,1.1227727692951355,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),ridge,H,da,V0,2017,E_meas,all,MASE,44,0.7273181634161482,0.8657344245985812,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,ridge,H,da,V0,2017,E_meas,all,MASE,44,0.7278162718706869,0.8672958627931522,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),ridge,H,da,V1,2017,E_meas,all,MASE,44,0.7293922518730459,1.0333923109788001,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,ridge,H,da,V1,2017,E_meas,all,MASE,44,0.7298905485766514,1.0349606134463047,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),ridge,H,da,V2,2017,E_meas,all,MASE,44,0.7309466418667208,1.029212080085457,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,ridge,H,da,V2,2017,E_meas,all,MASE,44,0.731447466948669,1.0307825049113668,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),lgbm,H,da,V0,2017,E_meas,all,MASE,44,0.5136689457640393,0.6002661325576107,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,H,da,V0,2017,E_meas,all,MASE,44,0.5150226747764044,0.6019173761867479,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),lgbm,H,da,V1,2017,E_meas,all,MASE,44,0.5440968247354863,0.6219022421777297,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,H,da,V1,2017,E_meas,all,MASE,44,0.5449023607890544,0.6234920094188523,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),lgbm,H,da,V2,2017,E_meas,all,MASE,44,0.544079058849691,0.6157426624429837,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,H,da,V2,2017,E_meas,all,MASE,44,0.5448877892378107,0.6173283018519937,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),lgbm,H,da,V3,2017,E_meas,all,MASE,44,0.5435709909076956,0.6305569150780639,"selection year: 2017 selected the configurations, not out-of-sample",382887.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,H,da,V3,2017,E_meas,all,MASE,44,0.5438644199688176,0.6321409197207899,"selection year: 2017 selected the configurations, not out-of-sample",383151.0
+B and C exclusions,E_meas (M),naive_daily,PV,h1,V0,2017,E_meas,daytime,nMAE,46,0.06930439225898394,0.06972747472852756,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,PV,h1,V0,2017,E_meas,daytime,nMAE,46,0.06954077964469002,0.06997266508447875,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),naive_daily,PV,h1,V1,2017,E_meas,daytime,nMAE,46,0.06930439225898394,0.10004608752763974,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,PV,h1,V1,2017,E_meas,daytime,nMAE,46,0.06954077964469002,0.10030544020058388,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),naive_daily,PV,h1,V2,2017,E_meas,daytime,nMAE,46,0.06930439225898394,0.09818471311546893,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,PV,h1,V2,2017,E_meas,daytime,nMAE,46,0.06954077964469002,0.09844808251132604,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),naive_weekly,PV,h1,V0,2017,E_meas,daytime,nMAE,46,0.08671863672763748,0.0897434099026244,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,PV,h1,V0,2017,E_meas,daytime,nMAE,46,0.08701582843605865,0.0900474561524151,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),naive_weekly,PV,h1,V1,2017,E_meas,daytime,nMAE,46,0.0862638221236305,0.13103300275042076,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,PV,h1,V1,2017,E_meas,daytime,nMAE,46,0.08657556084779053,0.13164784613429092,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),naive_weekly,PV,h1,V2,2017,E_meas,daytime,nMAE,46,0.08671863672763748,0.12840515876757494,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,PV,h1,V2,2017,E_meas,daytime,nMAE,46,0.08701582843605865,0.12871707086733777,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),ridge,PV,h1,V0,2017,E_meas,daytime,nMAE,46,0.044899978181691974,0.048111746257162843,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,ridge,PV,h1,V0,2017,E_meas,daytime,nMAE,46,0.04512191396763317,0.04831995093802586,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),ridge,PV,h1,V1,2017,E_meas,daytime,nMAE,46,0.044896929145579446,0.07197587953249307,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,ridge,PV,h1,V1,2017,E_meas,daytime,nMAE,46,0.0451200266777187,0.07222253968799498,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),ridge,PV,h1,V2,2017,E_meas,daytime,nMAE,46,0.04489535446506093,0.06453455043658214,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,ridge,PV,h1,V2,2017,E_meas,daytime,nMAE,46,0.045117165161405834,0.0647686086489349,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),lgbm,PV,h1,V0,2017,E_meas,daytime,nMAE,46,0.03341617243080494,0.03668832082463689,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,PV,h1,V0,2017,E_meas,daytime,nMAE,46,0.033637943070638276,0.03691737229754294,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),lgbm,PV,h1,V1,2017,E_meas,daytime,nMAE,46,0.033520386504029304,0.04566781449063938,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,PV,h1,V1,2017,E_meas,daytime,nMAE,46,0.03372074829027309,0.04596809970267755,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),lgbm,PV,h1,V2,2017,E_meas,daytime,nMAE,46,0.03326605419296798,0.04452321692576075,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,PV,h1,V2,2017,E_meas,daytime,nMAE,46,0.033494763074193856,0.044814199867507475,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),lgbm,PV,h1,V3,2017,E_meas,daytime,nMAE,46,0.034567410378528035,0.04765041599462773,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,PV,h1,V3,2017,E_meas,daytime,nMAE,46,0.034755423559962806,0.047934203601272776,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),naive_daily,PV,da,V0,2017,E_meas,daytime,nMAE,46,0.06930439225898394,0.06972747472852756,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,PV,da,V0,2017,E_meas,daytime,nMAE,46,0.06954077964469002,0.06997266508447875,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),naive_daily,PV,da,V1,2017,E_meas,daytime,nMAE,46,0.06930439225898394,0.10004608752763974,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,PV,da,V1,2017,E_meas,daytime,nMAE,46,0.06954077964469002,0.10030544020058388,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),naive_daily,PV,da,V2,2017,E_meas,daytime,nMAE,46,0.06930439225898394,0.09818471311546893,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,naive_daily,PV,da,V2,2017,E_meas,daytime,nMAE,46,0.06954077964469002,0.09844808251132604,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),naive_weekly,PV,da,V0,2017,E_meas,daytime,nMAE,46,0.08671863672763748,0.0897434099026244,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,PV,da,V0,2017,E_meas,daytime,nMAE,46,0.08701582843605865,0.0900474561524151,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),naive_weekly,PV,da,V1,2017,E_meas,daytime,nMAE,46,0.0862638221236305,0.13103300275042076,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,PV,da,V1,2017,E_meas,daytime,nMAE,46,0.08657556084779053,0.13164784613429092,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),naive_weekly,PV,da,V2,2017,E_meas,daytime,nMAE,46,0.08671863672763748,0.12840515876757494,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,naive_weekly,PV,da,V2,2017,E_meas,daytime,nMAE,46,0.08701582843605865,0.12871707086733777,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),ridge,PV,da,V0,2017,E_meas,daytime,nMAE,46,0.06959754151076664,0.07777320987855715,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,ridge,PV,da,V0,2017,E_meas,daytime,nMAE,46,0.06985229289711628,0.07803477017246636,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),ridge,PV,da,V1,2017,E_meas,daytime,nMAE,46,0.06962581420844706,0.10800722974570186,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,ridge,PV,da,V1,2017,E_meas,daytime,nMAE,46,0.0698804857700395,0.10832378554796222,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),ridge,PV,da,V2,2017,E_meas,daytime,nMAE,46,0.06961912675750367,0.10397296226396256,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,ridge,PV,da,V2,2017,E_meas,daytime,nMAE,46,0.06987375021532335,0.10426477951130096,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),lgbm,PV,da,V0,2017,E_meas,daytime,nMAE,46,0.05330237231165824,0.056682200771582,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,PV,da,V0,2017,E_meas,daytime,nMAE,46,0.053643797849121766,0.05697959741480557,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),lgbm,PV,da,V1,2017,E_meas,daytime,nMAE,46,0.053068104151156495,0.09360512290535444,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,PV,da,V1,2017,E_meas,daytime,nMAE,46,0.05339418170799378,0.0939229191722936,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),lgbm,PV,da,V2,2017,E_meas,daytime,nMAE,46,0.05311311242722373,0.0843406893350455,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,PV,da,V2,2017,E_meas,daytime,nMAE,46,0.05344019132640754,0.08462660068214509,"selection year: 2017 selected the configurations, not out-of-sample",215150.0
+B and C exclusions,E_meas (M),lgbm,PV,da,V3,2017,E_meas,daytime,nMAE,46,0.053441549864622975,0.08935740195460973,"selection year: 2017 selected the configurations, not out-of-sample",215014.0
+B and C exclusions,E_meas without B and C exclusions,lgbm,PV,da,V3,2017,E_meas,daytime,nMAE,46,0.053755181337367085,0.08964582516974466,"selection year: 2017 selected the configurations, not out-of-sample",215150.0

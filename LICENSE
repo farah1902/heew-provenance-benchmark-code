@@ -1,0 +1,27 @@
+MIT License
+
+Copyright (c) 2026 [author names, to be filled in by the authors]
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+This licence covers the code of this repository (src/, tools/, tests/, notebooks/) except where
+THIRD_PARTY_NOTICES.md says otherwise. Exception: src/cbdg2.py is licensed under the GNU General Public License,
+version 3 (LICENSES/GPL-3.0.txt), because it re-implements the GPL-3 R package AnomalyDetection. A program that
+imports src/cbdg2.py is, when distributed as a whole, covered by the GPL-3; every other file can also be used on its
+own under this MIT licence. Data and results are licensed separately: see DATA_LICENSE.

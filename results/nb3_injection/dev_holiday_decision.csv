@@ -1,0 +1,13 @@
+variable,rate,gaps,peak,holiday,season_edge,holiday_pooled_ge_200,targeted_placement
+C,0.005,4821,1742,174,1756,False,True
+C,0.02,18613,6829,541,6867,True,False
+C,0.08,76697,28113,1983,29229,True,False
+E,0.005,3797,1596,119,1272,False,True
+E,0.02,15624,6360,538,5171,True,False
+E,0.08,73942,30452,2394,26839,True,False
+H,0.005,3329,1892,192,929,False,True
+H,0.02,12148,6662,554,4410,True,False
+H,0.08,76943,40753,2893,28780,True,False
+PV,0.005,7246,1242,165,2440,False,True
+PV,0.02,26742,4549,676,8686,True,False
+PV,0.08,96774,19288,3080,32717,True,False
