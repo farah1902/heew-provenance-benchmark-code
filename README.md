@@ -1,4 +1,4 @@
-# Curated but unmarked: code, data and results
+# Cleaned is not measured: code, data and results
 
 Code, derived data and stored results for the article *Curated but unmarked: how the cleaning of a public
 building-energy dataset affects load-forecasting evaluation* ([authors; journal reference and DOI to be added]).
