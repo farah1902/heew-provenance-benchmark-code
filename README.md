@@ -163,8 +163,7 @@ them are, under `results/`. Deep-model results on a GPU may differ slightly from
 If you use this repository, please cite the article, the archived release and the original datasets
 (`CITATION.cff`):
 
-- Article: [authors], "Curated but unmarked: how the cleaning of a public building-energy dataset affects
-  load-forecasting evaluation", [journal, volume, pages, year], doi:[paper DOI to be added].
+- Article: [authors], "Cleaned is not measured: tracing data curation and its effect on building load forecasting", [journal, volume, pages, year], doi:[paper DOI to be added].
 - This release: [authors], Zenodo, doi:[Zenodo DOI to be added].
 - HEEW: Dong H. et al., *Scientific Data* 12:1727 (2025), doi:10.1038/s41597-025-06010-8; data
   doi:10.6084/m9.figshare.28425647.v1.
